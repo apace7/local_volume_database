@@ -1,0 +1,27 @@
+key: m_031-pandas-40
+table: gc_other
+location:
+  ra: 12.682500
+  dec: 40.058389
+  ref_location: Huxor2014MNRAS.442.2165H
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 2014
+  host: m_031
+  name: PAndAS-40
+  other_name:
+  - PA-40
+  ref_discovery:
+  - Huxor2014MNRAS.442.2165H
+  type: GC
+structure:
+  rhalf: 2.63
+  spatial_units: arcsec
+  ref_structure: Huxor2014MNRAS.442.2165H
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 19.34
+  mean_ebv: 0.058
+  ref_m_v: Huxor2014MNRAS.442.2165H

@@ -1,0 +1,32 @@
+key: m_031-pandas-37
+table: gc_other
+location:
+  ra: 12.110542
+  dec: 37.928372
+  ref_location: Huxor2014MNRAS.442.2165H
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 2014
+  host: m_031
+  name: PAndAS-37
+  other_name:
+  - PA-37
+  ref_discovery:
+  - Huxor2014MNRAS.442.2165H
+  type: GC
+structure:
+  rhalf: 0.90
+  spatial_units: arcsec
+  ref_structure: Mackey2019MNRAS.484.1756M
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 17.12
+  mean_ebv: 0.057
+  ref_m_v: Huxor2014MNRAS.442.2165H
+velocity:
+  vlos_systemic: -404
+  vlos_systemic_em: 15
+  vlos_systemic_ep: 15
+  ref_vlos: Veljanoski2014MNRAS.442.2929V

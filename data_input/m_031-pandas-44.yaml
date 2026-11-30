@@ -1,0 +1,34 @@
+key: m_031-pandas-44
+table: gc_other
+location:
+  ra: 14.482875
+  dec: 41.715836
+  ref_location: Huxor2014MNRAS.442.2165H
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 2014
+  host: m_031
+  name: PAndAS-44
+  other_name:
+  - PA-44
+  ref_discovery:
+  - Huxor2014MNRAS.442.2165H
+  type: GC
+notes:
+- Half-light radius is the seeing-corrected value r_h=2.2 pc from \citet{Mackey2019MNRAS.484.1756M} (converted with 3.78 pc/arcsec); the observed value is r_h=3.1 pc \citep{Huxor2014MNRAS.442.2165H}.
+structure:
+  rhalf: 0.58
+  spatial_units: arcsec
+  ref_structure: Mackey2019MNRAS.484.1756M
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 16.75
+  mean_ebv: 0.062
+  ref_m_v: Huxor2014MNRAS.442.2165H
+velocity:
+  vlos_systemic: -349
+  vlos_systemic_em: 11
+  vlos_systemic_ep: 11
+  ref_vlos: Veljanoski2014MNRAS.442.2929V

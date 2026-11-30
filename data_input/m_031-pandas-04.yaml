@@ -1,0 +1,32 @@
+key: m_031-pandas-04
+table: gc_other
+location:
+  ra: 1.178875
+  dec: 47.361797
+  ref_location: Huxor2014MNRAS.442.2165H
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 2014
+  host: m_031
+  name: PAndAS-04
+  other_name:
+  - PA-4
+  ref_discovery:
+  - Huxor2014MNRAS.442.2165H
+  type: GC
+structure:
+  rhalf: 0.93
+  spatial_units: arcsec
+  ref_structure: Mackey2019MNRAS.484.1756M
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 17.38
+  mean_ebv: 0.133
+  ref_m_v: Huxor2014MNRAS.442.2165H
+velocity:
+  vlos_systemic: -397
+  vlos_systemic_em: 7
+  vlos_systemic_ep: 7
+  ref_vlos: Veljanoski2014MNRAS.442.2929V

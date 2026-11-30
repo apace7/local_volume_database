@@ -1,0 +1,36 @@
+key: m_031-pandas-21
+table: gc_other
+location:
+  ra: 7.864667
+  dec: 39.539400
+  ref_location: Huxor2014MNRAS.442.2165H
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 2014
+  host: m_031
+  name: PAndAS-21
+  other_name:
+  - PA-21
+  - DZ2014 B
+  - dTZZ-03
+  ref_discovery:
+  - Huxor2014MNRAS.442.2165H
+  - diTullioZinn2014AJ....147...90D
+  - diTullioZinn2015AJ....149..139D
+  type: GC
+structure:
+  rhalf: 0.77
+  spatial_units: arcsec
+  ref_structure: Mackey2019MNRAS.484.1756M
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 17.41
+  mean_ebv: 0.054
+  ref_m_v: Huxor2014MNRAS.442.2165H
+velocity:
+  vlos_systemic: -600
+  vlos_systemic_em: 7
+  vlos_systemic_ep: 7
+  ref_vlos: Veljanoski2014MNRAS.442.2929V

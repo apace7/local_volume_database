@@ -1,0 +1,27 @@
+key: m_031-pandas-38
+table: gc_other
+location:
+  ra: 12.440292
+  dec: 47.909200
+  ref_location: Huxor2014MNRAS.442.2165H
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 2014
+  host: m_031
+  name: PAndAS-38
+  other_name:
+  - PA-38
+  ref_discovery:
+  - Huxor2014MNRAS.442.2165H
+  type: GC
+structure:
+  rhalf: 6.42
+  spatial_units: arcsec
+  ref_structure: Huxor2014MNRAS.442.2165H
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 19.97
+  mean_ebv: 0.159
+  ref_m_v: Huxor2014MNRAS.442.2165H

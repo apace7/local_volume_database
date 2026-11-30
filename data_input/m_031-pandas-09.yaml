@@ -1,0 +1,32 @@
+key: m_031-pandas-09
+table: gc_other
+location:
+  ra: 3.227750
+  dec: 45.098850
+  ref_location: Huxor2014MNRAS.442.2165H
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 2014
+  host: m_031
+  name: PAndAS-09
+  other_name:
+  - PA-9
+  ref_discovery:
+  - Huxor2014MNRAS.442.2165H
+  type: GC
+structure:
+  rhalf: 0.74
+  spatial_units: arcsec
+  ref_structure: Mackey2019MNRAS.484.1756M
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 17.72
+  mean_ebv: 0.090
+  ref_m_v: Huxor2014MNRAS.442.2165H
+velocity:
+  vlos_systemic: -444
+  vlos_systemic_em: 21
+  vlos_systemic_ep: 21
+  ref_vlos: Veljanoski2014MNRAS.442.2929V
