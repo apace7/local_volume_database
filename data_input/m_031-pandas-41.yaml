@@ -32,7 +32,17 @@ m_v:
   mean_ebv: 0.096
   ref_m_v: Mackey2019MNRAS.484.1756M
 velocity:
-  vlos_systemic: -94
-  vlos_systemic_em: 8
-  vlos_systemic_ep: 8
-  ref_vlos: Veljanoski2014MNRAS.442.2929V
+  vlos_systemic: -104
+  vlos_systemic_em: 4.4
+  vlos_systemic_ep: 4.4
+  ref_vlos: Forbes2024PASA...41...44F
+metallicity_spectroscopic:
+  metallicity_spectroscopic: -1.93
+  metallicity_spectroscopic_em: 0.06
+  metallicity_spectroscopic_ep: 0.08
+  ref_metallicity_spectroscopic: Forbes2024PASA...41...44F
+age:
+  age: 7.8
+  age_em: 1.3
+  age_ep: 1.5
+  ref_age: Forbes2024PASA...41...44F
