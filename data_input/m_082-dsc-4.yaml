@@ -1,0 +1,37 @@
+key: m_082-dsc-4
+table: gc_other
+location:
+  ra: 148.785167
+  dec: 69.679035
+  ref_location: Prabhu2026arXiv260930373P
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 2026
+  host: m_082
+  name: M82-DSC 4
+  other_name:
+  - DSC 4
+  ref_discovery:
+  - Prabhu2026arXiv260930373P
+  type: SC
+structure:
+  rhalf: 0.56
+  rhalf_em: 0.07
+  rhalf_ep: 0.07
+  spatial_units: arcsec
+  ref_structure: Prabhu2026arXiv260930373P
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 22.84
+  apparent_magnitude_v_em: 0.12
+  apparent_magnitude_v_ep: 0.12
+  mean_ebv: 0.05
+  ref_m_v: Prabhu2026arXiv260930373P
+metallicity_isochrone:
+  metallicity_isochrone: -0.8
+  ref_metallicity_isochrone: Prabhu2026arXiv260930373P
+age:
+  age: 10
+  ref_age: Prabhu2026arXiv260930373P
