@@ -16,6 +16,7 @@ name_discovery:
   name: Segue 3
   ref_discovery:
   - Belokurov2010ApJ...712L.103B
+  type: SC
 notes:
 - Definite Star Cluster \citep{Cerny2026arXiv260217652C}.
 age:

@@ -12,6 +12,7 @@ name_discovery:
   name: Laevens 3
   ref_discovery:
   - Laevens2015ApJ...813...44L
+  type: GC
 notes:
 - Likely Star Cluster \citep{Cerny2026arXiv260217652C}.
 age:

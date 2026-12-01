@@ -18,6 +18,7 @@ name_discovery:
   - Bechtol2015ApJ...807...50B
   - Koposov2015ApJ...805..130K
   abbreviation: Kim2
+  type: UFSS
 notes:
 - observed mass segregation suggests this is star cluster \citep{Kim2015ApJ...803...63K}
 age:

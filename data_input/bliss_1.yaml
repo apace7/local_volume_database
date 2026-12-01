@@ -19,6 +19,7 @@ name_discovery:
   ref_discovery:
   - Mau2019ApJ...875..154M
   abbreviation: BLI1
+  type: SC
 notes:
 - Definite Star Cluster \citep{Cerny2026arXiv260217652C}.
 distance:

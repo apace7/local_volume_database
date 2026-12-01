@@ -13,6 +13,7 @@ name_discovery:
   ref_discovery:
   - Kim2015ApJ...799...73K
   abbreviation: Kim1
+  type: UFSS
 notes:
 - Metallicity from brightest star.
 age:

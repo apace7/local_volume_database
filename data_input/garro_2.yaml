@@ -12,6 +12,7 @@ name_discovery:
   name: Garro 2
   ref_discovery:
   - Garro2022A&A...662A..95G
+  type: GC
 notes:
 - $M_V$ errors are from $M_{Ks}$; rhalf computed from rc and rt \citep{Garro2022A&A...662A..95G}
 age:

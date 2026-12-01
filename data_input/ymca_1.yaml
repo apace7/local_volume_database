@@ -13,6 +13,7 @@ name_discovery:
   ref_discovery:
   - Gatto2021RNAAS...5..159G
   abbreviation: YMCA1
+  type: SC/GC
 notes:
 - Leans Star Cluster \citep{Cerny2026arXiv260217652C}.
 age:

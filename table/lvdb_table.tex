@@ -1,6 +1,25 @@
 
 \documentclass[]{aastex631}
 
+%% --- Make longrotatetable pages display as landscape in PDF viewers ---
+%% AASTeX rotates the table content but does not set /Rotate on those pages,
+%% so viewers show them sideways. This flags each page built by
+%% longrotatetable and sets /Rotate 90 on exactly those pages at shipout.
+\makeatletter
+\newif\if@lvdbrotpage
+\let\lvdb@orig@longrotatetable\longrotatetable
+\def\longrotatetable{%
+  \lvdb@orig@longrotatetable
+  \let\lvdb@orig@LSrot\LS@rot
+  \def\LS@rot{\lvdb@orig@LSrot\global\@lvdbrotpagetrue}}
+\AddToHook{shipout/before}{%
+  \ifdefined\pdfpageattr
+    \if@lvdbrotpage\global\pdfpageattr{/Rotate 90}\else\global\pdfpageattr{}\fi
+  \fi
+  \global\@lvdbrotpagefalse}
+\makeatother
+%% ---------------------------------------------------------------------
+
 \newcommand{\vdag}{(v)^\dagger}
 \newcommand\aastex{AAS\TeX}
 \newcommand\latex{La\TeX}

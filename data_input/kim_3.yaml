@@ -17,6 +17,7 @@ name_discovery:
   ref_discovery:
   - Kim2016ApJ...820..119K
   abbreviation: Kim3
+  type: SC
 age:
   age: 9.5
   age_em: 1.7

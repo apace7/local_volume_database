@@ -26,6 +26,7 @@ name_discovery:
   - Minni 83
   ref_discovery:
   - Froebrich2007MNRAS.374..399F
+  type: SC
 proper_motion:
   pmdec: -2.6
   pmdec_em: 0.8
