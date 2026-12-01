@@ -13,6 +13,7 @@ name_discovery:
   - Lauberts1976A&A....52..309L
   other_name:
   - ESO 37-1
+  type: GC
 age:
   age: 12.8
   age_em: 1.41

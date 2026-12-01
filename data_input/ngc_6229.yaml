@@ -11,6 +11,7 @@ name_discovery:
   ref_discovery:
   - Herschel1789RSPT...79..212H
   host: mw
+  type: GC
 notes:
 - discovered by Herschel in 1787
 distance:

@@ -11,6 +11,7 @@ name_discovery:
   ref_discovery:
   - Cesarsky1977A&A....61L..31C
   host: mw
+  type: GC
 age:
   age: 9.7
   age_em: 0.84

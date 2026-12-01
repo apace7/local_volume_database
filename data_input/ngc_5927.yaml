@@ -25,6 +25,7 @@ name_discovery:
   confirmed_star_cluster: 1
   name: NGC 5927
   host: mw
+  type: GC
 proper_motion:
   pmra: -5.056
   pmra_em: 0.025

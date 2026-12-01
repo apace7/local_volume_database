@@ -11,6 +11,7 @@ name_discovery:
   ref_discovery:
   - Herschel1786RSPT...76..457H
   host: mw
+  type: GC
 notes:
 - discovered in 1784 by Herschel
 age:

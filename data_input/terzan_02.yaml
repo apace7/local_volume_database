@@ -31,6 +31,7 @@ name_discovery:
   ref_discovery:
   - Terzan1967CRASB.265..734T
   host: mw
+  type: GC
 proper_motion:
   pmra: -2.170
   pmra_em: 0.041

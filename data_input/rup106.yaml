@@ -13,6 +13,7 @@ name_discovery:
   ref_discovery:
   - Alter1961BAICz..12.....A
   host: mw
+  type: GC
 age:
   age: 10.85
   age_em: 0.74

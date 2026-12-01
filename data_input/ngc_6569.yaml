@@ -25,6 +25,7 @@ name_discovery:
   other_name:
   - ESO 456-77
   host: mw
+  type: GC
 proper_motion:
   pmra: -4.125
   pmra_em: 0.028

@@ -29,6 +29,7 @@ name_discovery:
   ref_discovery:
   - Pismis1959BOTT....2r..37P
   host: mw
+  type: GC
 proper_motion:
   pmra: -5.904
   pmra_em: 0.031

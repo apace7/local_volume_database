@@ -13,6 +13,7 @@ name_discovery:
   - vandenBergh1975AJ.....80...11V
   other_name:
   - ESO 224-SC8
+  type: GC
 notes:
 - old metal-rich open cluster \citep{Vasquez2018A&A...619A..13V}
 distance:

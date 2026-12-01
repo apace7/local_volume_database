@@ -13,6 +13,7 @@ name_discovery:
   confirmed_star_cluster: 1
   name: NGC 6284
   host: mw
+  type: GC
 age:
   age: 13.3
   age_em: 0.4

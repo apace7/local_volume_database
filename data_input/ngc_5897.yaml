@@ -8,6 +8,7 @@ name_discovery:
   confirmed_star_cluster: 1
   name: NGC 5897
   host: mw
+  type: GC
 age:
   age: 12.3
   age_em: 1.2

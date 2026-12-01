@@ -11,6 +11,7 @@ name_discovery:
   ref_discovery:
   - Dunlop1828RSPT..118..113D
   discovery_year: 1828  
+  type: GC
 age:
   age: 12.8
   age_em: 0.9

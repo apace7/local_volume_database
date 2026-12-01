@@ -24,6 +24,7 @@ name_discovery:
   other_name:
   - MWSC 2653
   host: mw
+  type: GC
 proper_motion:
   pmra: -2.748
   pmra_em: 0.035

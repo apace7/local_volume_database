@@ -11,6 +11,7 @@ name_discovery:
   ref_discovery:
   - Lauberts1981A&AS...43..307L
   host: mw
+  type: GC
 distance:
   distance_modulus: 14.343
   distance_modulus_em: 0.058

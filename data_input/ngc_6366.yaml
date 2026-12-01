@@ -8,6 +8,7 @@ name_discovery:
   confirmed_star_cluster: 1
   name: NGC 6366
   host: mw
+  type: GC
 age:
   age: 12.1
   age_em: 0.71

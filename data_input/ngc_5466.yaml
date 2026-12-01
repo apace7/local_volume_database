@@ -25,6 +25,7 @@ name_discovery:
   confirmed_star_cluster: 1
   name: NGC 5466
   host: mw
+  type: GC
 proper_motion:
   pmra: -5.342
   pmra_em: 0.025

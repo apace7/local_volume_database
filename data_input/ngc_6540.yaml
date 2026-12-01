@@ -25,6 +25,7 @@ name_discovery:
   - Djorgovski 3
   - MWSC 2804
   host: mw
+  type: GC
 proper_motion:
   pmra: -3.702
   pmra_em: 0.032

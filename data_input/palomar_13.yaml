@@ -15,6 +15,7 @@ name_discovery:
   - Wilson1955PASP...67...27W
   - Abell1955PASP...67..258A
   host: mw
+  type: GC
 notes:
 - the mean velocity reference is \citet{Baumgardt2018MNRAS.478.1520B} and the velocity
   dispersion reference is \citet{Bradford2011ApJ...743..167B}

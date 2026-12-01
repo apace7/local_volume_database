@@ -15,6 +15,7 @@ name_discovery:
   - MWSC 2974
   - GCl 100
   host: mw
+  type: GC
 distance:
   distance_modulus: 15.268
   distance_modulus_em: 0.121

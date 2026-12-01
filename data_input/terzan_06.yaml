@@ -21,6 +21,7 @@ name_discovery:
   ref_discovery:
   - Terzan1968CRASB.267.1245T
   host: mw
+  type: GC
 distance:
   distance_modulus: 14.308
   distance_modulus_em: 0.105

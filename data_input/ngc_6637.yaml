@@ -27,6 +27,7 @@ name_discovery:
   other_name:
   - M69
   host: mw
+  type: GC
 proper_motion:
   pmra: -5.034
   pmra_em: 0.028

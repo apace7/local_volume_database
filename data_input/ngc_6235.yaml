@@ -25,6 +25,7 @@ name_discovery:
   confirmed_star_cluster: 1
   name: NGC 6235
   host: mw
+  type: GC
 proper_motion:
   pmra: -3.931
   pmra_em: 0.027

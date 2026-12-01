@@ -16,6 +16,7 @@ name_discovery:
   host: mw
   ref_discovery:
   - Abell1955PASP...67..258A
+  type: GC
 notes:
 - Discovered by Lewis Swift in 1889
 distance:

@@ -8,6 +8,7 @@ name_discovery:
   confirmed_star_cluster: 1
   name: NGC 5634
   host: mw
+  type: GC
 age:
   age: 11.84
   age_em: 0.51

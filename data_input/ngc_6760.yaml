@@ -20,6 +20,7 @@ name_discovery:
   confirmed_star_cluster: 1
   name: NGC 6760
   host: mw
+  type: GC
 proper_motion:
   pmra: -1.107
   pmra_em: 0.026

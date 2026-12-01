@@ -27,6 +27,7 @@ name_discovery:
   other_name:
   - M55
   host: mw
+  type: GC
 proper_motion:
   pmra: -3.432
   pmra_em: 0.024

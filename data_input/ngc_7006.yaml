@@ -11,6 +11,7 @@ name_discovery:
   - Herschel1786RSPT...76..457H
   discovery_year: 1786
   host: mw
+  type: GC
 age:
   age: 12.25
   age_em: 0.75

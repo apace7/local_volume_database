@@ -27,6 +27,7 @@ name_discovery:
   confirmed_star_cluster: 1
   name: NGC 6304
   host: mw
+  type: GC
 proper_motion:
   pmra: -4.070
   pmra_em: 0.029

@@ -13,6 +13,7 @@ name_discovery:
   ref_discovery:
   - Froebrich2007MNRAS.374..399F
   host: mw  
+  type: GC
 distance:
   distance_modulus: 14.791
   distance_modulus_em: 0.126

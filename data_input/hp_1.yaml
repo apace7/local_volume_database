@@ -17,6 +17,7 @@ name_discovery:
   host: mw
   ref_discovery:
   - Dufay1954POHP....3R....D
+  type: GC
 distance:
   distance_modulus: 14.224
   distance_modulus_em: 0.044

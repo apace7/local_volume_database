@@ -16,6 +16,7 @@ name_discovery:
   ref_discovery:
   - Zwicky1959_hand
   host: mw
+  type: GC
 age:
   age: 13.0
   age_em: 1.5

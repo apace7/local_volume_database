@@ -10,6 +10,7 @@ name_discovery:
   other_name:
   - M71
   host: mw
+  type: GC
 age:
   age: 12.4
   age_em: 0.55

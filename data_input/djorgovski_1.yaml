@@ -13,6 +13,7 @@ name_discovery:
   ref_discovery:
   - Djorgovski1987ApJ...317L..13D
   host: mw
+  type: GC
 distance:
   distance_modulus: 14.974
   distance_modulus_em: 0.143

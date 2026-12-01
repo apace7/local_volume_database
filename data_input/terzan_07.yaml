@@ -28,6 +28,7 @@ name_discovery:
   name: Terzan 7
   ref_discovery:
   - Terzan1968CRASB.267.1245T
+  type: GC
 proper_motion:
   pmra: -3.002
   pmra_em: 0.029

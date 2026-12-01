@@ -11,6 +11,7 @@ name_discovery:
   ref_discovery:
   - Abell1955PASP...67..258A
   host: mw
+  type: GC
 age:
   age: 7.3
   age_em: 1.15

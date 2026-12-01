@@ -22,6 +22,7 @@ name_discovery:
   other_name:
   - Gcl 95
   host: mw
+  type: GC
 proper_motion:
   pmra: -2.518
   pmra_em: 0.029

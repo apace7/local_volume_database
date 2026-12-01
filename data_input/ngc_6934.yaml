@@ -25,6 +25,7 @@ name_discovery:
   confirmed_star_cluster: 1
   name: NGC 6934
   host: mw
+  type: GC
 proper_motion:
   pmra: -2.654
   pmra_em: 0.026

@@ -13,6 +13,7 @@ name_discovery:
   - WHI B0200-03
   ref_discovery:
   - Whiting2002ApJS..141..123W
+  type: GC
 age:
   age: 6.5
   age_em: 0.5

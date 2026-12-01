@@ -27,6 +27,7 @@ name_discovery:
   other_name:
   - M107
   host: mw
+  type: GC
 proper_motion:
   pmra: -1.939
   pmra_em: 0.025

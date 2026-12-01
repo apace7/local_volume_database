@@ -8,6 +8,7 @@ name_discovery:
   confirmed_star_cluster: 1
   name: NGC 6388
   host: mw
+  type: GC
 age:
   age: 12.03
   age_em: 1.02

@@ -16,6 +16,7 @@ name_discovery:
   - GCl 32
   - MWSC 2282
   - UGC 9792
+  type: GC
 notes:
 - independently discovered by Baade (1950) and Wilson (1995). Cataloged by Abell with
   Palomar numbers \citep{Abell1955PASP...67..258A}

@@ -15,6 +15,7 @@ name_discovery:
   - DaCosta1995PASP..107..937D
   - Irwin1995ApJ...453L..21I
   host: mw  
+  type: GC
 age:
   age: 11.5
   age_em: 1.0

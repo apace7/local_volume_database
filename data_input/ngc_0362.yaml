@@ -8,6 +8,7 @@ name_discovery:
   confirmed_star_cluster: 1
   name: NGC 362
   host: mw
+  type: GC
 age:
   age: 10.87
   age_em: 0.42

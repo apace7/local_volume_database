@@ -20,6 +20,7 @@ name_discovery:
   confirmed_star_cluster: 1
   name: NGC 6453
   host: mw
+  type: GC
 proper_motion:
   pmra: 0.203
   pmra_em: 0.036

@@ -27,6 +27,7 @@ name_discovery:
   other_name:
   - M72
   host: mw
+  type: GC
 proper_motion:
   pmra: -1.274
   pmra_em: 0.026

@@ -15,6 +15,7 @@ name_discovery:
   - Capricornus
   - MWSC 3561
   - GCl 123
+  type: GC
 notes:
 - discovered by Harrington and Zwicky \citep{Abell1955PASP...67..258A}
 age:

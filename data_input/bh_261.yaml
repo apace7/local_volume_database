@@ -16,6 +16,7 @@ name_discovery:
   ref_discovery:
   - Andrews1967IrAJ....8..126A
   - Ortolani2006ApJ...646L.115O
+  type: GC
 distance:
   distance_modulus: 13.932
   distance_modulus_em: 0.092

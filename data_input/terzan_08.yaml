@@ -30,6 +30,7 @@ name_discovery:
   - ESO 398-SC 021
   ref_discovery:
   - Terzan1968CRASB.267.1245T
+  type: GC
 proper_motion:
   pmra: -2.496
   pmra_em: 0.027

@@ -11,6 +11,7 @@ name_discovery:
   host: mw
   ref_discovery:
   - Liller1977ApJ...213L..21L
+  type: GC
 notes:
 - Multi-modal metallicity distribution. Mean metallicity and dispersion are estimated from the multi-modal distribution \citep{Crociati2023ApJ...951...17C}.
 - Type--Bulge Fossil Fragment.

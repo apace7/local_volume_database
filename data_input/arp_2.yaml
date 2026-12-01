@@ -11,6 +11,7 @@ name_discovery:
   name: Arp 2
   ref_discovery:
   - Arp1965gast.book..401A  
+  type: GC
 age:
   age: 11.96
   age_em: 0.51

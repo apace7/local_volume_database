@@ -20,6 +20,7 @@ name_discovery:
   confirmed_star_cluster: 1
   name: NGC 6539
   host: mw
+  type: GC
 proper_motion:
   pmra: -6.896
   pmra_em: 0.026

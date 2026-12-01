@@ -11,6 +11,7 @@ name_discovery:
   ref_discovery:
   - Hurt2000AJ....120.1876H
   host: mw
+  type: GC
 notes:
 - Possible open cluster, circular disk-like orbit but structural parameters and stellar mass are outlier for open cluster \citep{Massari2025A&A...698A.197M}.
 distance:

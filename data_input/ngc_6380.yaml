@@ -24,6 +24,7 @@ name_discovery:
   other_name:
   - Ton 1
   host: mw
+  type: GC
 proper_motion:
   pmra: -2.183
   pmra_em: 0.031

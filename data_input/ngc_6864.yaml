@@ -10,6 +10,7 @@ name_discovery:
   other_name:
   - M 75
   host: mw
+  type: GC
 notes:
 - half-mass radius in \citet{Leanza2024A&A...688A.133L}
 - vlos sigma from \citet{Geha2026ApJ...999..140G}

@@ -10,6 +10,7 @@ name_discovery:
   host: sagittarius_1
   other_name:
   - M54
+  type: GC
 age:
   age: 11.25
   age_em: 0.59

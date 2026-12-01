@@ -13,6 +13,7 @@ name_discovery:
   ref_discovery:
   - Lauberts1976A&A....52..309L
   host: mw  
+  type: GC
 age:
   age: 11.1
   age_em: 0.56

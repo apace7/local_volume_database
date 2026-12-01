@@ -10,6 +10,7 @@ name_discovery:
   other_name:
   - M30
   host: mw
+  type: GC
 age:
   age: 13.06
   age_em: 0.52

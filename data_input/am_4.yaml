@@ -11,6 +11,7 @@ name_discovery:
   ref_discovery:
   - Madore1982PASP...94...40M
   host: mw
+  type: GC
 age:
   age_ll: 13.0
   age: 13.0

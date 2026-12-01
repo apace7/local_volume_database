@@ -21,6 +21,7 @@ name_discovery:
   - Kurtev2008A&A...489..583K
   - Strader2008AJ....136.2102S
   host: mw  
+  type: GC
 distance:
   distance_modulus: 14.00
   distance_modulus_em: 0.11

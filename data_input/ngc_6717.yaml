@@ -29,6 +29,7 @@ name_discovery:
   other_name:
   - Palomar 9
   host: mw
+  type: GC
 proper_motion:
   pmra: -3.125
   pmra_em: 0.027

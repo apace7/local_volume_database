@@ -14,6 +14,7 @@ name_discovery:
   other_name:
   - MWSC 0418
   host: mw
+  type: GC
 notes:
 - discovered by A. G. Wilson \citep{Abell1955PASP...67..258A}
 distance:

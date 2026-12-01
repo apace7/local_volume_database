@@ -16,6 +16,7 @@ name_discovery:
   - Lynga1964MeLu1...2..139L
   - Ortolani1993A&A...273..415O
   host: mw  
+  type: GC
 age:
   age: 13.48
   age_em: 1.03

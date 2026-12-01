@@ -20,6 +20,7 @@ name_discovery:
   confirmed_star_cluster: 1
   name: NGC 6356
   host: mw
+  type: GC
 proper_motion:
   pmra: -3.75
   pmra_em: 0.026

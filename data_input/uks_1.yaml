@@ -10,6 +10,7 @@ name_discovery:
   host: mw
   other_name:
   - FSR 16 
+  type: GC
 distance:
   distance_modulus: 15.963
   distance_modulus_em: 0.078

@@ -10,6 +10,7 @@ name_discovery:
   other_name:
   - M92
   host: mw
+  type: GC
 age:
   age: 13.8
   age_em: 0.75

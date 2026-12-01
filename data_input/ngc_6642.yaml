@@ -24,6 +24,7 @@ name_discovery:
   other_name:
   - MWSC 2941
   host: mw
+  type: GC
 proper_motion:
   pmra: -0.173
   pmra_em: 0.030

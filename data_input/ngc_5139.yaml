@@ -28,6 +28,7 @@ name_discovery:
   - omega Cen
   - Caldwell 80
   host: mw
+  type: GC
 proper_motion:
   pmra: -3.25
   pmra_em: 0.022
