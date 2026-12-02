@@ -9,6 +9,7 @@ name_discovery:
   confirmed_real: 1
   host: m_083
   name: M83-dw14
+  discovery_year: 2026
   ref_discovery:
   - MutluPakdil2026arXiv261040765M
   type: dIrr
