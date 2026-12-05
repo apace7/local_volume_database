@@ -6,16 +6,19 @@ location:
 name_discovery:
   confirmed_star_cluster: 0
   confirmed_real: 0
-  false_positive: 0
+  false_positive: 1
   discovery_year: 2020
   host: sagittarius_1
   name: Minni 329
   ref_discovery:
   - Minniti2020RNAAS...4..218M
   - Minniti2021A&A...647L...4M
+  ref_false_positive:
+  - Obasi2026A&A...715A.408O
 notes:
 - 'Association with Sagittarius \citep{Minniti2021A&A...647L...4M}. Classification
   from \citet{Minniti2021A&A...647L...4M}: Sgr GC'
+- KMOS spectroscopy of the candidate field finds stars consistent with the Sagittarius field population and no kinematic or spatial evidence for a distinct stellar system \citep{Obasi2026A&A...715A.408O}.
 distance:
   distance_modulus: 17.27
   ref_distance: Minniti2021A&A...647L...4M
