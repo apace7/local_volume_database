@@ -207,15 +207,19 @@ def plot_proper_motion_galaxy_3panel(key, pm_overview = pm_data,  add=[], **kwar
     #key = LVDB key, system to examine
     ## pm_overview = input proper motion array.  Default is to load the local LVDB version but this option allows for other input
     ## add = by hand point to include (new measurement to compare to, )
-    # add = [pmra, pmra_error, pmdec, pmdec_error] (for plotting only)
+    # add = [[pmra, pmra_em, pmra_ep, pmdec, pmdec_em, pmdec_ep, name]] (for plotting only)
     error_option = kwargs.get('error_option', False)
     save_file_name = kwargs.get('save_file_name', '')
-    non_gaia = kwargs.get('non_gaia',False)## include 3rd plot with non-Gaia based proper motion measurements
-    
-    if non_gaia:
-        fig, ax = plt.subplots(1,3,figsize=(18,5))
-    else:
-        fig, ax = plt.subplots(1,2,figsize=(12,5))
+    add_non_gaia = kwargs.get('add_non_gaia',kwargs.get('non_gaia', False))## include 3rd plot with non-Gaia based proper motion measurements
+    add_dr4 = kwargs.get('add_dr4',False)
+    extra = 0
+    place=0
+    if add_non_gaia:
+        extra +=1
+    if add_dr4:
+        extra +=1
+        place+=1
+    fig, ax = plt.subplots(1,2+extra,figsize=(12 + extra * 6,5))
 
     pm_overview2 = pm_overview[pm_overview['key']==key]
     print("number of measurements and methods:",len(pm_overview2), Counter(pm_overview2['method']))
@@ -245,26 +249,30 @@ def plot_proper_motion_galaxy_3panel(key, pm_overview = pm_data,  add=[], **kwar
 
     if len(add)>0:
         for jj in range(len(add)):
-            for i in [0,1]:
+            for i in range(2+extra):
                 ax[i].errorbar(add[jj][0], add[jj][3], fmt='*',xerr=[[add[jj][1]],[add[jj][2]]], yerr=[[add[jj][4]],[add[jj][5]]],label=add[jj][6], c=temp_color[xkcd], ms=10, zorder=1000)
-            if non_gaia:
-                ax[2].errorbar(add[jj][0], add[jj][3], fmt='*',  xerr=[[add[jj][1]],[add[jj][2]]], yerr=[[add[jj][4]],[add[jj][5]]], label=add[jj][6], c=temp_color[xkcd], ms=10, zorder=1000)
+            # if non_gaia:
+            #     ax[2].errorbar(add[jj][0], add[jj][3], fmt='*',  xerr=[[add[jj][1]],[add[jj][2]]], yerr=[[add[jj][4]],[add[jj][5]]], label=add[jj][6], c=temp_color[xkcd], ms=10, zorder=1000)
             xkcd+=1
-    
+    things = ['GAIA_EDR3', 'GAIA_DR2']
+    if add_dr4:
+        things.append('GAIA_DR4')
     for kk in range(len(pm_overview2)):
         citation_name = pm_overview2['citation'][kk]
-        citation_name = citation_name.replace('&', '\string&')
-        if non_gaia:
-            ax[2].errorbar(pm_overview2['pmra'][kk], pm_overview2['pmdec'][kk], fmt='o', xerr=[[pm_overview2['pmra_em'][kk]],[pm_overview2['pmra_ep'][kk]]],yerr=[[pm_overview2['pmdec_em'][kk]], [pm_overview2['pmdec_ep'][kk]]], label=citation_name,c=temp_color[xkcd])
-            
-        if pm_overview2['method'][kk] in ['GAIA_EDR3', 'GAIA_DR2']:
-            ax[1].errorbar(pm_overview2['pmra'][kk], pm_overview2['pmdec'][kk], fmt='o', xerr=[[pm_overview2['pmra_em'][kk]], [pm_overview2['pmra_ep'][kk]]], yerr=[[pm_overview2['pmdec_em'][kk]], [pm_overview2['pmdec_ep'][kk]]], label=citation_name,c=temp_color[xkcd])
+        citation_name = citation_name.replace('&', r'\string&')
+        if add_non_gaia:
+            ax[place+2].errorbar(pm_overview2['pmra'][kk], pm_overview2['pmdec'][kk], fmt='o', xerr=[[pm_overview2['pmra_em'][kk]],[pm_overview2['pmra_ep'][kk]]],yerr=[[pm_overview2['pmdec_em'][kk]], [pm_overview2['pmdec_ep'][kk]]], label=citation_name,c=temp_color[xkcd])
+
+        if pm_overview2['method'][kk] in things:
+            ax[place+1].errorbar(pm_overview2['pmra'][kk], pm_overview2['pmdec'][kk], fmt='o', xerr=[[pm_overview2['pmra_em'][kk]], [pm_overview2['pmra_ep'][kk]]], yerr=[[pm_overview2['pmdec_em'][kk]], [pm_overview2['pmdec_ep'][kk]]], label=citation_name,c=temp_color[xkcd])
             if pm_overview2['method'][kk]=='GAIA_EDR3':
+                ax[place].errorbar(pm_overview2['pmra'][kk], pm_overview2['pmdec'][kk], fmt='o', xerr=[[pm_overview2['pmra_em'][kk]], [pm_overview2['pmra_ep'][kk]]],  yerr=[[pm_overview2['pmdec_em'][kk]], [pm_overview2['pmdec_ep'][kk]]], label=citation_name,c=temp_color[xkcd])
+            if pm_overview2['method'][kk]=='GAIA_DR4':
                 ax[0].errorbar(pm_overview2['pmra'][kk], pm_overview2['pmdec'][kk], fmt='o', xerr=[[pm_overview2['pmra_em'][kk]], [pm_overview2['pmra_ep'][kk]]],  yerr=[[pm_overview2['pmdec_em'][kk]], [pm_overview2['pmdec_ep'][kk]]], label=citation_name,c=temp_color[xkcd])
         xkcd+=1
     
 #     ax[3].axis("off")
-    for i in [0,1]:
+    for i in range(2+extra):
         ax[i].set_xlabel(r'$\mu_{\alpha *}~({\rm mas~yr^{-1}})$', fontsize=15)
         ax[i].set_ylabel(r'$\mu_{\delta }~({\rm mas~yr^{-1}})$', fontsize=15)
         xvals,yvals = ax[i].axes.get_xlim(),ax[i].axes.get_ylim()
@@ -273,23 +281,16 @@ def plot_proper_motion_galaxy_3panel(key, pm_overview = pm_data,  add=[], **kwar
         yrange = yvals[1]-yvals[0]
         ax[i].set_aspect((xrange/yrange)*.9, adjustable='box')
 #         ax[i].set_box_aspect(1)
-    ax[0].set_title(r'${\rm {\it Gaia}~EDR3}$')
-    ax[1].set_title(r'${\rm All~{\it Gaia}}$')
-    if non_gaia:
-        ax[2].set_xlabel(r'$\mu_{\alpha *}~({\rm mas~yr^{-1}})$', fontsize=15)
-        ax[2].set_ylabel(r'$\mu_{\delta }~({\rm mas~yr^{-1}})$', fontsize=15)
-        ax[2].set_title(r'${\rm All~Measurements}$')
-        xvals,yvals = ax[2].axes.get_xlim(),ax[2].axes.get_ylim()
-
-        xrange = xvals[1]-xvals[0]
-        yrange = yvals[1]-yvals[0]
-        ax[2].set_aspect((xrange/yrange)*.9, adjustable='box')
+    if add_dr4:
+        ax[0].set_title(r'${\rm {\it Gaia}~DR4}$')
+    ax[place].set_title(r'${\rm {\it Gaia}~EDR3}$')
+    ax[place+1].set_title(r'${\rm All~{\it Gaia}}$')
+    if add_non_gaia:
+        ax[place+2].set_title(r'${\rm All~Measurements}$')
+    
 #     ax.set_box_aspect(1)
     
-    if non_gaia:
-        lgd = ax[2].legend(fontsize=13, loc=(1,0))
-    else:
-        lgd = ax[1].legend(fontsize=13, loc=(1,0))
+    lgd = ax[-1].legend(fontsize=13, loc=(1,0))
         
     plt.tight_layout()
     if len(save_file_name)>0:
@@ -480,7 +481,7 @@ def plot_property_collection(key, property_to_examine, collected_data = pm_data,
     fig, ax = plt.subplots(1,1,figsize=(5,2 + 0.25*len(collected_data_key)))
     for kk in range(len(collected_data_key)):
         citation_name = collected_data_key[name_option][kk]
-        citation_name = citation_name.replace('&', '\string&')
+        citation_name = citation_name.replace('&', r'\string&')
         if np.ma.is_masked(collected_data_key[property_to_examine][kk])==True and ul_option==True:
             ax.errorbar(collected_data_key[property_to_examine+'_ul'][kk], citation_name, fmt='o', xerr=1, xuplims=True)
         else:
