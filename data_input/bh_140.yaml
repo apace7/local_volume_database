@@ -41,3 +41,9 @@ velocity:
   vlos_systemic: 90.3
   vlos_systemic_em: 0.35
   vlos_systemic_ep: 0.35
+metallicity_spectroscopic:
+  metallicity_spectroscopic: -0.81
+  metallicity_spectroscopic_em: 0.12
+  metallicity_spectroscopic_ep: 0.12
+  ref_metallicity_spectroscopic: AlvarezGaray2026A&A...715A.422A
+  

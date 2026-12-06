@@ -18,6 +18,8 @@ name_discovery:
   - Kim2016ApJ...820..119K
   abbreviation: Kim3
   type: SC
+notes:
+- Spectroscopic metallicty from a single star \citep{AlvarezGaray2026A&A...715A.422A}.
 age:
   age: 9.5
   age_em: 1.7
@@ -64,3 +66,8 @@ velocity:
   vlos_systemic_ep: 0.7
   vlos_sigma_ul: 2.9
   ref_vlos: Cerny2026arXiv260217652C
+metallicity_spectroscopic:
+  metallicity_spectroscopic: -1.78
+  metallicity_spectroscopic_em: 0.30
+  metallicity_spectroscopic_ep: 0.30
+  ref_metallicity_spectroscopic: AlvarezGaray2026A&A...715A.422A
