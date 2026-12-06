@@ -1,0 +1,32 @@
+key: m_031-pandas-48
+table: gc_other
+location:
+  ra: 14.867750
+  dec: 31.486289
+  ref_location: Huxor2014MNRAS.442.2165H
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 2014
+  host: m_031
+  name: PAndAS-48
+  other_name:
+  - PA-48
+  ref_discovery:
+  - Huxor2014MNRAS.442.2165H
+  type: GC
+structure:
+  rhalf: 5.58
+  spatial_units: arcsec
+  ref_structure: Huxor2014MNRAS.442.2165H
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 19.74
+  mean_ebv: 0.066
+  ref_m_v: Huxor2014MNRAS.442.2165H
+velocity:
+  vlos_systemic: -250
+  vlos_systemic_em: 5
+  vlos_systemic_ep: 5
+  ref_vlos: Veljanoski2014MNRAS.442.2929V

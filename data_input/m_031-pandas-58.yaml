@@ -1,0 +1,36 @@
+key: m_031-pandas-58
+table: gc_other
+location:
+  ra: 22.259000
+  dec: 40.785739
+  ref_location: Huxor2014MNRAS.442.2165H
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 2014
+  host: m_031
+  name: PAndAS-58
+  other_name:
+  - PA-58
+  - dTZZ-22
+  - DZ2013 SDSS16
+  ref_discovery:
+  - diTullioZinn2013AJ....145...50D
+  - Huxor2014MNRAS.442.2165H
+  - diTullioZinn2015AJ....149..139D
+  type: GC
+structure:
+  rhalf: 2.45
+  spatial_units: arcsec
+  ref_structure: Huxor2014MNRAS.442.2165H
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 18.30
+  mean_ebv: 0.062
+  ref_m_v: Huxor2014MNRAS.442.2165H
+velocity:
+  vlos_systemic: -167
+  vlos_systemic_em: 10
+  vlos_systemic_ep: 10
+  ref_vlos: Veljanoski2014MNRAS.442.2929V

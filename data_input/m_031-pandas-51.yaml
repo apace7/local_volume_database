@@ -1,0 +1,24 @@
+key: m_031-pandas-51
+table: gc_other
+location:
+  ra: 15.527542
+  dec: 42.801844
+  ref_location: Huxor2014MNRAS.442.2165H
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 2014
+  host: m_031
+  name: PAndAS-51
+  other_name:
+  - PA-51
+  ref_discovery:
+  - Huxor2014MNRAS.442.2165H
+  type: GC
+distance:
+  distance_fixed_host: true
+velocity:
+  vlos_systemic: -226
+  vlos_systemic_em: 5
+  vlos_systemic_ep: 5
+  ref_vlos: Veljanoski2014MNRAS.442.2929V

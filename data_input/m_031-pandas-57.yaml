@@ -1,0 +1,36 @@
+key: m_031-pandas-57
+table: gc_other
+location:
+  ra: 21.947958
+  dec: 40.679778
+  ref_location: Huxor2014MNRAS.442.2165H
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 2014
+  host: m_031
+  name: PAndAS-57
+  other_name:
+  - PA-57
+  - dTZZ-20
+  - DZ2013 C62
+  ref_discovery:
+  - diTullioZinn2013AJ....145...50D
+  - Huxor2014MNRAS.442.2165H
+  - diTullioZinn2015AJ....149..139D
+  type: GC
+structure:
+  rhalf: 2.71
+  spatial_units: arcsec
+  ref_structure: Huxor2014MNRAS.442.2165H
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 18.77
+  mean_ebv: 0.066
+  ref_m_v: Huxor2014MNRAS.442.2165H
+velocity:
+  vlos_systemic: -186
+  vlos_systemic_em: 6
+  vlos_systemic_ep: 6
+  ref_vlos: Veljanoski2014MNRAS.442.2929V

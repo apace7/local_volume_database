@@ -1,0 +1,24 @@
+key: m_031-pandas-55
+table: candidate
+location:
+  ra: 19.835042
+  dec: 46.053200
+  ref_location: Huxor2014MNRAS.442.2165H
+name_discovery:
+  confirmed_star_cluster: 0
+  confirmed_real: 0
+  false_positive: 2
+  discovery_year: 2014
+  host: m_031
+  name: PAndAS-55
+  other_name:
+  - PA-55
+  ref_discovery:
+  - Huxor2014MNRAS.442.2165H
+  ref_false_positive:
+  - Mackey2019MNRAS.484.1756M
+  type: GC
+notes:
+- Gemini/GMOS imaging shows this object is a background galaxy; it fell partially in a MegaCam chip gap in the PAndAS imaging \citep{Mackey2019MNRAS.484.1756M}.
+distance:
+  distance_fixed_host: true

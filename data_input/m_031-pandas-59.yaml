@@ -1,0 +1,27 @@
+key: m_031-pandas-59
+table: gc_other
+location:
+  ra: 9.123042
+  dec: 40.638008
+  ref_location: Huxor2014MNRAS.442.2165H
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 2014
+  host: m_031
+  name: PAndAS-59
+  other_name:
+  - PA-59
+  ref_discovery:
+  - Huxor2014MNRAS.442.2165H
+  type: GC
+structure:
+  rhalf: 1.47
+  spatial_units: arcsec
+  ref_structure: Huxor2014MNRAS.442.2165H
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 19.54
+  mean_ebv: 0.068
+  ref_m_v: Huxor2014MNRAS.442.2165H
