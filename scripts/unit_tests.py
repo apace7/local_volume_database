@@ -113,12 +113,12 @@ def check_yaml_files():
     dir_list = [i for i in dir_list if i.endswith('.yaml')]
     
     # load example yaml keys files, these are the default yaml keys
-    with open("/Users/apace/Documents/local_volume_database/code/example_yaml.yaml", 'r') as stream:
+    with open(lvdb_path + 'code/example_yaml.yaml', 'r') as stream:
         example_yaml_keys = yaml.load(stream, Loader=yaml.Loader)
 
     ## check yaml files if extra keys are in the files
     for i in range(len(dir_list)):
-        yaml_name  = "/Users/apace/Documents/local_volume_database/data_input/" + dir_list[i]
+        yaml_name  = path + dir_list[i]
         with open(yaml_name, 'r') as stream:
             stream_yaml = yaml.load(stream, Loader=yaml.Loader)
             for stream_yaml_keys in list(stream_yaml.keys()):

@@ -18,8 +18,6 @@ name_discovery:
   - diTullioZinn2013AJ....145...50D
   - Huxor2014MNRAS.442.2165H
   - diTullioZinn2015AJ....149..139D
-  ref_discovery:
-  - Huxor2014MNRAS.442.2165H
   type: GC
 structure:
   rhalf: 1.64

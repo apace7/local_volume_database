@@ -7,26 +7,49 @@ location:
 name_discovery:
   confirmed_star_cluster: 1
   confirmed_real: 1
-  discovery_year: 2014
+  discovery_year: 2013
   host: m_031
   name: PAndAS-48
   other_name:
   - PA-48
   ref_discovery:
+  - Mackey2013ApJ...770L..17M
   - Huxor2014MNRAS.442.2165H
   type: GC
+notes:
+- HST/ACS photometry gives an ancient (age $\gtrsim$10 Gyr), very metal-poor ([Fe/H] $\lesssim -2.3$) population from fiducial and isochrone fitting \citep{Mackey2013ApJ...770L..17M}.
+- The size and luminosity place it between extended globular clusters and the faint Milky Way dwarf satellites, and it cannot be unambiguously classified as either \citep{Mackey2013ApJ...770L..17M}.
 structure:
-  rhalf: 5.58
+  rhalf: 6.6
+  rhalf_em: 0.8
+  rhalf_ep: 0.9
+  ellipticity: 0.30
+  ellipticity_em: 0.15
+  ellipticity_ep: 0.08
   spatial_units: arcsec
-  ref_structure: Huxor2014MNRAS.442.2165H
+  spatial_model: exponential
+  ref_structure: Mackey2013ApJ...770L..17M
 distance:
-  distance_fixed_host: true
+  distance_modulus: 24.57
+  distance_modulus_em: 0.11
+  distance_modulus_ep: 0.11
+  distance_measurement_method: cmd
+  ref_distance: Mackey2013ApJ...770L..17M
 m_v:
-  apparent_magnitude_v: 19.74
-  mean_ebv: 0.066
-  ref_m_v: Huxor2014MNRAS.442.2165H
+  apparent_magnitude_v: 19.77
+  apparent_magnitude_v_em: 0.5
+  apparent_magnitude_v_ep: 0.5
+  mean_ebv: 0.08
+  ref_m_v: Mackey2013ApJ...770L..17M
 velocity:
   vlos_systemic: -250
   vlos_systemic_em: 5
   vlos_systemic_ep: 5
   ref_vlos: Veljanoski2014MNRAS.442.2929V
+metallicity_isochrone:
+  metallicity_isochrone: -2.3
+  ref_metallicity_isochrone: Mackey2013ApJ...770L..17M
+age:
+  age_ll: 10
+  ref_age: Mackey2013ApJ...770L..17M
+

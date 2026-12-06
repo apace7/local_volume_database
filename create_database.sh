@@ -2,6 +2,10 @@
 
 source ~/.zshrc
 
+# Use this copy of the LVDB for the whole run (overrides LVDBDIR set in ~/.zshrc)
+export LVDBDIR="${0:A:h}/"
+print "LVDBDIR=$LVDBDIR"
+
 python scripts/combine_table_general.py
 
 print 'starting units tests'

@@ -31,3 +31,8 @@ velocity:
   vlos_systemic_em: 8
   vlos_systemic_ep: 8
   ref_vlos: Mackey2013MNRAS.429..281M
+metallicity_isochrone:
+  metallicity_isochrone: -1.35
+  metallicity_isochrone_em: 0.15
+  metallicity_isochrone_ep: 0.15
+  ref_metallicity_isochrone: Mackey2013MNRAS.429..281M

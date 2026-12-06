@@ -1,0 +1,30 @@
+key: m_031-dtzz-21
+table: gc_other
+location:
+  ra: 22.205000
+  dec: 47.072778
+  ref_location: diTullioZinn2015AJ....149..139D
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 2014
+  host: m_031
+  name: dTZZ-21
+  other_name:
+  - DZ2014 SDSS-G
+  ref_discovery:
+  - diTullioZinn2014AJ....147...90D
+  - diTullioZinn2015AJ....149..139D
+  - Mackey2019MNRAS.484.1756M
+  type: GC
+notes:
+- Confirmed as a globular cluster with Gemini/GMOS imaging \citep{Mackey2019MNRAS.484.1756M}.
+structure:
+  rhalf: 1.30
+  spatial_units: arcsec
+  ref_structure: Mackey2019MNRAS.484.1756M
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 17.21
+  ref_m_v: Mackey2019MNRAS.484.1756M
