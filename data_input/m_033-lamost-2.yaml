@@ -1,0 +1,34 @@
+key: m_033-lamost-2
+table: gc_other
+location:
+  ra: 24.07521
+  dec: 30.27437
+  ref_location: Chen2015RAA....15.1392C
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 2015
+  host: m_033
+  name: LAMOST-2
+  ref_discovery:
+  - Chen2015RAA....15.1392C
+  type: GC
+notes:
+- V-band magnitude is M_V from \citet{Chen2015RAA....15.1392C} plus their adopted M31 distance of 770 kpc ((m-M)_0=24.43); M_V was derived from SDSS g and r photometry corrected for foreground extinction.
+- Metallicity from full spectral fitting of the integrated LAMOST spectrum with PEGASE-HR models \citep{Chen2016AJ....152...45C}.
+- Located in the halo of M33 (R_p=205 kpc from M31) with a radial velocity close to the M33 systemic velocity, indicating it is likely an M33 globular cluster \citep{Chen2015RAA....15.1392C,Chen2016AJ....152...45C}.
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 18.25
+  ref_m_v: Chen2015RAA....15.1392C
+metallicity_spectroscopic:
+  metallicity_spectroscopic: -0.57
+  metallicity_spectroscopic_em: 0.08
+  metallicity_spectroscopic_ep: 0.08
+  ref_metallicity_spectroscopic: Chen2016AJ....152...45C
+velocity:
+  vlos_systemic: -175
+  vlos_systemic_em: 8
+  vlos_systemic_ep: 8
+  ref_vlos: Chen2016AJ....152...45C
