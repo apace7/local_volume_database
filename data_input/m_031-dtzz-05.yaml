@@ -12,9 +12,11 @@ name_discovery:
   name: dTZZ-05
   other_name:
   - DZ2014 SDSS-D
+  - LAMOST-4
   ref_discovery:
   - diTullioZinn2014AJ....147...90D
   - diTullioZinn2015AJ....149..139D
+  - Chen2015RAA....15.1392C
   - Mackey2019MNRAS.484.1756M
   type: GC
 notes:
@@ -28,3 +30,13 @@ distance:
 m_v:
   apparent_magnitude_v: 17.43
   ref_m_v: Mackey2019MNRAS.484.1756M
+metallicity_spectroscopic:
+  metallicity_spectroscopic: -1.90
+  metallicity_spectroscopic_em: 0.20
+  metallicity_spectroscopic_ep: 0.20
+  ref_metallicity_spectroscopic: Chen2016AJ....152...45C
+velocity:
+  vlos_systemic: -230
+  vlos_systemic_em: 16
+  vlos_systemic_ep: 16
+  ref_vlos: Chen2016AJ....152...45C

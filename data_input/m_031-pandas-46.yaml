@@ -21,8 +21,6 @@ name_discovery:
   - diTullioZinn2015AJ....149..139D
   - Chen2015RAA....15.1392C
   type: GC
-notes:
-- Half-light radius is the seeing-corrected value r_h=3.2 pc from \citet{Mackey2019MNRAS.484.1756M} (converted with 3.78 pc/arcsec); the observed value is r_h=4.3 pc \citep{Huxor2014MNRAS.442.2165H}.
 structure:
   rhalf: 0.85
   spatial_units: arcsec
@@ -34,7 +32,12 @@ m_v:
   mean_ebv: 0.072
   ref_m_v: Huxor2014MNRAS.442.2165H
 velocity:
-  vlos_systemic: -132
-  vlos_systemic_em: 16
-  vlos_systemic_ep: 16
-  ref_vlos: Veljanoski2014MNRAS.442.2929V
+  vlos_systemic: -144
+  vlos_systemic_em: 4
+  vlos_systemic_ep: 4
+  ref_vlos: Chen2016AJ....152...45C
+metallicity_spectroscopic:
+  metallicity_spectroscopic: -2.18
+  metallicity_spectroscopic_em: 0.04
+  metallicity_spectroscopic_ep: 0.04
+  ref_metallicity_spectroscopic: Chen2016AJ....152...45C
