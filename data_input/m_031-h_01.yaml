@@ -1,0 +1,45 @@
+key: m_031-h_01
+table: gc_other
+location:
+  ra: 6.699167
+  dec: 39.746167
+  ref_location: Mackey2019MNRAS.484.1756M
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 2007
+  host: m_031
+  name: H1
+  other_name:
+  - MHF2007 GC1
+  - MCGC1-B520
+  - Mackey-GC1
+  - HTF2008 H1
+  ref_discovery:
+  - Mackey2007ApJ...655L..85M
+  - Huxor2008MNRAS.385.1989H
+  type: GC
+structure:
+  rhalf: 0.93
+  spatial_units: arcsec
+  ref_structure: Tanvir2012MNRAS.422..162T
+distance:
+  distance_modulus: 24.41
+  distance_modulus_em: 0.14
+  distance_modulus_ep: 0.14
+  distance_measurement_method: cmd
+  ref_distance: Mackey2007ApJ...655L..85M
+m_v:
+  apparent_magnitude_v: 15.77
+  mean_ebv: 0.070
+  ref_m_v: Huxor2014MNRAS.442.2165H
+velocity:
+  vlos_systemic: -245
+  vlos_systemic_em: 7
+  vlos_systemic_ep: 7
+  ref_vlos: Veljanoski2014MNRAS.442.2929V
+metallicity_isochrone:
+  metallicity_isochrone: -2.14
+  metallicity_isochrone_em: 0.15
+  metallicity_isochrone_ep: 0.15
+  ref_metallicity_isochrone: Mackey2007ApJ...655L..85M

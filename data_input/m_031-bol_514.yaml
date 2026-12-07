@@ -1,0 +1,46 @@
+key: m_031-bol_514
+table: gc_other
+location:
+  ra: 7.790833
+  dec: 37.900028
+  ref_location: Mackey2019MNRAS.484.1756M
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 2004
+  host: m_031
+  name: B514
+  other_name:
+  - MHF2007 GC4
+  - HTF2008 H6
+  ref_discovery:
+  - Huxor2004ASPC..327..118H
+  - Galleti2005A&A...436..535G
+  - Galleti2006ApJ...650L.107G
+  - Mackey2007ApJ...655L..85M
+  - Huxor2008MNRAS.385.1989H
+  type: GC
+structure:
+  rhalf: 0.93
+  spatial_units: arcsec
+  ref_structure: Tanvir2012MNRAS.422..162T
+distance:
+  distance_modulus: 24.35
+  distance_modulus_em: 0.14
+  distance_modulus_ep: 0.14
+  distance_measurement_method: cmd
+  ref_distance: Mackey2007ApJ...655L..85M
+m_v:
+  apparent_magnitude_v: 15.56
+  mean_ebv: 0.058
+  ref_m_v: Huxor2014MNRAS.442.2165H
+velocity:
+  vlos_systemic: -471
+  vlos_systemic_em: 8
+  vlos_systemic_ep: 8
+  ref_vlos: Veljanoski2014MNRAS.442.2929V
+metallicity_isochrone:
+  metallicity_isochrone: -2.14
+  metallicity_isochrone_em: 0.15
+  metallicity_isochrone_ep: 0.15
+  ref_metallicity_isochrone: Mackey2007ApJ...655L..85M
