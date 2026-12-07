@@ -25,8 +25,10 @@ m_v:
   apparent_magnitude_v_ep: 0.12
   ref_m_v: Baumgardt2020PASA...37...46B
 metallicity_spectroscopic:
-  metallicity_spectroscopic: -1.51
-  ref_metallicity_spectroscopic: Harris1996AJ....112.1487H
+  metallicity_spectroscopic: -1.36
+  metallicity_spectroscopic_em: 0.14
+  metallicity_spectroscopic_ep: 0.14
+  ref_metallicity_spectroscopic: Vasquez2018A&A...619A..13V
 proper_motion:
   pmra: -4.693
   pmra_em: 0.046
