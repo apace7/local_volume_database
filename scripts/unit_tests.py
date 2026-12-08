@@ -16,6 +16,10 @@ print("lvdb_path", lvdb_path)
 
 comb_all = table.Table(ascii.read(lvdb_path + 'data/comb_all.csv'))
 
+## read the bibliography once; used by check_references() and check_discovery_location_references()
+library = bibtexparser.parse_file(lvdb_path + 'table/lvdb.bib')
+bib_keys = set(entry.key for entry in library.entries)
+
 lvdb.add_column(comb_all,'structure_exponential','ref_structure_exponential', col_type='U50')
 lvdb.add_column(comb_all,'structure_plummer','ref_structure_plummer', col_type='U50')
 lvdb.add_column(comb_all,'structure_eff','ref_structure_eff', col_type='U50')
@@ -54,24 +58,22 @@ def check_references():
     all_reference_clean = all_reference[keep]
     print("number of references",len(all_reference_clean), len(all_reference))
 
-    library = bibtexparser.parse_file(lvdb_path+'table/lvdb.bib')
-
-    bib_keys = []
-    for entry in library.entries:
-        bib_keys.append(entry.key)
     print("bib_keys length", len(bib_keys))
+    reference_counts = Counter(all_reference_clean)
     bad_reference = []
-    for i in Counter(all_reference_clean).keys():
+    for i in reference_counts.keys():
         if i not in bib_keys:
             bad_reference.append(i)
             # print(i)
     print("bad references follow")
     for bad in bad_reference:
-        print(bad)
+        print(bad, "used", reference_counts[bad], "times")
         for ref in ref_keys:
             test_array = comb_all[comb_all[ref]==bad]
             if len(test_array)>0:
                 print(test_array['key'])
+    ## summary of how many times each missing reference is used, most used first
+    print("missing reference counts:", Counter({bad: reference_counts[bad] for bad in bad_reference}).most_common())
     print('references checked')
 
 def check_distance():
@@ -131,6 +133,37 @@ def check_yaml_files():
                         if stream_yaml_keys_keys not in list(example_yaml_keys[stream_yaml_keys].keys()):
                             print("extra yaml key ",  stream_yaml['key'], stream_yaml_keys, stream_yaml_keys_keys)
 
+def check_discovery_location_references():
+    ## ref_discovery and ref_location are not in comb_all.csv, so read them from the yaml files
+    print("checking ref_discovery and ref_location")
+    path = lvdb_path + "data_input/"
+    dir_list = [i for i in os.listdir(path) if i.endswith('.yaml')]
+
+    missing = []          # (reference, yaml key, field)
+    for name in dir_list:
+        with open(path + name, 'r') as stream:
+            stream_yaml = yaml.load(stream, Loader=yaml.Loader)
+
+        refs = []
+        discovery = (stream_yaml.get('name_discovery') or {}).get('ref_discovery')
+        if discovery is not None:
+            if isinstance(discovery, str):
+                discovery = [discovery]
+            refs += [(r, 'ref_discovery') for r in discovery]
+        location = (stream_yaml.get('location') or {}).get('ref_location')
+        if location is not None:
+            refs.append((location, 'ref_location'))
+
+        for ref, field in refs:
+            if ref not in bib_keys:
+                missing.append((ref, stream_yaml['key'], field))
+
+    print("number of missing ref_discovery/ref_location references", len(missing))
+    for ref, key, field in sorted(missing):
+        print(ref, key, field)
+    print("missing discovery/location reference counts:", Counter([m[0] for m in missing]).most_common())
+    print("discovery/location references checked")
+
 def check_infinite_values():
     ## check that no +/-inf values leaked into the combined table (see issue #49).
     ## these should be masked/empty instead -- typically caused by taking log10()
@@ -155,6 +188,7 @@ def check_infinite_values():
 
 ra_dec_values()
 check_references()
+check_discovery_location_references()
 check_distance()
 check_keys()
 check_yaml_files()

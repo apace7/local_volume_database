@@ -3,6 +3,7 @@ table: dwarf_local_field
 location:
   dec: 36.21888889
   ra: 183.74125
+  ref_location: McConnachie2012AJ....144....4M
 distance:
   distance_modulus: 27.35
   distance_modulus_em: 0.06

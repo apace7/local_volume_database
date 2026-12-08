@@ -12,6 +12,7 @@ key: hizss_3b
 location:
   dec: -4.208333333
   ra: 105.1220833
+  ref_location: McConnachie2012AJ....144....4M
 name_discovery:
   confirmed_dwarf: 0
   confirmed_real: 0

@@ -1,0 +1,51 @@
+key: eridanus_6
+table: dwarf_mw
+location:
+  ra: 65.100
+  ra_em: 0.002
+  ra_ep: 0.002
+  dec: -32.830
+  dec_em: 0.001
+  dec_ep: 0.001
+  ref_location: Pai2026arXiv261210813P
+name_discovery:
+  confirmed_dwarf: 0
+  confirmed_real: 1
+  discovery_year: 2026
+  host: mw
+  name: Eridanus VI
+  other_name:
+  - Euclid J0420-3249
+  ref_discovery:
+  - Pai2026arXiv261210813P
+  abbreviation: EriVI
+notes:
+- Distance modulus uncertainty combines the statistical (0.19 mag) and systematic (0.10 mag) errors in quadrature \citep{Pai2026arXiv261210813P}.
+- Isochrone metallicity is an upper limit, [Fe/H] < -2.45 \citep{Pai2026arXiv261210813P}.
+distance:
+  distance_modulus: 21.63
+  distance_modulus_em: 0.21
+  distance_modulus_ep: 0.21
+  distance_measurement_method: cmd
+  ref_distance: Pai2026arXiv261210813P
+m_v:
+  apparent_magnitude_v: 19.83
+  apparent_magnitude_v_em: 0.7
+  apparent_magnitude_v_ep: 0.5
+  ref_m_v: Pai2026arXiv261210813P
+structure:
+  rhalf: 0.60
+  rhalf_em: 0.10
+  rhalf_ep: 0.11
+  spatial_units: arcmin
+  spatial_model: plummer
+  ellipticity: 0.49
+  ellipticity_em: 0.14
+  ellipticity_ep: 0.11
+  position_angle: 89
+  position_angle_em: 10
+  position_angle_ep: 11
+  ref_structure: Pai2026arXiv261210813P
+age:
+  age_ll: 10.2
+  ref_age: Pai2026arXiv261210813P

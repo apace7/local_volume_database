@@ -10,6 +10,7 @@ key: ngc_0055
 location:
   dec: -39.19666667
   ra: 3.7233333
+  ref_location: McConnachie2012AJ....144....4M
 m_v:
   apparent_magnitude_v: 7.9
   apparent_magnitude_v_em: 0.1
