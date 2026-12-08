@@ -24,10 +24,11 @@ age:
   age: 12.0
   ref_age: Minniti2021A&A...650L..11M
 distance:
-  distance_modulus: 13.01
-  distance_modulus_em: 0.1
-  distance_modulus_ep: 0.1
-  ref_distance: Minniti2021A&A...650L..11M
+  distance_modulus: 14.502
+  distance_modulus_em: 0.033
+  distance_modulus_ep: 0.033
+  distance_measurement_method: rrl
+  ref_distance: AlonsoGarcia2025A&A...695A..47A
 m_v:
   apparent_magnitude_v: 8.19
   apparent_magnitude_v_em: 0.5

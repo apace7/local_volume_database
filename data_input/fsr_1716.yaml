@@ -14,8 +14,11 @@ name_discovery:
   ref_discovery:
   - Froebrich2007MNRAS.374..399F
 distance:
-  distance_modulus: 14.355
-  ref_distance: Baumgardt2021MNRAS.505.5957B
+  distance_modulus: 14.652
+  distance_modulus_em: 0.026
+  distance_modulus_ep: 0.025
+  distance_measurement_method: rrl
+  ref_distance: AlonsoGarcia2025A&A...695A..47A
 m_v:
   apparent_magnitude_v: 9.57
   apparent_magnitude_v_em: 0.11
