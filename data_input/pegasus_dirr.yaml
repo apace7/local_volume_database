@@ -3,6 +3,7 @@ table: dwarf_local_field
 location:
   ra: 352.15125
   dec: 14.74305556
+  ref_location: McConnachie2012AJ....144....4M
 name_discovery:
   confirmed_dwarf: 1
   confirmed_real: 1

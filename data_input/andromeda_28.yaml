@@ -3,6 +3,7 @@ table: dwarf_m31
 location:
   dec: 31.21494444
   ra: 338.1716667
+  ref_location: Higgs2021MNRAS.503..176H
 name_discovery:
   confirmed_dwarf: 1
   confirmed_real: 1
