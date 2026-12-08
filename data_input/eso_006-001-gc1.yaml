@@ -3,6 +3,7 @@ table: gc_dwarf_hosted
 location:
   ra: 124.8542167
   dec: -85.14143056
+  ref_location: Makarova2023ApJ...943..139M
 name_discovery:
   confirmed_star_cluster: 1
   confirmed_real: 1

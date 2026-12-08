@@ -3,6 +3,7 @@ table: dwarf_m31
 location:
   ra: 12.89583
   dec: 29.68972
+  ref_location: Martin2016ApJ...833..167M
 name_discovery:
   confirmed_dwarf: 1
   confirmed_real: 1

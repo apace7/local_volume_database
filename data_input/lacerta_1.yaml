@@ -3,6 +3,7 @@ table: dwarf_m31
 location:
   ra: 344.5509166666666
   dec: 41.30619444444444
+  ref_location: Rhode2023AJ....166..180R
 name_discovery:
   confirmed_dwarf: 1
   confirmed_real: 1

@@ -10,6 +10,7 @@ key: andromeda_21
 location:
   dec: 42.47056
   ra: 358.69958
+  ref_location: Martin2016ApJ...833..167M
 m_v:
   apparent_magnitude_v: 15.5
   apparent_magnitude_v_em: 0.3
