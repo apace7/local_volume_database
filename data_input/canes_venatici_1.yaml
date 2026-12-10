@@ -17,10 +17,10 @@ name_discovery:
 notes:
 - Star formation history uncertainties are the total (random and systematic) uncertainties from \citet{Weisz2014ApJ...789..147W}.
 distance:
-  distance_modulus: 21.62
-  distance_modulus_em: 0.06
-  distance_modulus_ep: 0.06
-  ref_distance: Kuehn2008ApJ...674L..81K
+  distance_modulus: 21.69
+  distance_modulus_em: 0.05
+  distance_modulus_ep: 0.05
+  ref_distance: PerezGarcia2026A&A...715A.473P
 flux_HI:
   flux_HI_ul: 0.104
   ref_flux_HI: Spekkens2014ApJ...795L...5S

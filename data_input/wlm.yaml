@@ -22,10 +22,10 @@ name_discovery:
 notes:
 - Defines $R_{LG}$ \citep{McConnachie2012AJ....144....4M}
 distance:
-  distance_modulus: 24.977
-  distance_modulus_em: 0.059
-  distance_modulus_ep: 0.059
-  ref_distance: Yan2025ApJ...986...54Y
+  distance_modulus: 24.85
+  distance_modulus_em: 0.03
+  distance_modulus_ep: 0.03
+  ref_distance: Marconi2026A&A...715A.466M
 flux_HI:
   flux_HI: 297.4
   flux_HI_em: 24.38
