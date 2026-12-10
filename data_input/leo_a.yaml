@@ -47,11 +47,11 @@ metallicity_spectroscopic:
   ref_metallicity_spectroscopic: Kirby2017ApJ...834....9K
 proper_motion:
   pmra: 0.0019
-  pmra_em: 0.097
-  pmra_ep: 0.097
+  pmra_em: 0.0097
+  pmra_ep: 0.0097
   pmdec: -0.0836
-  pmdec_em: 0.090
-  pmdec_ep: 0.090
+  pmdec_em: 0.0090
+  pmdec_ep: 0.0090
   ref_proper_motion: Bennet2024ApJ...971...98B
 structure:
   ellipticity: 0.42

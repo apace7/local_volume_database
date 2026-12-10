@@ -42,10 +42,13 @@ structure:
   position_angle_ep: 66
   ref_structure: Smith2026arXiv261134775S
 proper_motion:
-  pmra: -0.1
-  pmra_em: 0.1
-  pmra_ep: 0.1
-  pmdec: 0.29
-  pmdec_em: 0.08
-  pmdec_ep: 0.08
-  ref_proper_motion: Smith2026arXiv261134775S
+  pmra: -0.046
+  pmra_em: 0.022
+  pmra_ep: 0.022
+  pmdec: 0.282
+  pmdec_em: 0.022
+  pmdec_ep: 0.022
+  pmra_pmdec_corr: -0.03
+  pmra_zeropoint: 0.002
+  pmdec_zeropoint: -0.004
+  ref_proper_motion: delPino2026arXiv261213680D

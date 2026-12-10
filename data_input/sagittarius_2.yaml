@@ -46,14 +46,16 @@ velocity:
   vlos_sigma_ep: 0.53
   ref_vlos: Geha2026ApJ...999..140G
 proper_motion:
-  pmra: -0.769
-  pmra_em: 0.035
-  pmra_ep: 0.035
-  pmdec: -0.903
-  pmdec_em: 0.023
-  pmdec_ep: 0.022
-  pmra_pmdec_corr: -0.032
-  ref_proper_motion: Pace2022ApJ...940..136P
+  pmra: -0.765
+  pmra_em: 0.018
+  pmra_ep: 0.018
+  pmdec: -0.886
+  pmdec_em: 0.007
+  pmdec_ep: 0.007
+  pmra_pmdec_corr: 0.14
+  pmra_zeropoint: -0.003
+  pmdec_zeropoint: -0.002
+  ref_proper_motion: delPino2026arXiv261213680D
 structure:
   rhalf: 1.85
   rhalf_em: 0.07

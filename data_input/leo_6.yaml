@@ -21,7 +21,6 @@ name_discovery:
 notes:
   - age lower limit at 68 confidence interval \citep{Tan2025ApJ...979..176T}.
   - systematic error of 0.1 is not included in the distance modulus error \citep{Tan2025ApJ...979..176T}.
-  - pmra pmdec correlation computed by ABP.
 structure:
   rhalf: 4.17
   rhalf_em: 1.33
@@ -46,14 +45,16 @@ m_v:
   apparent_magnitude_v_ep: 0.47
   ref_m_v: Tan2025ApJ...979..176T
 proper_motion:
-  pmra: -0.06
-  pmra_em: 0.20
-  pmra_ep: 0.18
-  pmdec: -0.22
-  pmdec_em: 0.17
-  pmdec_ep: 0.22
-  pmra_pmdec_corr: 0.025
-  ref_proper_motion: Tan2025ApJ...979..176T
+  pmra: -0.003
+  pmra_em: 0.045
+  pmra_ep: 0.045
+  pmdec: -0.297
+  pmdec_em: 0.035
+  pmdec_ep: 0.035
+  pmra_pmdec_corr: -0.14
+  pmra_zeropoint: 0.005
+  pmdec_zeropoint: -0.004
+  ref_proper_motion: delPino2026arXiv261213680D
 metallicity_spectroscopic:
   metallicity_spectroscopic: -2.39
   metallicity_spectroscopic_em: 0.13

@@ -39,14 +39,16 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_sigma_ep: 0.08
   ref_metallicity_spectroscopic: Koposov2018MNRAS.479.5343K
 proper_motion:
-  pmdec: -1.496
-  pmdec_em: 0.015
-  pmdec_ep: 0.015
-  pmra: 3.781
-  pmra_em: 0.016
-  pmra_ep: 0.016
-  pmra_pmdec_corr: 0.038
-  ref_proper_motion: Pace2022ApJ...940..136P
+  pmra: 3.787
+  pmra_em: 0.007
+  pmra_ep: 0.007
+  pmdec: -1.505
+  pmdec_em: 0.008
+  pmdec_ep: 0.008
+  pmra_pmdec_corr: -0.04
+  pmra_zeropoint: -0.004
+  pmdec_zeropoint: -0.004
+  ref_proper_motion: delPino2026arXiv261213680D
 structure:
   ellipticity: 0.21
   ellipticity_em: 0.07

@@ -37,14 +37,16 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_sigma_ep: 0.2
   ref_metallicity_spectroscopic: Bruce2023ApJ...950..167B
 proper_motion:
-  pmdec: -0.466
-  pmdec_em: 0.095
-  pmdec_ep: 0.096
-  pmra: -0.179
-  pmra_em: 0.113
-  pmra_ep: 0.119
-  pmra_pmdec_corr: 0.111
-  ref_proper_motion: Pace2022ApJ...940..136P
+  pmra: -0.006
+  pmra_em: 0.031
+  pmra_ep: 0.031
+  pmdec: -0.498
+  pmdec_em: 0.026
+  pmdec_ep: 0.026
+  pmra_pmdec_corr: -0.02
+  pmra_zeropoint: -0.006
+  pmdec_zeropoint: -0.002
+  ref_proper_motion: delPino2026arXiv261213680D
 structure:
   ellipticity: 0.39
   ellipticity_em: 0.09

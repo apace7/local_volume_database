@@ -77,3 +77,14 @@ star_formation_history:
   tau_90_em: 0.5
   tau_90_ep: 1.5
   ref_star_formation_history: Savino2025ApJ...979..205S
+proper_motion:
+  pmra: -0.118
+  pmra_em: 0.075
+  pmra_ep: 0.075
+  pmdec: -0.177
+  pmdec_em: 0.081
+  pmdec_ep: 0.081
+  pmra_pmdec_corr: 0.21
+  pmra_zeropoint: -0.005
+  pmdec_zeropoint: -0.002
+  ref_proper_motion: delPino2026arXiv261213680D

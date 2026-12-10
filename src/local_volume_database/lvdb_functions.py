@@ -219,10 +219,13 @@ def plot_proper_motion_galaxy_3panel(key, pm_overview = pm_data,  add=[], **kwar
     if add_dr4:
         extra +=1
         place+=1
-    fig, ax = plt.subplots(1,2+extra,figsize=(12 + extra * 6,5))
 
     pm_overview2 = pm_overview[pm_overview['key']==key]
     print("number of measurements and methods:",len(pm_overview2), Counter(pm_overview2['method']))
+    
+    extra_space=0 # int(len(pm_overview2)/10 +1)
+    fig, ax = plt.subplots(1,2+extra,figsize=(12 + extra * 6 + extra_space*2,5))
+    
     print("reference", "method", 'pmra', 'pmra_em', 'pmra_ep', 'pmdec', 'pmdec_em', 'pmdec_ep')
     print_pm = kwargs.get('print_pm',True)
     if print_pm:
@@ -265,7 +268,7 @@ def plot_proper_motion_galaxy_3panel(key, pm_overview = pm_data,  add=[], **kwar
 
         if pm_overview2['method'][kk] in things:
             ax[place+1].errorbar(pm_overview2['pmra'][kk], pm_overview2['pmdec'][kk], fmt='o', xerr=[[pm_overview2['pmra_em'][kk]], [pm_overview2['pmra_ep'][kk]]], yerr=[[pm_overview2['pmdec_em'][kk]], [pm_overview2['pmdec_ep'][kk]]], label=citation_name,c=temp_color[xkcd])
-            if pm_overview2['method'][kk]=='GAIA_EDR3':
+            if pm_overview2['method'][kk]=='GAIA_EDR3' or pm_overview2['method'][kk]=='GAIA_DR4':
                 ax[place].errorbar(pm_overview2['pmra'][kk], pm_overview2['pmdec'][kk], fmt='o', xerr=[[pm_overview2['pmra_em'][kk]], [pm_overview2['pmra_ep'][kk]]],  yerr=[[pm_overview2['pmdec_em'][kk]], [pm_overview2['pmdec_ep'][kk]]], label=citation_name,c=temp_color[xkcd])
             if pm_overview2['method'][kk]=='GAIA_DR4':
                 ax[0].errorbar(pm_overview2['pmra'][kk], pm_overview2['pmdec'][kk], fmt='o', xerr=[[pm_overview2['pmra_em'][kk]], [pm_overview2['pmra_ep'][kk]]],  yerr=[[pm_overview2['pmdec_em'][kk]], [pm_overview2['pmdec_ep'][kk]]], label=citation_name,c=temp_color[xkcd])
@@ -289,10 +292,13 @@ def plot_proper_motion_galaxy_3panel(key, pm_overview = pm_data,  add=[], **kwar
         ax[place+2].set_title(r'${\rm All~Measurements}$')
     
 #     ax.set_box_aspect(1)
+    ncols = int(len(pm_overview2) / 10 + 1)
+    lgd = ax[-1].legend(fontsize=13, loc=(1,0), ncols=ncols)
     
-    lgd = ax[-1].legend(fontsize=13, loc=(1,0))
-        
-    plt.tight_layout()
+    title = kwargs.get('title', key)
+    fig.suptitle(title.replace('_', r'\_'), fontsize=18)
+
+    plt.tight_layout() # 
     if len(save_file_name)>0:
         plt.savefig(save_file_name)
         

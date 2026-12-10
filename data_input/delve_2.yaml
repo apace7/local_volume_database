@@ -38,14 +38,16 @@ m_v:
   mean_ebv: 0.024
   ref_m_v: Cerny2021ApJ...910...18C
 proper_motion:
-  pmra: 0.97
-  pmra_em: 0.12
-  pmra_ep: 0.12
-  pmdec: -0.95
-  pmdec_em: 0.09
-  pmdec_ep: 0.09
-  pmra_pmdec_corr: 0.22
-  ref_proper_motion: Cerny2026arXiv261007182C
+  pmra: 0.868
+  pmra_em: 0.047
+  pmra_ep: 0.047
+  pmdec: -1.008
+  pmdec_em: 0.039
+  pmdec_ep: 0.039
+  pmra_pmdec_corr: 0.10
+  pmra_zeropoint: -0.003
+  pmdec_zeropoint: -0.002
+  ref_proper_motion: delPino2026arXiv261213680D
 structure:
   ellipticity: 0.03
   ellipticity_em: 0.03

@@ -34,14 +34,16 @@ metallicity_spectroscopic:
   metallicity_spectroscopic: -2.77
   ref_metallicity_spectroscopic: Chiti2021NatAs...5..392C
 proper_motion:
-  pmdec: -1.28
-  pmdec_em: 0.029
-  pmdec_ep: 0.029
-  pmra: 0.911
-  pmra_em: 0.026
-  pmra_ep: 0.024
-  pmra_pmdec_corr: -0.227
-  ref_proper_motion: Pace2022ApJ...940..136P
+  pmra: 0.874
+  pmra_em: 0.009
+  pmra_ep: 0.009
+  pmdec: -1.213
+  pmdec_em: 0.012
+  pmdec_ep: 0.012
+  pmra_pmdec_corr: -0.31
+  pmra_zeropoint: -0.006
+  pmdec_zeropoint: -0.002
+  ref_proper_motion: delPino2026arXiv261213680D
 structure:
   ellipticity: 0.39
   ellipticity_em: 0.2

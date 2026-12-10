@@ -51,14 +51,16 @@ metallicity_photometric:
   metallicity_photometric_sigma_ep: 0.08
   ref_metallicity_photometric: Fu2023ApJ...958..167F
 proper_motion:
-  pmdec: 0.013
-  pmdec_em: 0.127
-  pmdec_ep: 0.123
-  pmra: 0.125
-  pmra_em: 0.1
-  pmra_ep: 0.101
-  pmra_pmdec_corr: -0.205
-  ref_proper_motion: Pace2022ApJ...940..136P
+  pmra: 0.168
+  pmra_em: 0.034
+  pmra_ep: 0.034
+  pmdec: 0.010
+  pmdec_em: 0.038
+  pmdec_ep: 0.038
+  pmra_pmdec_corr: -0.05
+  pmra_zeropoint: -0.001
+  pmdec_zeropoint: -0.006
+  ref_proper_motion: delPino2026arXiv261213680D
 structure:
   ellipticity: 0.48
   ellipticity_em: 0.04

@@ -28,14 +28,16 @@ m_v:
   mean_ebv: 0.022
   ref_m_v: Homma2024PASJ...76..733H
 proper_motion:
-  pmdec: 0.489
-  pmdec_em: 0.255
-  pmdec_ep: 0.256
-  pmra: 0.469
-  pmra_em: 0.244
-  pmra_ep: 0.18
-  pmra_pmdec_corr: 0.141
-  ref_proper_motion: Pace2022ApJ...940..136P
+  pmra: -0.204
+  pmra_em: 0.105
+  pmra_ep: 0.105
+  pmdec: 0.087
+  pmdec_em: 0.130
+  pmdec_ep: 0.130
+  pmra_pmdec_corr: 0.01
+  pmra_zeropoint: 0.003
+  pmdec_zeropoint: -0.005
+  ref_proper_motion: delPino2026arXiv261213680D
 structure:
   ellipticity: 0.64
   ellipticity_em: 0.05

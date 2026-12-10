@@ -40,13 +40,16 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_sigma_ep: 0.04
   ref_metallicity_spectroscopic: Kacharov2017MNRAS.466.2006K
 proper_motion:
-  pmra: 0.142
-  pmra_em: 0.028
-  pmra_ep: 0.028
-  pmdec: -0.04
-  pmdec_em: 0.032
-  pmdec_ep: 0.032
-  ref_proper_motion: Bennet2024ApJ...971...98B
+  pmra: 0.120
+  pmra_em: 0.011
+  pmra_ep: 0.011
+  pmdec: -0.109
+  pmdec_em: 0.012
+  pmdec_ep: 0.012
+  pmra_pmdec_corr: -0.09
+  pmra_zeropoint: -0.004
+  pmdec_zeropoint: -0.003
+  ref_proper_motion: delPino2026arXiv261213680D
 structure:
   rhalf: 2.43
   rhalf_em: 0.02

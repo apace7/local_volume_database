@@ -40,14 +40,16 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_sigma_ep: 0.03
   ref_metallicity_spectroscopic: Sandford2026ApJ...998...47S
 proper_motion:
-  pmdec: -1.068
-  pmdec_em: 0.013
-  pmdec_ep: 0.013
-  pmra: -0.385
-  pmra_em: 0.017
-  pmra_ep: 0.017
-  pmra_pmdec_corr: -0.094
-  ref_proper_motion: Pace2022ApJ...940..136P
+  pmra: -0.367
+  pmra_em: 0.007
+  pmra_ep: 0.007
+  pmdec: -1.082
+  pmdec_em: 0.007
+  pmdec_ep: 0.007
+  pmra_pmdec_corr: -0.10
+  pmra_zeropoint: 0.004
+  pmdec_zeropoint: -0.003
+  ref_proper_motion: delPino2026arXiv261213680D
 structure:
   rhalf: 14.73
   rhalf_em: 0.31
