@@ -1,0 +1,23 @@
+key: m_031-h_14
+table: gc_other
+location:
+  ra: 9.705792
+  dec: 42.379750
+  ref_location: Huxor2008MNRAS.385.1989H
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 2007
+  host: m_031
+  name: H14
+  other_name:
+  - MHF2007 GC7
+  ref_discovery:
+  - Mackey2007ApJ...655L..85M
+  - Huxor2008MNRAS.385.1989H
+  type: GC
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 18.27
+  ref_m_v: Huxor2008MNRAS.385.1989H

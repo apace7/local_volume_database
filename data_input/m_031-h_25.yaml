@@ -1,0 +1,30 @@
+key: m_031-h_25
+table: gc_other
+location:
+  ra: 14.894167
+  dec: 44.094139
+  ref_location: Mackey2019MNRAS.484.1756M
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 2008
+  host: m_031
+  name: H25
+  ref_discovery:
+  - Huxor2008MNRAS.385.1989H
+  type: GC
+structure:
+  rhalf: 1.22
+  spatial_units: arcsec
+  ref_structure: Mackey2019MNRAS.484.1756M
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 16.54
+  mean_ebv: 0.094
+  ref_m_v: Huxor2014MNRAS.442.2165H
+velocity:
+  vlos_systemic: -204
+  vlos_systemic_em: 14
+  vlos_systemic_ep: 14
+  ref_vlos: Veljanoski2014MNRAS.442.2929V

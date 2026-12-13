@@ -1,0 +1,17 @@
+key: m_031-h_13
+table: gc_other
+location:
+  ra: 9.640208
+  dec: 41.748083
+  ref_location: Huxor2008MNRAS.385.1989H
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 2008
+  host: m_031
+  name: H13
+  ref_discovery:
+  - Huxor2008MNRAS.385.1989H
+  type: GC
+distance:
+  distance_fixed_host: true

@@ -1,0 +1,47 @@
+key: m_031-h_27
+table: gc_other
+location:
+  ra: 16.859583
+  dec: 35.780111
+  ref_location: Mackey2019MNRAS.484.1756M
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 2007
+  host: m_031
+  name: H27
+  other_name:
+  - MHF2007 GC10
+  ref_discovery:
+  - Mackey2007ApJ...655L..85M
+  - Huxor2008MNRAS.385.1989H
+  type: GC
+structure:
+  rhalf: 1.06
+  spatial_units: arcsec
+  ref_structure: Tanvir2012MNRAS.422..162T
+distance:
+  distance_modulus: 24.42
+  distance_modulus_em: 0.14
+  distance_modulus_ep: 0.14
+  distance_measurement_method: cmd
+  ref_distance: Mackey2007ApJ...655L..85M
+m_v:
+  apparent_magnitude_v: 16.08
+  mean_ebv: 0.055
+  ref_m_v: Huxor2014MNRAS.442.2165H
+velocity:
+  vlos_systemic: -291
+  vlos_systemic_em: 2
+  vlos_systemic_ep: 2
+  ref_vlos: AlvesBrito2009MNRAS.395L..34A
+metallicity_isochrone:
+  metallicity_isochrone: -2.14
+  metallicity_isochrone_em: 0.15
+  metallicity_isochrone_ep: 0.15
+  ref_metallicity_isochrone: Mackey2007ApJ...655L..85M
+metallicity_spectroscopic:
+  metallicity_spectroscopic: -2.17
+  metallicity_spectroscopic_em: 0.17
+  metallicity_spectroscopic_ep: 0.17
+  ref_metallicity_spectroscopic: Chen2016AJ....152...45C

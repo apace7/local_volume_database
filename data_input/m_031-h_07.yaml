@@ -1,0 +1,35 @@
+key: m_031-h_07
+table: gc_other
+location:
+  ra: 7.977500
+  dec: 40.113278
+  ref_location: Mackey2019MNRAS.484.1756M
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 2008
+  host: m_031
+  name: H7
+  ref_discovery:
+  - Huxor2008MNRAS.385.1989H
+  type: GC
+structure:
+  rhalf: 2.76
+  spatial_units: arcsec
+  ref_structure: Huxor2014MNRAS.442.2165H
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 17.30
+  mean_ebv: 0.057
+  ref_m_v: Huxor2014MNRAS.442.2165H
+velocity:
+  vlos_systemic: -426
+  vlos_systemic_em: 23
+  vlos_systemic_ep: 23
+  ref_vlos: Veljanoski2014MNRAS.442.2929V
+metallicity_spectroscopic:
+  metallicity_spectroscopic: -2.10
+  metallicity_spectroscopic_em: 0.19
+  metallicity_spectroscopic_ep: 0.19
+  ref_metallicity_spectroscopic: Chen2016AJ....152...45C
