@@ -1,8 +1,9 @@
 key: am_1
 table: gc_harris
 location:
-  ra: 58.759586
-  dec: -49.615276
+  ra: 58.762083
+  dec: -49.613889
+  ref_location: Weisz2026PASP..138k4102W
 name_discovery:
   confirmed_real: 1
   confirmed_star_cluster: 1
@@ -15,15 +16,16 @@ name_discovery:
   host: mw  
   type: GC
 age:
-  age: 11.1
-  age_em: 0.56
-  age_ep: 0.56
-  ref_age: Kruijssen2019MNRAS.486.3180K
+  age: 10.6
+  age_em: 0.6
+  age_ep: 0.6
+  ref_age: Weisz2026PASP..138k4102W
 distance:
-  distance_modulus: 20.376
-  distance_modulus_em: 0.062
-  distance_modulus_ep: 0.062
-  ref_distance: Baumgardt2021MNRAS.505.5957B
+  distance_modulus: 20.38
+  distance_modulus_em: 0.01
+  distance_modulus_ep: 0.01
+  distance_measurement_method: cmd
+  ref_distance: Weisz2026PASP..138k4102W
 m_v:
   apparent_magnitude_v: 14.27
   apparent_magnitude_v_em: 0.05
@@ -42,18 +44,13 @@ proper_motion:
   pmra_pmdec_corr: -0.22
   ref_proper_motion: Vasiliev2021MNRAS.505.5978V
 structure:
-  rhalf: 0.45
-  rhalf_em: 0.03
-  rhalf_ep: 0.03
-  spatial_units: arcmin
+  rhalf: 20.8
+  rhalf_em: 1.1
+  rhalf_ep: 1.2
+  spatial_units: arcsec
   spatial_model: plummer
-  ellipticity: 0.07
-  ellipticity_em: 0.05
-  ellipticity_ep: 0.05
-  position_angle: 42
-  position_angle_em: 23
-  position_angle_ep: 23
-  ref_structure: Munoz2018ApJ...860...66M
+  ellipticity_ul: 0.12
+  ref_structure: Weisz2026PASP..138k4102W
 structure_sersic:
   n_sersic: 1.08
   n_sersic_em: 0.13

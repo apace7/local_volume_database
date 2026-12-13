@@ -1,0 +1,33 @@
+key: m_031-hec_12
+table: gc_other
+location:
+  ra: 14.564167
+  dec: 38.050361
+  ref_location: Mackey2019MNRAS.484.1756M
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 2006
+  host: m_031
+  name: HEC12
+  ref_discovery:
+  - Mackey2006ApJ...653L.105M
+  - Huxor2008MNRAS.385.1989H
+  other_name:
+  - M31-EC4
+  type: GC
+structure:
+  rhalf: 8.78
+  spatial_units: arcsec
+  ref_structure: Tanvir2012MNRAS.422..162T
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 18.31
+  mean_ebv: 0.049
+  ref_m_v: Huxor2014MNRAS.442.2165H
+velocity:
+  vlos_systemic: -288
+  vlos_systemic_em: 2
+  vlos_systemic_ep: 2
+  ref_vlos: Veljanoski2014MNRAS.442.2929V

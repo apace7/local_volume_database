@@ -1,0 +1,30 @@
+key: m_031-hec_13
+table: gc_other
+location:
+  ra: 14.571250
+  dec: 37.230500
+  ref_location: Mackey2019MNRAS.484.1756M
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 2008
+  host: m_031
+  name: HEC13
+  ref_discovery:
+  - Huxor2008MNRAS.385.1989H
+  type: GC
+structure:
+  rhalf: 5.45
+  spatial_units: arcsec
+  ref_structure: Huxor2014MNRAS.442.2165H
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 18.93
+  mean_ebv: 0.048
+  ref_m_v: Huxor2014MNRAS.442.2165H
+velocity:
+  vlos_systemic: -366
+  vlos_systemic_em: 5
+  vlos_systemic_ep: 5
+  ref_vlos: Veljanoski2014MNRAS.442.2929V
