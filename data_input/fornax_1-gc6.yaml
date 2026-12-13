@@ -7,7 +7,7 @@ location:
   ra_ep: 0.0002
   dec_em: 0.0003
   dec_ep: 0.0003
-  ref_location: Crociati2026arXiv260827270C
+  ref_location: Crociati2027MNRAS.554g2189C
 name_discovery:
   confirmed_star_cluster: 1
   confirmed_real: 1
@@ -26,20 +26,18 @@ structure:
   rhalf_ep: 1.48
   spatial_units: arcsec
   spatial_model: Plummer
-  ellipticity: 0.14
-  ellipticity_em: 0.10
-  ellipticity_ep: 0.12
+  ellipticity_ul: 0.26
   position_angle: 58.7
   position_angle_em: 44.0
   position_angle_ep: 103.9
-  ref_structure: Crociati2026arXiv260827270C
+  ref_structure: Crociati2027MNRAS.554g2189C
 distance:
   distance_fixed_host: True
 m_v:
   apparent_magnitude_v: 15.77
   apparent_magnitude_v_em: 0.40
   apparent_magnitude_v_ep: 0.40
-  ref_m_v: Crociati2026arXiv260827270C
+  ref_m_v: Crociati2027MNRAS.554g2189C
 proper_motion:
   pmra: 0.392
   pmra_em: 0.026
@@ -49,21 +47,19 @@ proper_motion:
   pmdec_ep: 0.042
   ref_proper_motion: Pace2021ApJ...923...77P
 metallicity_spectroscopic:
-  metallicity_spectroscopic: -0.61
-  metallicity_spectroscopic_em: 0.02
-  metallicity_spectroscopic_ep: 0.02
-  metallicity_spectroscopic_sigma: 0.07
-  metallicity_spectroscopic_sigma_em: 0.01
-  metallicity_spectroscopic_sigma_ep: 0.02
-  ref_metallicity_spectroscopic: Crociati2026arXiv260827270C
+  metallicity_spectroscopic: -0.63
+  metallicity_spectroscopic_em: 0.03
+  metallicity_spectroscopic_ep: 0.03
+  metallicity_spectroscopic_sigma_ul: 0.04
+  ref_metallicity_spectroscopic: Crociati2027MNRAS.554g2189C
 velocity:
-  vlos_systemic: 50.9
-  vlos_systemic_em: 0.8
-  vlos_systemic_ep: 0.7
-  vlos_sigma: 3.2
-  vlos_sigma_em: 1.5
+  vlos_systemic: 50.8
+  vlos_systemic_em: 0.7
+  vlos_systemic_ep: 0.8
+  vlos_sigma: 3.3
+  vlos_sigma_em: 1.9
   vlos_sigma_ep: 1.4
-  ref_vlos: Crociati2026arXiv260827270C
+  ref_vlos: Crociati2027MNRAS.554g2189C
 age:
   age: 3
-  ref_age: Crociati2026arXiv260827270C
+  ref_age: Crociati2027MNRAS.554g2189C

@@ -13,6 +13,9 @@ name_discovery:
   ref_discovery:
   - Huxor2008MNRAS.385.1989H
   type: GC
+notes:
+- Velocity, age and metallicity from pPXF full spectral fitting of a Keck/KCWI integrated spectrum; the metallicity is [Z/H] and the uncertainties are formal pPXF errors that exclude systematics \citep{Forbes2024PASA...41...44F}.
+- Previous velocity -396 +/- 10 km/s \citep{Veljanoski2014MNRAS.442.2929V}; Zhou et al. (2011) found -412 +/- 33 km/s, age 13.6 (+1.4/-1.7) Gyr and [Fe/H] = -1.80 +/- 0.18 \citep{Forbes2024PASA...41...44F}.
 structure:
   rhalf: 0.77
   spatial_units: arcsec
@@ -24,7 +27,17 @@ m_v:
   mean_ebv: 0.066
   ref_m_v: Huxor2014MNRAS.442.2165H
 velocity:
-  vlos_systemic: -396
-  vlos_systemic_em: 10
-  vlos_systemic_ep: 10
-  ref_vlos: Veljanoski2014MNRAS.442.2929V
+  vlos_systemic: -379
+  vlos_systemic_em: 1.9
+  vlos_systemic_ep: 1.9
+  ref_vlos: Forbes2024PASA...41...44F
+metallicity_spectroscopic:
+  metallicity_spectroscopic: -1.88
+  metallicity_spectroscopic_em: 0.04
+  metallicity_spectroscopic_ep: 0.05
+  ref_metallicity_spectroscopic: Forbes2024PASA...41...44F
+age:
+  age: 8.2
+  age_em: 1.0
+  age_ep: 0.8
+  ref_age: Forbes2024PASA...41...44F

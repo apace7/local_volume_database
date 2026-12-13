@@ -26,6 +26,10 @@ data/misc_host.csv
 data/comb_all.csv
 data/comb_all.ecsv
 
+testing/
+testing_plots/
+data_input_new/
+
 # Distribution / packaging
 .Python
 build/
