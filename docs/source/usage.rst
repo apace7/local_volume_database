@@ -268,6 +268,10 @@ Most keys are single entries, and several keys are lists (especially other_name,
 
   * **pmra_pmdec_corr** -- correlation between pmra, pmdec, unitless [-1, 1]. 
 
+  * **pmra_zeropoint** -- zeropoint of pmra. Generally for Gaia based datasets. The corrected proper motions are defined as: pmra_corrected = pmra - pmra_zeropoint
+
+  * **pmdec_zeropoint** -- zeropoint of pmdec. Generally for Gaia based datasets. The corrected proper motions are defined as: pmdec_corrected = pmdec - pmdec_zeropoint
+
   * **ref_proper_motion** -- reference
 
 * **spectroscopic_metallicity** -- YAML collection
