@@ -197,7 +197,13 @@ Most keys are single entries, and several keys are lists (especially other_name,
   
   * **type** -- Morphological type. This includes: dSph, dIrr, NSC=Nuclear star cluster, GC=Globular Cluster (this is not the full set of options). This key is generally incomplete.
 
-  * **name_lvg** -- exact name in the Catalog and Atlas of Local Volume galaxies (`LVG <https://www.sao.ru/lv/lvgdb/>`_). To enable a join on the LVG identifiers.
+  * **name_lvg** -- exact name in the Catalog and Atlas of Local Volume galaxies (`LVG <https://www.sao.ru/lv/lvgdb/>`_). To enable a join on the LVG identifiers. Not commonly used.
+
+  * **name_hyperleda** -- exact name in HyperLeda catalog. Not commonly used.
+  
+  * **name_ned_lvs** -- exact name in NED LVS catalog. Not commonly used.
+  
+  * **name_sga** -- exact name in Siena Galaxy Atlas catalog. Not commonly used.
 
 * **notes** -- List of notes in LaTeX. The notes are added to the summary pdf. 
 
@@ -258,6 +264,8 @@ Most keys are single entries, and several keys are lists (especially other_name,
 
   * **vlos_sigma_central** -- central stellar velocity dispersion. [km/s]. Primarily for globular clusters.
   
+  * **vlos_rotation**-- stellar rotation [km/s]. 
+
   * **ref_vlos** -- reference
 
 * **proper_motion** -- YAML collection
@@ -274,7 +282,7 @@ Most keys are single entries, and several keys are lists (especially other_name,
 
   * **ref_proper_motion** -- reference
 
-* **spectroscopic_metallicity** -- YAML collection
+* **metallicity_spectroscopic** -- YAML collection
 
   * **metallicity_spectroscopic** -- mean metallicity
 
@@ -338,7 +346,7 @@ Most keys are single entries, and several keys are lists (especially other_name,
 
   * **position_angle** -- from EFF fit.
 
-  * **ref_structure_sersic**
+  * **ref_structure_eff**
 
 * **structure_plummer** -- YAML collection. 
 
@@ -364,7 +372,7 @@ Most keys are single entries, and several keys are lists (especially other_name,
 
   * **ref_structure_exponential**
 
-* **flux_HI** -- YAML collection.
+* **flux_HI** -- YAML collection. This is one of the few collections that has multiple 
 
   * **flux_HI** -- [Jy km/s]
 
@@ -376,7 +384,9 @@ Most keys are single entries, and several keys are lists (especially other_name,
 
   * **HI_line_width_50** -- line width measured at 50% of the peak of the HI line profile.
 
-  * **ref_flux_HI**
+  * **ref_flux_HI** -- reference for flux_HI and vlos_systemic_HI
+
+  * **ref_HI_kinematics** -- reference for vrot_HI, sigma_HI, and/or HI_line_width_50
 
 * **age** -- YAML collection.
   
@@ -460,7 +470,7 @@ pm_overview.csv  column description:
 * pmra: systemic proper motion [mas/yr] + (pmra_em and pmra_ep)
 * pmdec: systemic proper motion [mas/yr] + (pmdec_em and pmdec_ep)
 * pmra_pmdec_corr: correlation between errors [-1 to 1]
-* method: options [GAIA_EDR3, GAIA_DR2, HST, GaiaHub, Ground, SRG, GAIA_EDR3_HST, HST_Ground, GAIA_DR2_HST, HSC, maser, Euclid + Gaia]
+* method: options [GAIA_EDR3, GAIA_DR2, HST, GaiaHub, Ground, SRG, GAIA_EDR3_HST, HST_Ground, GAIA_DR2_HST, HSC, maser, Euclid + Gaia, GAIA_DR4, VVV]
 * citation: in text citation
 * comments: notes
 
