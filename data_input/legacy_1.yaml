@@ -1,0 +1,37 @@
+key: legacy_1
+table: gc_mw_new
+location:
+  ra: 160.7032
+  dec: -42.4351
+  ref_location: Wechsler2026arXiv261217300W
+name_discovery:
+  confirmed_star_cluster: 0
+  confirmed_real: 0
+  discovery_year: 2026
+  host: mw
+  name: Legacy 1
+  other_name:
+  - LSDR11 J1042-4226
+  ref_discovery:
+  - Wechsler2026arXiv261217300W
+  type: SC
+notes:
+- faint compact star cluster candidate from Legacy Surveys DR11 imaging (sqrt(TS)=6.7); 66 Gaia DR4 sources share a proper motion in a 3 arcmin aperture vs a median of 2 \citep{Wechsler2026arXiv261217300W}.
+structure:
+  rhalf: 0.79
+  rhalf_em: 0.14
+  rhalf_ep: 0.17
+  spatial_units: arcmin
+  spatial_model: king
+  ref_structure: Wechsler2026arXiv261217300W
+distance:
+  distance_modulus: 15.00
+  distance_measurement_method: cmd
+  ref_distance: Wechsler2026arXiv261217300W
+m_v:
+  apparent_magnitude_v: 15.92
+  ref_m_v: Wechsler2026arXiv261217300W
+proper_motion:
+  pmra: -3.34
+  pmdec: 1.55
+  ref_proper_motion: Wechsler2026arXiv261217300W

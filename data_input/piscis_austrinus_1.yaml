@@ -1,0 +1,39 @@
+key: piscis_austrinus_1
+table: dwarf_mw
+location:
+  ra: 329.4910
+  dec: -32.7085
+  ref_location: Wechsler2026arXiv261217300W
+name_discovery:
+  confirmed_dwarf: 0
+  confirmed_real: 0
+  discovery_year: 2026
+  host: mw
+  name: Piscis Austrinus I
+  other_name:
+  - LSDR11 J2157-3242
+  ref_discovery:
+  - Wechsler2026arXiv261217300W
+  abbreviation: PsAI
+  type: dSph
+notes:
+- dwarf galaxy candidate found in Legacy Surveys DR11 imaging (sqrt(TS)=8.5), co-moving group in Gaia DR4 proper motions with three BHB candidates \citep{Wechsler2026arXiv261217300W}.
+- rhalf is the azimuthally averaged (circularized) Plummer radius  \citep{Wechsler2026arXiv261217300W}.
+structure:
+  rhalf: 2.29
+  rhalf_em: 0.47
+  rhalf_ep: 0.55
+  spatial_units: arcmin
+  spatial_model: plummer
+  ref_structure: Wechsler2026arXiv261217300W
+distance:
+  distance_modulus: 19.54
+  distance_measurement_method: cmd
+  ref_distance: Wechsler2026arXiv261217300W
+m_v:
+  apparent_magnitude_v: 16.43
+  ref_m_v: Wechsler2026arXiv261217300W
+proper_motion:
+  pmra: -0.03
+  pmdec: -0.51
+  ref_proper_motion: Wechsler2026arXiv261217300W
