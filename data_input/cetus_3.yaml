@@ -16,6 +16,8 @@ name_discovery:
   - Homma2018PASJ...70S..18H
   abbreviation: CetIII
   type: dSph
+notes:
+- There is a typo is the published IAU name and the correct version is HSC J0205-0416.
 distance:
   distance_modulus: 22.0
   distance_modulus_em: 0.2

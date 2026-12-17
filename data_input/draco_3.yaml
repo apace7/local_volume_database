@@ -16,8 +16,12 @@ name_discovery:
   name: Draco III
   ref_discovery:
   - Smith2026arXiv261134775S
+  - Wechsler2026arXiv261217300W
   abbreviation: DraIII
   type: dSph
+  other_name:
+  - UNIONS J1841+7540
+  - LSDR11 J1841+7540
 distance:
   distance_modulus: 20.57
   distance_modulus_em: 0.57

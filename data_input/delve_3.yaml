@@ -15,6 +15,7 @@ name_discovery:
   ref_discovery:
   - Cerny2023ApJ...953....1C
   abbreviation: DEL3
+  type: UFSS
 notes:
 - Metallicity from bright star.
 distance:

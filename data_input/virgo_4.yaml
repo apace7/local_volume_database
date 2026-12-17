@@ -12,8 +12,11 @@ name_discovery:
   name: Virgo IV
   ref_discovery:
   - Wechsler2026arXiv261215439W
+  - Wechsler2026arXiv261217300W
   abbreviation: VirIV
   type: dSph
+  other_name:
+  - LSDR11 J1446-0523
 notes:
 - ellipticity consistent with zero; $M_V= -3.8$ from ugali richness, alternative Plummer star-count estimate gives $M_V = -4.3$ \citep{Wechsler2026arXiv261215439W}.
 structure:

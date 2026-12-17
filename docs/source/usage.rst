@@ -193,9 +193,9 @@ Most keys are single entries, and several keys are lists (especially other_name,
 
   * **ref_false_positive** -- list of references that shows an system is a false positive. This could include new dwarf galaxy searches that do not recover the system. This includes dwarf galaxies candidates that are later shown to be background galaxies. 
 
-  * **abbreviation** -- Common abbreviation for system (currently only for MW dwarf galaxies). 
+  * **abbreviation** -- Common abbreviation for system. Currently only for MW dwarf galaxies, gc_abmiguous, M#! dwarf galaxies. 
   
-  * **type** -- Morphological type. This includes: dSph, dIrr, NSC=Nuclear star cluster, GC=Globular Cluster (this is not the full set of options). This key is generally incomplete.
+  * **type** -- Morphological type. This include (but is not limited to): dSph = dwarf spheroidal, dIrr, NSC = Nuclear star cluster, GC = Globular Cluster, SC = star cluster, UFSS = ultra-faint stellar system (type for ambiguous systems), these systems are sometimes labeled dSph/SC. 
 
   * **name_lvg** -- exact name in the Catalog and Atlas of Local Volume galaxies (`LVG <https://www.sao.ru/lv/lvgdb/>`_). To enable a join on the LVG identifiers. Not commonly used.
 

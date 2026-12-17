@@ -19,6 +19,7 @@ name_discovery:
   ref_discovery:
   - Pai2026arXiv261210813P
   abbreviation: EriVI
+  type: dSph
 notes:
 - Distance modulus uncertainty combines the statistical (0.19 mag) and systematic (0.10 mag) errors in quadrature \citep{Pai2026arXiv261210813P}.
 - Isochrone metallicity is an upper limit, [Fe/H] < -2.45 \citep{Pai2026arXiv261210813P}.

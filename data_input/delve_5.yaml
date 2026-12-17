@@ -15,6 +15,7 @@ name_discovery:
   ref_discovery:
   - Cerny2023ApJ...953....1C
   abbreviation: DEL5
+  type: UFSS
 notes:
 - Proper motion measurement from \citet{Cerny2023ApJ...953....1C} shown to be false
   positive in \citet{Cerny2026arXiv260217652C}.

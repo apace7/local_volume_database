@@ -1,9 +1,13 @@
 key: delve_6
 table: gc_ambiguous
 location:
-  ra: 33.07
-  dec: -66.056
-  ref_location: Cerny2023ApJ...953L..21C
+  ra: 33.068
+  dec: -66.055
+  ra_em: 0.001
+  ra_ep: 0.001
+  dec_em: 0.001
+  dec_ep: 0.001
+  ref_location: Muller2026arXiv261226555M
 name_discovery:
   confirmed_real: 1
   confirmed_star_cluster: 0
@@ -13,19 +17,21 @@ name_discovery:
   ref_discovery:
   - Cerny2023ApJ...953L..21C
   abbreviation: DEL6
+  type: UFSS
 notes:
 - Metallicity from bright star.
+- Structure from a circular Plummer fit to deep GMOS-S imaging; an elliptical fit gives consistent half-light radius and center \citep{Muller2026arXiv261226555M}.
 distance:
   distance_modulus: 19.51
   distance_modulus_em: 0.16
   distance_modulus_ep: 0.11
   ref_distance: Cerny2023ApJ...953L..21C
 m_v:
-  apparent_magnitude_v: 18.01
-  apparent_magnitude_v_em: 0.6
-  apparent_magnitude_v_ep: 0.4
+  apparent_magnitude_v: 17.88
+  apparent_magnitude_v_em: 0.56
+  apparent_magnitude_v_ep: 0.46
   mean_ebv: 0.036
-  ref_m_v: Cerny2023ApJ...953L..21C
+  ref_m_v: Muller2026arXiv261226555M
 proper_motion:
   pmra: 0.92
   pmra_em: 0.39
@@ -36,14 +42,10 @@ proper_motion:
   pmra_pmdec_corr: -0.15
   ref_proper_motion: Cerny2026arXiv260217652C
 structure:
-  ellipticity_ul: 0.56
-  position_angle: 14.0
-  position_angle_em: 63.0
-  position_angle_ep: 40.0
-  ref_structure: Cerny2023ApJ...953L..21C
-  rhalf: 0.43
-  rhalf_em: 0.12
-  rhalf_ep: 0.18
+  ref_structure: Muller2026arXiv261226555M
+  rhalf: 0.34
+  rhalf_em: 0.06
+  rhalf_ep: 0.08
   spatial_model: plummer
   spatial_units: arcmin
 velocity:

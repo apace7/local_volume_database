@@ -18,6 +18,8 @@ name_discovery:
   - Smith2026arXiv261134775S
   abbreviation: BooVI
   type: dSph
+  other_name:
+  - UNIONS J1543+4000
 distance:
   distance_modulus: 20.21
   distance_modulus_em: 0.32

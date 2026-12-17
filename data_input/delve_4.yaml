@@ -15,6 +15,7 @@ name_discovery:
   ref_discovery:
   - Cerny2023ApJ...953....1C
   abbreviation: DEL4
+  type: UFSS
 age:
   age: 13.5
   ref_age: Cerny2023ApJ...953....1C

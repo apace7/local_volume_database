@@ -14,6 +14,7 @@ name_discovery:
   - Mau2020ApJ...890..136M
   - DrlicaWagner2020ApJ...893...47D
   abbreviation: DEL1
+  type: UFSS
 notes:
 - Distance updated in \citep{Simon2024ApJ...976..256S} based on new metallicity.
 - Very metal-poor and carbon-enchanced star which may suggest dwarf galaxy origin

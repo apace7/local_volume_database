@@ -1,8 +1,9 @@
 key: sdss_j1058+2843
 table: candidate
 location:
-  ra: 64.52166666666665  # [deg]
-  dec: 28.72756 # [deg]
+  ra: 164.5166667
+  dec: 28.7108333
+  ref_location: Liu2008A&A...477..139L
 name_discovery:
   discovery_year: 2008
   false_positive: 1
@@ -17,7 +18,7 @@ notes:
   - Detection/convergence parameters from \citep{Martin2008ApJ...684.1075M}.
   - Lack of detection in DES year 3/Pan-starrs DR1 search \citep{DrlicaWagner2020ApJ...893...47D}.
 structure:
-  rhalf: 3.1 # [arcmin]
+  rhalf: 3.1
   ref_structure: Martin2008ApJ...684.1075M
 distance:
   distance_modulus: 16.9
