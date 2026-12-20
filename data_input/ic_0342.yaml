@@ -4,11 +4,15 @@ location:
   ra: 56.70374999999999
   dec: 68.09583333333333
 name_discovery:
+  discovery_year: 1895
   name: IC 342
   other_name:
   - PGC013826
   - UGC02847
   name_lvg: IC0342
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
+  - Dreyer1895MmRAS..51..185D
 distance:
   distance_modulus: 26.80
   distance_modulus_em: 0.10

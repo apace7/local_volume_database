@@ -4,6 +4,7 @@ location:
   ra: 80.35987499999999
   dec: -69.94955555555556
 name_discovery:
+  discovery_year: 1888
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: lmc
@@ -11,6 +12,8 @@ name_discovery:
   type: GC
   other_name:
   - SL 414
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 distance:
   ref_distance: Milone2023A&A...672A.161M
   distance_modulus: 18.42

@@ -4,6 +4,7 @@ location:
   ra: 69.594875
   dec: -68.67217
 name_discovery:
+  discovery_year: 1888
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: lmc
@@ -13,6 +14,8 @@ name_discovery:
   - KMHK 23
   - LW 14
   - SL 10
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 distance:
   ref_distance: Milone2023A&A...672A.161M
   distance_modulus: 18.46

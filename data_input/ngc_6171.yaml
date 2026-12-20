@@ -23,6 +23,7 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_ep: 0.02
   ref_metallicity_spectroscopic: Ozdemir2026A&A...715A.389O
 name_discovery:
+  discovery_year: 1888
   confirmed_real: 1
   confirmed_star_cluster: 1
   name: NGC 6171
@@ -30,6 +31,8 @@ name_discovery:
   - M107
   host: mw
   type: GC
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 proper_motion:
   pmra: -1.939
   pmra_em: 0.025

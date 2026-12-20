@@ -10,6 +10,7 @@ name_discovery:
   name: NGC 5824
   ref_discovery:
   - Dunlop1828RSPT..118..113D
+  - Dreyer1888MmRAS..49....1D
   discovery_year: 1828  
   type: GC
 age:

@@ -4,6 +4,7 @@ location:
   ra: 85.98558
   dec: -69.18136
 name_discovery:
+  discovery_year: 1888
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: lmc
@@ -12,6 +13,8 @@ name_discovery:
   - ESO 57-33
   - KMHK 1304
   - SL 686
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 structure:
   rhalf: 27.85
   rhalf_em: 0.99

@@ -4,6 +4,7 @@ location:
   ra: 169.733
   dec: 13.092
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   host: ngc_3627
@@ -13,6 +14,9 @@ name_discovery:
   - MESSIER 65
   - UGC 06328
   name_lvg: NGC3623
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 30.43
   distance_modulus_em: 0.2

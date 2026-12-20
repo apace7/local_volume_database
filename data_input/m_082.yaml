@@ -4,6 +4,7 @@ location:
   ra: 148.97458
   dec: 69.6825
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   host: m_081
@@ -12,6 +13,9 @@ name_discovery:
   - NGC 3034
   - PGC 028655
   - UGC 05322
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 27.79
   distance_modulus_em: 0.02

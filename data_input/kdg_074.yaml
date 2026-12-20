@@ -4,6 +4,7 @@ location:
   ra: 165.59083
   dec: 70.26389
 name_discovery:
+  discovery_year: 1968
   confirmed_dwarf: 1
   confirmed_real: 1
   host: m_081
@@ -11,6 +12,9 @@ name_discovery:
   other_name:
   - KKH066
   - PGC033305
+  ref_discovery:
+  - Karachentseva1968CoBAO..39...61K
+  - Karachentsev2001A&A...366..428K
 distance:
   distance_fixed_host: true
 m_v:

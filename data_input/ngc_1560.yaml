@@ -4,14 +4,17 @@ location:
   ra: 68.20791666666665
   dec: 71.88111111111111
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
-  discovery_year: 0
   host: ic_0342
   name: NGC 1560
   other_name:
   - PGC015488
   - UGC03060
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 27.38
   distance_modulus_em: 0.14

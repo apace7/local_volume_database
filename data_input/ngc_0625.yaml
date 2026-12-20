@@ -4,11 +4,14 @@ location:
   ra: 23.77083
   dec: -41.436389
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   name: NGC 625
   other_name:
   - PGC005896
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 28.02
   distance_modulus_em: 0.03

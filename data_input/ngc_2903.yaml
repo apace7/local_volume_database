@@ -4,6 +4,7 @@ location:
   ra: 143.04
   dec: 21.500556
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   name: NGC 2903
@@ -11,6 +12,9 @@ name_discovery:
   - PGC 027077
   - UGC 05079
   name_lvg: NGC2903
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 29.81
   ref_distance: Tully2009AJ....138..323T

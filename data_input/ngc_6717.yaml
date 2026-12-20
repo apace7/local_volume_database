@@ -23,6 +23,7 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_ep: 0.05
   ref_metallicity_spectroscopic: Geisler2025A&A...703A.267G
 name_discovery:
+  discovery_year: 1888
   confirmed_real: 1
   confirmed_star_cluster: 1
   name: NGC 6717
@@ -30,6 +31,8 @@ name_discovery:
   - Palomar 9
   host: mw
   type: GC
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 proper_motion:
   pmra: -3.125
   pmra_em: 0.027

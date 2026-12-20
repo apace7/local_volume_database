@@ -12,6 +12,8 @@ name_discovery:
   - Cam B
   - KK 44
   - PGC166084 
+  ref_discovery:
+  - Karachentseva1998A&AS..127..409K
 distance:
   distance_modulus: 27.72
   distance_modulus_em: 0.16

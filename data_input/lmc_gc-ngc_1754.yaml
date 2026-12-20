@@ -4,6 +4,7 @@ location:
   ra: 73.57875 
   dec: -70.44194444444445
 name_discovery:
+  discovery_year: 1888
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: lmc
@@ -11,6 +12,8 @@ name_discovery:
   other_name:
   - SL 91
   type: GC
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_fixed_host: True
 structure:

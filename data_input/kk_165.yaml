@@ -4,6 +4,7 @@ location:
   ra: 192.219583
   dec: 31.970278
 name_discovery:
+  discovery_year: 1998
   confirmed_dwarf: 1
   confirmed_real: 1
   host: ngc_4631
@@ -13,6 +14,8 @@ name_discovery:
   - PGC166145
   - dw1248+3158
   name_lvg: KK165
+  ref_discovery:
+  - Karachentseva1998A&AS..127..409K
 structure:
   rhalf: 15.63
   rhalf_em: 0.98

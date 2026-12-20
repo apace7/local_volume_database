@@ -4,12 +4,15 @@ location:
   ra: 49.3275
   dec: -41.108056
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   name: NGC 1291
   other_name:
   - PGC 12209
   name_lvg: NGC1291
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 29.79
   distance_modulus_em: 0.05

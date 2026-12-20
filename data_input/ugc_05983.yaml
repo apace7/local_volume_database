@@ -7,13 +7,15 @@ location:
 name_discovery:
   confirmed_dwarf: 1
   confirmed_real: 1
-  discovery_year: 2025
+  discovery_year: 1973
   host: ngc_3432
   name: UGC 5983
   other_name: 
   - KIG0447
   - PGC032617
   - MAGE J1052+3635
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
 notes:
 - MAGE J1052+3635 (UGC 05983) is in close proximity to NGC 3432; as such, the H I flux is more uncertain than reported in the literature \citep{Hunter2026ApJ..1011..265H}.
 structure:

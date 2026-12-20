@@ -6,7 +6,7 @@ location:
 name_discovery:
   confirmed_dwarf: 1
   confirmed_real: 1
-  discovery_year: 2022
+  discovery_year: 1910
   host: ngc_3627
   name: IC 2684
   name_lvg: IC2684
@@ -14,6 +14,8 @@ name_discovery:
   - PGC 34438
   - dw1117p1305
   - AGC 210220
+  ref_discovery:
+  - Dreyer1910MmRAS..59..105D
 distance:
   distance_fixed_host: true
   distance_measurement_method: host

@@ -4,6 +4,7 @@ location:
   ra: 18.720583
   dec: -71.55
 name_discovery:
+  discovery_year: 1888
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: smc
@@ -12,6 +13,8 @@ name_discovery:
   - Lindsay 67
   - Kron 46
   - ESO 51-12
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 structure:
   rhalf: 9.15
   rhalf_em: 1.45

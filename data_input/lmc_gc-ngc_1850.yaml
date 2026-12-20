@@ -4,11 +4,14 @@ location:
   ra: 77.188875
   dec: -68.76125
 name_discovery:
+  discovery_year: 1888
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: lmc
   name: NGC 1850
   type: GC
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 structure:
   rhalf: 22.98
   rhalf_em: 0.74

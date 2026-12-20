@@ -4,6 +4,7 @@ location:
   ra: 15.969792
   dec: -72.82556
 name_discovery:
+  discovery_year: 1888
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: smc
@@ -13,6 +14,8 @@ name_discovery:
   - Lindsay 72
   - ESO 29-29
   - OGLE-CL SMC 139
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 distance:
   ref_distance: Milone2023A&A...672A.161M
   distance_modulus: 18.98

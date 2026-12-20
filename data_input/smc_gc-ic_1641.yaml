@@ -4,6 +4,7 @@ location:
   ra: 17.41175
   dec: -71.7679
 name_discovery:
+  discovery_year: 1910
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: smc
@@ -13,6 +14,7 @@ name_discovery:
   - HW 62
   ref_discovery:
   - Hodge1974AJ.....79..858H
+  - Dreyer1910MmRAS..59..105D
   type: GC
 distance:
   ref_distance: Milone2023A&A...672A.161M

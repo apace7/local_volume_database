@@ -4,6 +4,7 @@ location:
   ra: 169.56708333333333  # [deg]
   dec: -32.81166666666666 # [deg]
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   name: NGC 3621
@@ -11,6 +12,9 @@ name_discovery:
   - PGC034554
   - ESO377-037
   - UGCA232
+  ref_discovery:
+  - Nilson1974UppOR...5....0N
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 29.11
   distance_modulus_em: 0.05

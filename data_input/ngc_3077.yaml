@@ -4,6 +4,7 @@ location:
   ra: 150.8375
   dec: 68.73389
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   host: m_081
@@ -11,6 +12,9 @@ name_discovery:
   other_name:
   - PGC029146
   - UGC05398
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
+  - Dreyer1888MmRAS..49....1D
 structure:
   rhalf: 2.3167
   spatial_units: arcmin

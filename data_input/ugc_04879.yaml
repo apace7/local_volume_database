@@ -14,6 +14,7 @@ name_discovery:
   ref_discovery:
   - Kopylov2008MNRAS.387L..45K
   - VorontsovVelyaminov1959VV....C......0V
+  - Nilson1973ugcg.book.....N
   type: dIrr/dSph
 notes:
 - Defines $R_{LG}$ \citep{McConnachie2012AJ....144....4M}

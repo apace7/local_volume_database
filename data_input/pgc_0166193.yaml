@@ -12,6 +12,8 @@ name_discovery:
   host: ngc_6946
   other_name:
   - KK 252
+  ref_discovery:
+  - Karachentseva1998A&AS..127..409K
 velocity:
   vlos_systemic: 131
   vlos_systemic_em: 4

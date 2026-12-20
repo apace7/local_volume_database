@@ -4,11 +4,14 @@ location:
   ra: 199.112885
   dec: 17.700251
 name_discovery:
+  discovery_year: 1888
   confirmed_real: 1
   confirmed_star_cluster: 1
   name: NGC 5053
   host: mw
   type: GC
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 age:
   age: 12.68
   age_em: 0.47

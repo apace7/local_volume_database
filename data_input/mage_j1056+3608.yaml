@@ -1,0 +1,48 @@
+key: mage_j1056+3608
+table: dwarf_local_field_distant
+location:
+  ra: 164.1689
+  dec: 36.1392
+  ref_location: Hunter2025ApJ...989...58H
+name_discovery:
+  confirmed_dwarf: 1
+  confirmed_real: 1
+  discovery_year: 2025
+  host: ngc_3432
+  name: MAGE J1056+3608
+  name_lvg: HS1053+3624
+  name_ned_lvs: GALEXASC J105640.50+360822.9
+  other_name:
+  - HS 1053+3624
+  - GALEXASC J105640.50+360822.9
+  ref_discovery:
+  - Hunter2025ApJ...989...58H
+structure:
+  rhalf: 9.8
+  rhalf_em: 0.1
+  rhalf_ep: 0.1
+  spatial_units: arcsec
+  ellipticity: 0.60
+  ellipticity_em: 0.01
+  ellipticity_ep: 0.01
+  ref_structure: Hunter2025ApJ...989...58H
+distance:
+  distance_modulus: 29.82
+  distance_measurement_method: trgb
+  ref_distance: Karachentsev2013AJ....145..101K
+m_v:
+  apparent_magnitude_v: 17.08
+  ref_m_v: Hunter2025ApJ...989...58H
+velocity:
+  vlos_systemic: 567
+  vlos_systemic_em: 30
+  vlos_systemic_ep: 30
+  ref_vlos: Hunter2026ApJ..1011..265H
+flux_HI:
+  flux_HI: 2.57
+  flux_HI_em: 0.07
+  flux_HI_ep: 0.07
+  vlos_systemic_HI: 567
+  vlos_systemic_HI_em: 30
+  vlos_systemic_HI_ep: 30
+  ref_flux_HI: Hunter2026ApJ..1011..265H

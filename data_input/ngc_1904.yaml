@@ -4,6 +4,7 @@ location:
   ra: 81.045837
   dec: -24.524416
 name_discovery:
+  discovery_year: 1888
   confirmed_real: 1
   confirmed_star_cluster: 1
   name: NGC 1904
@@ -11,6 +12,8 @@ name_discovery:
   - M79
   host: mw
   type: GC
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 age:
   age: 11.14
   age_em: 0.9

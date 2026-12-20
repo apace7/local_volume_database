@@ -4,6 +4,7 @@ location:
   ra: 183.530833
   dec: 66.092222
 name_discovery:
+  discovery_year: 1973
   confirmed_dwarf: 1
   confirmed_real: 1
   host: ngc_4605
@@ -12,6 +13,9 @@ name_discovery:
   - PGC039058
   - KKH 77
   name_lvg: UGC07242
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
+  - Karachentsev2001A&A...366..428K
 distance:
   distance_modulus: 28.68
   distance_modulus_em: 0.03

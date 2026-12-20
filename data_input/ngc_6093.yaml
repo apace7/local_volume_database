@@ -4,6 +4,7 @@ location:
   ra: 244.26004
   dec: -22.976084
 name_discovery:
+  discovery_year: 1888
   confirmed_real: 1
   confirmed_star_cluster: 1
   name: NGC 6093
@@ -11,6 +12,8 @@ name_discovery:
   - M80
   host: mw
   type: GC
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 age:
   age: 13.02
   age_em: 0.56

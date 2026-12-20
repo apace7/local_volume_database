@@ -4,10 +4,13 @@ location:
   ra: 17.07320833333333
   dec: -72.88438888888889
 name_discovery:
+  discovery_year: 1888
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: smc
   name: NGC 419
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 structure:
   rhalf: 2.19
   spatial_units: arcsec

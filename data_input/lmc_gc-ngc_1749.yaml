@@ -4,6 +4,7 @@ location:
   ra: 73.736375
   dec: -68.18864
 name_discovery:
+  discovery_year: 1888
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: lmc
@@ -12,6 +13,8 @@ name_discovery:
   - ESO 56-26
   - KMHK 254
   - SL 93
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 distance:
   ref_distance: Milone2023A&A...672A.161M
   distance_modulus: 18.3

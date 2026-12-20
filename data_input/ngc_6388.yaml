@@ -4,11 +4,14 @@ location:
   ra: 264.071777
   dec: -44.7355
 name_discovery:
+  discovery_year: 1888
   confirmed_real: 1
   confirmed_star_cluster: 1
   name: NGC 6388
   host: mw
   type: GC
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 age:
   age: 12.03
   age_em: 1.02

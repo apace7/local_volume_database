@@ -4,6 +4,7 @@ location:
   ra: 169.185833
   dec: -32.651111
 name_discovery:
+  discovery_year: 1998
   confirmed_dwarf: 0
   confirmed_real: 0
   host: ngc_3621
@@ -11,6 +12,7 @@ name_discovery:
   other_name:
   - PGC 166110
   ref_discovery:
+  - Karachentseva1998A&AS..127..409K
   - Karachentsev2025PASA...42...26K
   type: Sph
 structure:

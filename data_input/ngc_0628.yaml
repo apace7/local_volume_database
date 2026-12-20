@@ -4,6 +4,7 @@ location:
   ra: 24.172083
   dec: 15.786667
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   name: NGC 628
@@ -12,6 +13,9 @@ name_discovery:
   - UGC 1149
   - MESSIER074
   name_lvg: NGC0628
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 29.95
   distance_modulus_em: 0.04

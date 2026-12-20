@@ -4,11 +4,14 @@ location:
   ra: 208.7031
   dec: 35.8378
 name_discovery:
+  discovery_year: 1973
   confirmed_dwarf: 1
   confirmed_real: 1
   name: UGC 8833
   other_name:
   - PGC049452
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
 distance:
   distance_modulus: 27.69
   distance_modulus_em: 0.05

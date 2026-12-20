@@ -12,6 +12,9 @@ name_discovery:
   - DDO063
   - PGC027605
   - UGC05139
+  ref_discovery:
+  - vandenBergh1959PDDO....2..147V
+  - Nilson1973ugcg.book.....N
 distance:
   distance_modulus: 28.02
   distance_modulus_em: 0.03

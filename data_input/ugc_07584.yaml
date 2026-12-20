@@ -1,0 +1,48 @@
+key: ugc_07584
+table: dwarf_local_field_distant
+location:
+  ra: 187.0131
+  dec: 22.5881
+  ref_location: Hunter2025ApJ...989...58H
+name_discovery:
+  confirmed_dwarf: 1
+  confirmed_real: 1
+  discovery_year: 1973
+  host: ngc_4455
+  name: UGC 7584
+  name_lvg: UGC07584
+  name_ned_lvs: UGC 07584
+  other_name:
+  - MAGE J1228+2235
+  - PGC 40943
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
+  - Hunter2025ApJ...989...58H
+structure:
+  rhalf: 12.3
+  rhalf_em: 0.1
+  rhalf_ep: 0.1
+  spatial_units: arcsec
+  ellipticity: 0.32
+  ellipticity_em: 0.01
+  ellipticity_ep: 0.01
+  ref_structure: Hunter2025ApJ...989...58H
+distance:
+  distance_fixed_host: true
+  distance_measurement_method: host
+m_v:
+  apparent_magnitude_v: 15.52
+  ref_m_v: Hunter2025ApJ...989...58H
+velocity:
+  vlos_systemic: 602
+  vlos_systemic_em: 12
+  vlos_systemic_ep: 12
+  ref_vlos: Hunter2026ApJ..1011..265H
+flux_HI:
+  flux_HI: 3.28
+  flux_HI_em: 0.05
+  flux_HI_ep: 0.05
+  vlos_systemic_HI: 602
+  vlos_systemic_HI_em: 12
+  vlos_systemic_HI_ep: 12
+  ref_flux_HI: Hunter2026ApJ..1011..265H

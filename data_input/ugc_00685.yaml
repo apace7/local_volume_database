@@ -4,12 +4,15 @@ location:
   ra: 16.84292
   dec: 16.68389
 name_discovery:
+  discovery_year: 1973
   confirmed_dwarf: 1
   confirmed_real: 1
   name: UGC 685
   name_lvg: UGC00685
   other_name:
   - PGC 003974
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
 structure:
   rhalf: 23.46
   rhalf_em: 1.14

@@ -15,6 +15,7 @@ name_discovery:
   type: dSph
   ref_discovery:
   - Karachentsev1994A&AT....6....1K
+  - Karachentseva1998A&AS..127..409K
 distance:
   distance_modulus: 27.90
   distance_modulus_em: 0.02

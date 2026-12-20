@@ -19,6 +19,7 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_ep: 0.01
   ref_metallicity_spectroscopic: Johnson2018AJ....155...71J
 name_discovery:
+  discovery_year: 1888
   confirmed_real: 1
   confirmed_star_cluster: 1
   name: NGC 6569
@@ -26,6 +27,8 @@ name_discovery:
   - ESO 456-77
   host: mw
   type: GC
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 proper_motion:
   pmra: -4.125
   pmra_em: 0.028

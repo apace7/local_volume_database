@@ -4,15 +4,17 @@ location:
   ra: 87.05508
   dec: -71.4797
 name_discovery:
+  discovery_year: 1888
   confirmed_star_cluster: 1
   confirmed_real: 1
-  discovery_year: 0
   host: lmc
   name: NGC 2121
   other_name:
   - SL 725
   - LW 303
   type: GC
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 structure:
   rhalf: 1.225
   spatial_units: arcmin

@@ -14,6 +14,8 @@ name_discovery:
   - DDO 75
   ref_discovery:
   - Zwicky1942PhRv...61..489Z
+  - Nilson1974UppOR...5....0N
+  - vandenBergh1959PDDO....2..147V
   type: dIrr
 notes:
 - Loose NGC 3109 subgroup \citep{McConnachie2012AJ....144....4M}

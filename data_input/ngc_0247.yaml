@@ -4,6 +4,7 @@ location:
   ra:  11.78562
   dec: -20.76039
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   host: ngc_0253
@@ -12,6 +13,9 @@ name_discovery:
   - ESO540-022
   - PGC002758
   - UGCA011
+  ref_discovery:
+  - Nilson1974UppOR...5....0N
+  - Dreyer1888MmRAS..49....1D
 structure:
   rhalf: 237.2
   rhalf_em: 11.1

@@ -11,6 +11,7 @@ name_discovery:
   name: NGC 2419
   ref_discovery:
   - Herschel1802RSPT...92..477H
+  - Dreyer1888MmRAS..49....1D
   type: GC
 notes:
 - discovered by W. Herschel in 1788

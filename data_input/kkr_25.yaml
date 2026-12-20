@@ -14,11 +14,13 @@ name_discovery:
   - Karachentseva1999A&AS..135..221K
   - Karachentsev2001A&A...379..407K
   type: dIrr/dSph
+  other_name:
+  - PGC 2801026
 distance:
   distance_modulus: 26.42
   distance_modulus_em: 0.07
   distance_modulus_ep: 0.07
-  ref_distance: McConnachie2012AJ....144....4M
+  ref_distance: Makarov2012MNRAS.425..709M
 flux_HI:
   flux_HI_ul: 0.7
   ref_flux_HI: Putman2021ApJ...913...53P

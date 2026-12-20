@@ -4,6 +4,7 @@ location:
   ra: 298.443726
   dec: 18.779194
 name_discovery:
+  discovery_year: 1888
   confirmed_real: 1
   confirmed_star_cluster: 1
   name: NGC 6838
@@ -11,6 +12,8 @@ name_discovery:
   - M71
   host: mw
   type: GC
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 age:
   age: 12.4
   age_em: 0.55

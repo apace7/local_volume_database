@@ -4,6 +4,7 @@ location:
   ra: 189.6681
   dec: 32.7651
 name_discovery:
+  discovery_year: 1974
   confirmed_dwarf: 1
   confirmed_real: 1
   name: UGCA 292
@@ -11,6 +12,8 @@ name_discovery:
   - PGC 042275
   - dw1238p3245
   - CVn I dwA 
+  ref_discovery:
+  - Nilson1974UppOR...5....0N
 structure:
   rhalf: 31.65
   rhalf_em: 1.71

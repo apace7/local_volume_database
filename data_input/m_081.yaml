@@ -4,6 +4,7 @@ location:
   ra: 148.8883
   dec: 69.065278
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   name: M81
@@ -13,6 +14,9 @@ name_discovery:
   - PGC 28630
   - MCG+12-10-010
   - Bode's Galaxy
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 27.79
   distance_modulus_em: 0.04

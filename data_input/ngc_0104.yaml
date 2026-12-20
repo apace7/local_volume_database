@@ -27,11 +27,14 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_sigma_ep: 0.001
   ref_metallicity_spectroscopic: Latour2025A&A...694A.248L
 name_discovery:
+  discovery_year: 1888
   confirmed_real: 1
   confirmed_star_cluster: 1
   name: NGC 104
   host: mw
   type: GC
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 proper_motion:
   pmra: 5.252
   pmra_em: 0.021

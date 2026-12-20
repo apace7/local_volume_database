@@ -1,0 +1,42 @@
+key: ugc_03974
+table: dwarf_local_field_distant
+location:
+  ra: 115.47917
+  dec: 16.80056
+  ref_location: Karachentsev2013AJ....145..101K
+name_discovery:
+  confirmed_dwarf: 1
+  confirmed_real: 1
+  discovery_year: 1959
+  name: UGC 3974
+  other_name:
+  - DDO 47
+  - PGC 21600
+  name_lvg: DDO047
+  name_ned_lvs: UGC 03974
+  ref_discovery:
+  - vandenBergh1959PDDO....2..147V
+  - Nilson1973ugcg.book.....N
+  type: dIrr
+notes:
+- V-band magnitude estimated from the B-band magnitude of \citet{Karachentsev2013AJ....145..101K} with $V = B - 0.31$.
+structure:
+  diameter_holmberg: 4.68
+  spatial_units: arcmin
+  ellipticity: 0.15
+  ref_structure: Karachentsev2013AJ....145..101K
+distance:
+  distance_modulus: 29.51
+  distance_modulus_em: 0.02
+  distance_modulus_ep: 0.02
+  distance_measurement_method: trgb
+  ref_distance: Tully2009AJ....138..323T
+m_v:
+  apparent_magnitude_v: 13.29
+  apparent_magnitude_b: 13.6
+  ref_m_v: Karachentsev2013AJ....145..101K
+velocity:
+  vlos_systemic: 272
+  vlos_systemic_em: 1
+  vlos_systemic_ep: 1
+  ref_vlos: Springob2005ApJS..160..149S

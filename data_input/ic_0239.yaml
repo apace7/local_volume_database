@@ -4,12 +4,15 @@ location:
   ra: 39.116
   dec: 38.969
 name_discovery:
+  discovery_year: 1895
   confirmed_dwarf: 1
   confirmed_real: 1
   host: ngc_1023
   name: IC239
   other_name:
   - PGC 9899
+  ref_discovery:
+  - Dreyer1895MmRAS..51..185D
 distance:
   distance_fixed_host: true
   distance_measurement_method: host

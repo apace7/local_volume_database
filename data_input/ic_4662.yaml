@@ -22,6 +22,7 @@ name_discovery:
   - ESO 102-G014
   ref_discovery:
   - Lunt1902MNRAS..62..468L
+  - Dreyer1910MmRAS..59..105D
   type: dIrr
 structure:
   ellipticity: 0.27

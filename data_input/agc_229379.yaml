@@ -1,0 +1,50 @@
+key: agc_229379
+table: dwarf_local_field_distant
+location:
+  ra: 187.6425
+  dec: 23.2061
+  ref_location: Hunter2025ApJ...989...58H
+name_discovery:
+  confirmed_dwarf: 1
+  confirmed_real: 1
+  host: ngc_4455
+  name: AGC 229379
+  name_lvg: AGC229379
+  name_ned_lvs: SDSS J123034.00+231219.9
+  other_name:
+  - MAGE J1230+2312b
+  - PGC 5808780
+  - SDSS J123034.00+231219.9
+  ref_discovery:
+  - Hunter2025ApJ...989...58H
+structure:
+  rhalf: 6.9
+  rhalf_em: 0.1
+  rhalf_ep: 0.1
+  spatial_units: arcsec
+  ellipticity: 0.11
+  ellipticity_em: 0.01
+  ellipticity_ep: 0.01
+  ref_structure: Hunter2025ApJ...989...58H
+distance:
+  distance_modulus: 29.14
+  distance_modulus_em: 0.09
+  distance_modulus_ep: 0.09
+  distance_measurement_method: trgb
+  ref_distance: Tully2009AJ....138..323T
+m_v:
+  apparent_magnitude_v: 18.18
+  ref_m_v: Hunter2025ApJ...989...58H
+velocity:
+  vlos_systemic: 624
+  vlos_systemic_em: 11
+  vlos_systemic_ep: 11
+  ref_vlos: Hunter2026ApJ..1011..265H
+flux_HI:
+  flux_HI: 0.38
+  flux_HI_em: 0.04
+  flux_HI_ep: 0.04
+  vlos_systemic_HI: 624
+  vlos_systemic_HI_em: 11
+  vlos_systemic_HI_ep: 11
+  ref_flux_HI: Hunter2026ApJ..1011..265H

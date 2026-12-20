@@ -5,10 +5,13 @@ location:
   dec: -8.433514
   ref_location: Makarov2014A&A...570A..13M
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   name: NGC 1042
   name_hyperleda: NGC1042
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 velocity:
   vlos_systemic: 1371
   vlos_systemic_em: 1

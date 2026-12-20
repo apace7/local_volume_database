@@ -4,6 +4,7 @@ location:
   ra: 85.53
   dec: -69.207497
 name_discovery:
+  discovery_year: 1888
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: lmc
@@ -12,6 +13,8 @@ name_discovery:
   - ESO 57-25
   - KMHK 1257
   - SL 662
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_fixed_host: True
   distance_measurement_method: host

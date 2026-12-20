@@ -4,10 +4,13 @@ location:
   ra: 76.05595833333332
   dec: -66.43380555555557
 name_discovery:
+  discovery_year: 1888
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: lmc
   name: NGC 1818
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 distance:
   ref_distance: Milone2023A&A...672A.161M
   distance_modulus: 18.44

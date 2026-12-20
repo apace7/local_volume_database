@@ -15,6 +15,9 @@ name_discovery:
   - NGC6744A
   - dw1908-6343
   name_lvg: '[KK2000] 71'
+  discovery_year: 2000
+  ref_discovery:
+  - Karachentseva2000A&AS..146..359K
 structure:
   rhalf: 66.8
   rhalf_em: 3.3

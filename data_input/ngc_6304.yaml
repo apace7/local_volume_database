@@ -23,11 +23,14 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_ep: 0.06
   ref_metallicity_spectroscopic: Geisler2025A&A...703A.267G
 name_discovery:
+  discovery_year: 1888
   confirmed_real: 1
   confirmed_star_cluster: 1
   name: NGC 6304
   host: mw
   type: GC
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 proper_motion:
   pmra: -4.070
   pmra_em: 0.029

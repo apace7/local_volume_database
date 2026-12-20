@@ -4,12 +4,15 @@ location:
   ra: 190.533333
   dec: 32.541389
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   name: NGC4631
   other_name:
   - PGC042637
   name_lvg: NGC4631
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 29.33
   distance_modulus_em: 0.03

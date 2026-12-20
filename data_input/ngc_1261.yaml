@@ -24,11 +24,14 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_sigma: 0.06
   ref_metallicity_spectroscopic: Ceccarelli2024A&A...691A.226C
 name_discovery:
+  discovery_year: 1888
   confirmed_real: 1
   confirmed_star_cluster: 1
   name: NGC 1261
   host: mw
   type: GC
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 proper_motion:
   pmra: 1.596
   pmra_em: 0.025

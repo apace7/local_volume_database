@@ -4,11 +4,14 @@ location:
   ra: 225.077188
   dec: -82.213792
 name_discovery:
+  discovery_year: 1910
   confirmed_real: 1
   confirmed_star_cluster: 1
   name: IC 4499
   host: mw  
   type: GC
+  ref_discovery:
+  - Dreyer1910MmRAS..59..105D
 age:
   age: 12.0
   age_em: 0.75

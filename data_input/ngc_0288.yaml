@@ -4,11 +4,14 @@ location:
   dec: -26.582611
   ra: 13.1885
 name_discovery:
+  discovery_year: 1888
   confirmed_real: 1
   confirmed_star_cluster: 1
   name: NGC 288
   host: mw
   type: GC
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 age:
   age: 11.54
   age_em: 0.43

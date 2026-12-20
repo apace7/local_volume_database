@@ -4,6 +4,7 @@ location:
   ra: 24.936667
   dec: 15.899444
 name_discovery:
+  discovery_year: 1973
   confirmed_dwarf: 1
   confirmed_real: 1
   host: ngc_0628
@@ -12,6 +13,8 @@ name_discovery:
   - PGC 6150
   - AGC 1171
   name_lvg: UGC01171
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
 structure:
   rhalf: 17.1
   rhalf_em: 0.9

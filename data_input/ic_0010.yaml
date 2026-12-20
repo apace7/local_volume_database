@@ -31,6 +31,8 @@ name_discovery:
   - PGC001305
   ref_discovery:
   - Swift1888AN....120...33S
+  - Nilson1973ugcg.book.....N
+  - Dreyer1895MmRAS..51..185D
   type: dIrr
 notes:
 - Star formation history uncertainties are the total (random and systematic) uncertainties from \citet{Weisz2014ApJ...789..147W}.

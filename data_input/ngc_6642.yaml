@@ -18,6 +18,7 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_ep: 0.04
   ref_metallicity_spectroscopic: Geisler2025A&A...703A.267G
 name_discovery:
+  discovery_year: 1888
   confirmed_real: 1
   confirmed_star_cluster: 1
   name: NGC 6642
@@ -25,6 +26,8 @@ name_discovery:
   - MWSC 2941
   host: mw
   type: GC
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 proper_motion:
   pmra: -0.173
   pmra_em: 0.030

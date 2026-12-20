@@ -14,6 +14,8 @@ name_discovery:
   - Walsh2007ApJ...662L..83W
   abbreviation: BooII
   type: dSph
+  other_name:
+  - SDSS J1358+1251
 distance:
   distance_modulus: 18.1
   distance_modulus_em: 0.06

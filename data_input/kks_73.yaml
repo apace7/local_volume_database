@@ -6,12 +6,13 @@ location:
 name_discovery:
   confirmed_dwarf: 0
   confirmed_real: 0
-  discovery_year: 2025
+  discovery_year: 2000
   host: ngc_6744
-  name: KKs73
+  name: KKs 73
   other_name:
   - PGC 2815834
   ref_discovery:
+  - Karachentseva2000A&AS..146..359K
   - Karachentsev2025PASA...42...26K
   type: Irr
 structure:

@@ -4,6 +4,7 @@ location:
   ra: 190.99
   dec: 32.170278
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   host: ngc_4631
@@ -11,6 +12,8 @@ name_discovery:
   other_name:
   - PGC042863
   name_lvg: NGC4656
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 29.51
   distance_modulus_em: 0.07

@@ -15,6 +15,8 @@ name_discovery:
   # ref_discovery:
   # - list
   type: SA(s)d
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 structure:
   rhalf: 88.9
   rhalf_em: 5.5

@@ -13,6 +13,9 @@ name_discovery:
   - PGC048937
   - HIPASS J1348-53
   - ESO 174-G?001
+  discovery_year: 2000
+  ref_discovery:
+  - Karachentseva2000A&AS..146..359K
 distance:
   distance_modulus: 27.78
   ref_distance: Karachentsev2013AJ....145..101K

@@ -21,6 +21,7 @@ name_discovery:
   - UKS 1215-794
   ref_discovery:
   - Pickering1908AnHar..60..147P
+  - Dreyer1910MmRAS..59..105D
   type: dIrr
 structure:
   ellipticity: 0.52

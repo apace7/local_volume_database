@@ -4,12 +4,15 @@ location:
   ra: 163.2333825
   dec: 69.547753
 name_discovery:
+  discovery_year: 1968
   confirmed_dwarf: 1
   confirmed_real: 1
   host: m_081
   name: KDG 73
   other_name:
   - PGC 032667
+  ref_discovery:
+  - Karachentseva1968CoBAO..39...61K
 distance:
   distance_modulus: 27.96
   distance_modulus_em: 0.14

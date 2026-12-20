@@ -5,12 +5,15 @@ location:
   dec: 35.61258
   ref_location: Zaritsky2023ApJS..267...27Z
 name_discovery:
+  discovery_year: 1998
   confirmed_dwarf: 1
   confirmed_real: 1
   name: KK 166
   other_name:
   - PGC 166146
   name_lvg: KK166
+  ref_discovery:
+  - Karachentseva1998A&AS..127..409K
 structure:
   rhalf: 11.97
   spatial_units: arcsec

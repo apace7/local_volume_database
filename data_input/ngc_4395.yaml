@@ -4,6 +4,7 @@ location:
   ra: 186.4575
   dec: 33.546111
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   name: NGC 4395
@@ -11,6 +12,9 @@ name_discovery:
   - PGC040596
   - UGC07524
   name_lvg: NGC4395
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 28.39
   distance_modulus_em: 0.01

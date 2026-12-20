@@ -16,6 +16,7 @@ metallicity_spectroscopic:
   metallicity_spectroscopic: -1.77
   ref_metallicity_spectroscopic: Harris1996AJ....112.1487H
 name_discovery:
+  discovery_year: 1888
   confirmed_real: 1
   confirmed_star_cluster: 1
   name: NGC 6333
@@ -23,6 +24,8 @@ name_discovery:
   - M9
   host: mw
   type: GC
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 proper_motion:
   pmra: -2.18
   pmra_em: 0.026

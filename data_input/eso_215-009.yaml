@@ -12,6 +12,8 @@ name_discovery:
   - KKs 40
   - PGC490287
   name_lvg: ESO215-009
+  ref_discovery:
+  - Karachentseva2000A&AS..146..359K
 structure:
   rhalf: 28.3
   rhalf_em: 0.6

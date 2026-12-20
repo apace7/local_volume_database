@@ -16,6 +16,8 @@ name_discovery:
   - Regulus Dwarf
   ref_discovery:
   - Harrington1950PASP...62..118H
+  - Nilson1973ugcg.book.....N
+  - vandenBergh1959PDDO....2..147V
   abbreviation: LeoI
   type: dSph
 notes:

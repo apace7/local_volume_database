@@ -4,6 +4,7 @@ location:
   ra: 89.63375
   dec: -65.47739
 name_discovery:
+  discovery_year: 1888
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: lmc
@@ -12,6 +13,8 @@ name_discovery:
   - SL 803
   - LW 347
   type: GC
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 structure:
   rhalf: 0.68
   spatial_units: arcmin

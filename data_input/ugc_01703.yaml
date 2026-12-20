@@ -5,12 +5,15 @@ location:
   dec: 32.815
   ref_location: Cook2023ApJS..268...14C
 name_discovery:
+  discovery_year: 1973
   confirmed_dwarf: 1
   confirmed_real: 1
   name: UGC 1703
   other_name:
   - PGC 008484
   name_lvg: UGC01703
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
 distance:
   distance_modulus: 28.17
   distance_modulus_em: 0.03

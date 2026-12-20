@@ -4,6 +4,7 @@ location:
   ra: 151.308333
   dec: -7.718611
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   name: NGC 3115
@@ -11,6 +12,9 @@ name_discovery:
   - PGC 29265
   - UGCA 199
   name_lvg: NGC3115
+  ref_discovery:
+  - Nilson1974UppOR...5....0N
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 29.93
   distance_modulus_em: 0.09

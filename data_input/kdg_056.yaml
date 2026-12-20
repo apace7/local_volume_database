@@ -4,6 +4,7 @@ location:
   ra: 142.55375
   dec: 19.991667
 name_discovery:
+  discovery_year: 1968
   confirmed_dwarf: 1
   confirmed_real: 1
   host: ngc_2903
@@ -13,6 +14,9 @@ name_discovery:
   - PGC026972
   - dw0930+1959
   name_lvg: KDG056
+  ref_discovery:
+  - Karachentseva1968CoBAO..39...61K
+  - Karachentsev2001A&A...366..428K
 structure:
   rhalf: 12.70
   rhalf_em: 0.73

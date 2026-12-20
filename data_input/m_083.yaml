@@ -4,6 +4,7 @@ location:
   ra: 204.2504167
   dec: -29.8678
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   host: ngc_5128
@@ -13,6 +14,9 @@ name_discovery:
   - NGC5236
   - PGC048082
   - UGCA366
+  ref_discovery:
+  - Nilson1974UppOR...5....0N
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 28.45
   distance_modulus_em: 0.03

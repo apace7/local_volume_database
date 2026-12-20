@@ -12,6 +12,8 @@ name_discovery:
   - MAILYAN 048
   - PGC 028757
   - UGC 05336
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
 distance:
   distance_modulus: 27.93
   distance_modulus_em: 0.07

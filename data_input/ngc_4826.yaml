@@ -4,6 +4,7 @@ location:
   ra: 194.18416666666664
   dec: 21.684722222222224
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   name: NGC 4826
@@ -11,6 +12,9 @@ name_discovery:
   - M 64
   - PGC044182
   - UGC08062
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 28.22
   distance_modulus_em: 0.02

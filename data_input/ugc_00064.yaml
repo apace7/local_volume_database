@@ -4,12 +4,15 @@ location:
   ra: 1.933333
   dec: 40.875556
 name_discovery:
+  discovery_year: 1973
   confirmed_dwarf: 1
   confirmed_real: 1
   name: UGC 64
   other_name:
   - PGC000591
   name_lvg: UGC00064
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
 distance:
   distance_modulus: 29.56
   ref_distance: Anand2021AJ....162...80A

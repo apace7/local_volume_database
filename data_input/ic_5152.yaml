@@ -11,6 +11,7 @@ name_discovery:
   name: IC 5152
   ref_discovery:
   - Pickering1899ApJ.....9..173P
+  - Dreyer1910MmRAS..59..105D
   type: dIrr
 distance:
   distance_modulus: 26.45

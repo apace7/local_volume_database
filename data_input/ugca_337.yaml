@@ -4,6 +4,7 @@ location:
   ra: 198.244583
   dec: 41.786667
 name_discovery:
+  discovery_year: 1974
   confirmed_dwarf: 1
   confirmed_real: 1
   host: ngc_5055
@@ -14,6 +15,7 @@ name_discovery:
   name_lvg: KKH82
   ref_discovery:
   - Karachentsev2001A&A...366..428K
+  - Nilson1974UppOR...5....0N
 m_v:
   apparent_magnitude_v: 14.55
   apparent_magnitude_v_em: 0.09

@@ -6,11 +6,13 @@ location:
 name_discovery:
   confirmed_dwarf: 1
   confirmed_real: 1
-  discovery_year: 2022
+  discovery_year: 1910
   host: ngc_4565
   name: IC3571
   other_name:
   - PGC 2793674
+  ref_discovery:
+  - Dreyer1910MmRAS..59..105D
 distance:
   distance_fixed_host: true
   distance_measurement_method: host

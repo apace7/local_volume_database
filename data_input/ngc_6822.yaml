@@ -15,6 +15,9 @@ name_discovery:
   - Barnard's Galaxy
   ref_discovery:
   - Barnard1884AN....110..125B
+  - vandenBergh1959PDDO....2..147V
+  - Dreyer1888MmRAS..49....1D
+  - Dreyer1910MmRAS..59..105D
   type: dIrr
   abbreviation: NGC6822
 notes:

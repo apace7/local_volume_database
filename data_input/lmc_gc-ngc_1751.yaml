@@ -4,12 +4,15 @@ location:
   ra: 73.54995833333332
   dec: -69.80752777777778
 name_discovery:
+  discovery_year: 1888
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: lmc
   name: NGC 1751
   other_name:
   - SL 89
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 structure:
   rhalf: 4.5
   spatial_units: arcsec

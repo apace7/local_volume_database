@@ -4,6 +4,7 @@ location:
   ra: 67.42
   dec: -27.408611
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   name: NGC 1592
@@ -11,6 +12,8 @@ name_discovery:
   - ESO 421-002
   - PGC 15292
   name_lvg: NGC1592
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 29.80
   ref_distance: Karachentsev2013AJ....145..101K

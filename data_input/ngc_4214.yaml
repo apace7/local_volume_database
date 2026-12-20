@@ -4,6 +4,7 @@ location:
   ra: 183.9132
   dec: 36.3274
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   name: NGC 4214
@@ -13,6 +14,9 @@ name_discovery:
   - UGC07278
   - CGCG 187-032
   - MCG +06-27-042
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 27.25
   distance_modulus_em: 0.07

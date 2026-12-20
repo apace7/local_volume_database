@@ -14,6 +14,8 @@ name_discovery:
   - PGC018396
   name_lvg: ESO364-029
   type: IB
+  ref_discovery:
+  - Karachentseva1998A&AS..127..409K
 distance:
   distance_modulus: 29.73
   distance_modulus_em: 0.08

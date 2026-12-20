@@ -4,6 +4,7 @@ location:
   ra: 193.31
   dec: 4.463056
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   name: NGC4765
@@ -11,6 +12,9 @@ name_discovery:
   - PGC043775
   - UGC08018
   name_lvg: NGC4765
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 28.76
   ref_distance: Karachentsev2013AJ....145..101K

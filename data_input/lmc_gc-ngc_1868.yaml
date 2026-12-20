@@ -4,6 +4,7 @@ location:
   ra: 78.649625
   dec: -63.95419
 name_discovery:
+  discovery_year: 1888
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: lmc
@@ -13,6 +14,8 @@ name_discovery:
   - KMHK 674
   - LW 169
   - SL 330
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 structure:
   rhalf: 15.19
   rhalf_em: 0.48

@@ -4,10 +4,13 @@ location:
   ra: 16.996541666666666
   dec: -72.35547222222222
 name_discovery:
+  discovery_year: 1888
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: smc
   name: NGC 416
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 structure:
   rhalf: 7.83
   rhalf_em: 0.79

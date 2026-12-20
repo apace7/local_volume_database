@@ -5,12 +5,15 @@ location:
   dec: 48.494167
   ref_location: Tully2016AJ....152...50T
 name_discovery:
+  discovery_year: 1974
   confirmed_dwarf: 1
   confirmed_real: 1
   name: UGCA 281
   other_name:
   - PGC040665
   name_lvg: UGCA281
+  ref_discovery:
+  - Nilson1974UppOR...5....0N
 structure:
   rhalf: 15.83
   rhalf_em: 0.79

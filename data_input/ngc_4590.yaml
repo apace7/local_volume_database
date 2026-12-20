@@ -4,6 +4,7 @@ location:
   ra: 189.866577
   dec: -26.744057
 name_discovery:
+  discovery_year: 1888
   confirmed_real: 1
   confirmed_star_cluster: 1
   name: NGC 4590
@@ -11,6 +12,8 @@ name_discovery:
   - M68
   host: mw
   type: GC
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 age:
   age: 12.17
   age_em: 0.51

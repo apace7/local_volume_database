@@ -4,6 +4,7 @@ location:
   ra: 204.9825
   dec: -31.64
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   host: ngc_5128
@@ -12,6 +13,9 @@ name_discovery:
   - PGC048334
   - UGCA369
   - ESO445-004
+  ref_discovery:
+  - Nilson1974UppOR...5....0N
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 27.68
   distance_modulus_em: 0.02

@@ -4,11 +4,14 @@ location:
   ra: 154.403427
   dec: -46.412476
 name_discovery:
+  discovery_year: 1888
   confirmed_real: 1
   confirmed_star_cluster: 1
   name: NGC 3201
   host: mw  
   type: GC
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 age:
   age: 11.25
   age_em: 0.45

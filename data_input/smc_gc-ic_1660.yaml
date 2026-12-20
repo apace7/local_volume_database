@@ -4,6 +4,7 @@ location:
   ra: 18.156625
   dec: -71.7615
 name_discovery:
+  discovery_year: 1910
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: smc
@@ -15,6 +16,7 @@ name_discovery:
   ref_discovery:
   - Kron1956PASP...68..125K
   - Lindsay1958MNRAS.118..172L
+  - Dreyer1910MmRAS..59..105D
 distance:
   ref_distance: Milone2023A&A...672A.161M
   distance_modulus: 19.06

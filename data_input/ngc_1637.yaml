@@ -4,6 +4,7 @@ location:
   ra: 70.3675
   dec: -2.858056
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   name: NGC 1637
@@ -11,6 +12,9 @@ name_discovery:
   - UGCA 93
   - PGC 15821
   name_lvg: NGC1637
+  ref_discovery:
+  - Nilson1974UppOR...5....0N
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 29.84
   distance_modulus_em: 0.11

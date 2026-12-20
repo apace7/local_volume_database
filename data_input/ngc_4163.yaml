@@ -13,6 +13,8 @@ name_discovery:
   - NGC 4167
   ref_discovery:
   - Herschel1789RSPT...79..212H
+  - Nilson1973ugcg.book.....N
+  - Dreyer1888MmRAS..49....1D
   type: dIrr  
 distance:
   distance_modulus: 27.28

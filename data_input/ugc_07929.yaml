@@ -4,6 +4,7 @@ location:
   ra: 191.337083
   dec: 21.426944
 name_discovery:
+  discovery_year: 1973
   confirmed_dwarf: 1
   confirmed_real: 1
   host: ngc_4826
@@ -13,6 +14,8 @@ name_discovery:
   - EVCC 1137
   - dw1245+2125
   name_lvg: UGC07929
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
 structure:
   rhalf: 27.10
   rhalf_em: 1.45

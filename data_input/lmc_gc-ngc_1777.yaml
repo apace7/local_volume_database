@@ -4,6 +4,7 @@ location:
   ra: 73.95
   dec: -74.283333
 name_discovery:
+  discovery_year: 1888
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: lmc
@@ -13,6 +14,8 @@ name_discovery:
   - ESO 33-1
   - LW 96
   - SL 121
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_fixed_host: True
   distance_measurement_method: host

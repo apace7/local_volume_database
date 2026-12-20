@@ -4,6 +4,7 @@ location:
   ra: 175.015
   dec: 46.478611
 name_discovery:
+  discovery_year: 1998
   confirmed_dwarf: 0
   confirmed_real: 0
   name: KK 108
@@ -12,6 +13,8 @@ name_discovery:
   - PGC166114
   - BTS037
   name_lvg: '[KK98] 108'
+  ref_discovery:
+  - Karachentseva1998A&AS..127..409K
 distance:
   distance_modulus: 28.49
   ref_distance: Karachentsev2013AJ....145..101K

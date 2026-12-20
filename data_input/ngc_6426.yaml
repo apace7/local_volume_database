@@ -23,11 +23,14 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_ep: 0.11
   ref_metallicity_spectroscopic: Vasquez2018A&A...619A..13V
 name_discovery:
+  discovery_year: 1888
   confirmed_real: 1
   confirmed_star_cluster: 1
   name: NGC 6426
   host: mw
   type: GC
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 proper_motion:
   pmra: -1.828
   pmra_em: 0.026

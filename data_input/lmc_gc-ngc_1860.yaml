@@ -4,6 +4,7 @@ location:
   ra: 77.671417
   dec: -68.753503
 name_discovery:
+  discovery_year: 1888
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: lmc
@@ -12,6 +13,8 @@ name_discovery:
   - OGLE-CL LMC 187
   - ESO 56-75
   - SL 284
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_fixed_host: True
   distance_measurement_method: host

@@ -5,12 +5,15 @@ location:
   dec: 28.4845833
   ref_location: Makarov2014A&A...570A..13M
 name_discovery:
+  discovery_year: 1998
   confirmed_dwarf: 1
   confirmed_real: 1
   name: KK 144
   other_name:
   - PGC166137
   name_lvg: KK144
+  ref_discovery:
+  - Karachentseva1998A&AS..127..409K
 distance:
   distance_modulus: 28.89
   distance_modulus_em: 0.08

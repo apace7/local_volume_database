@@ -4,6 +4,7 @@ location:
   ra: 71.34479166666665
   dec: -83.99877777777778
 name_discovery:
+  discovery_year: 1888
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: lmc
@@ -12,6 +13,7 @@ name_discovery:
   - ESO 4SC-15
   ref_discovery:
   - Shapley1940BHarO.914....6S
+  - Dreyer1888MmRAS..49....1D
   type: GC
 structure:
   rhalf: 45.21

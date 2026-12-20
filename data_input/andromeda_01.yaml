@@ -14,6 +14,7 @@ name_discovery:
   - KK 8
   ref_discovery:
   - vandenBergh1972ApJ...171L..31V
+  - Karachentseva1998A&AS..127..409K
   type: dSph
 notes:
   - Star formation history uncertainties are the statistical and systematic uncertainties from \citet{Savino2025ApJ...979..205S}.

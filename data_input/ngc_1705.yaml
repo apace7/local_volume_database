@@ -4,6 +4,7 @@ location:
   ra: 73.557083
   dec: -53.361389
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   name: NGC 1705
@@ -11,6 +12,8 @@ name_discovery:
   - PGC 16282
   - ESO 158-013
   name_lvg: NGC1705
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 structure:
   rhalf: 10.86
   rhalf_em: 0.52

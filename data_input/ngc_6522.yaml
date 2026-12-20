@@ -4,11 +4,14 @@ location:
   ra: 270.891958
   dec: -30.033974
 name_discovery:
+  discovery_year: 1888
   confirmed_real: 1
   confirmed_star_cluster: 1
   name: NGC 6522
   host: mw  
   type: GC
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 14.698
   distance_modulus_em: 0.076

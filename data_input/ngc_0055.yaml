@@ -23,6 +23,7 @@ name_discovery:
   name: NGC 55
   ref_discovery:
   - Dunlop1828RSPT..118..113D
+  - Dreyer1888MmRAS..49....1D
   type: Irr
 notes:
 - NGC 55 sub-group, forming "bridge" to Sculptor? \citep{McConnachie2012AJ....144....4M}

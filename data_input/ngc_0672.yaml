@@ -5,6 +5,7 @@ location:
   dec: 27.433611
   ref_location: Karachentsev2013AJ....145..101K
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   name: NGC 672
@@ -12,6 +13,9 @@ name_discovery:
   - UGC01256
   - PGC006595
   name_lvg: NGC0672
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 29.28
   distance_modulus_em: 0.07

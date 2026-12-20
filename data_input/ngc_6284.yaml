@@ -9,11 +9,14 @@ location:
   dec_ep: 0.000028
   ref_location: Deras2024A&A...681A..38D
 name_discovery:
+  discovery_year: 1888
   confirmed_real: 1
   confirmed_star_cluster: 1
   name: NGC 6284
   host: mw
   type: GC
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 age:
   age: 13.3
   age_em: 0.4

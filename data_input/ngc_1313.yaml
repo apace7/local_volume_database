@@ -4,6 +4,7 @@ location:
   ra: 49.564167
   dec: -66.4975
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   name: NGC 1313
@@ -11,6 +12,8 @@ name_discovery:
   - PGC 012286
   - ESO 082-011
   name_lvg: NGC1313
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 28.17
   distance_modulus_em: 0.03

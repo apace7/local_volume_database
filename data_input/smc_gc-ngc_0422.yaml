@@ -4,6 +4,7 @@ location:
   ra: 17.352
   dec: -71.76647
 name_discovery:
+  discovery_year: 1888
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: smc
@@ -12,6 +13,8 @@ name_discovery:
   - Lindsay 87
   - Kron 62
   - ESO 51-22
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 distance:
   ref_distance: Milone2023A&A...672A.161M
   distance_modulus: 18.88

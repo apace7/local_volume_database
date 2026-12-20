@@ -5,12 +5,15 @@ location:
   dec: 42.901389
   ref_location: Karachentsev2013AJ....145..101K
 name_discovery:
+  discovery_year: 1998
   confirmed_dwarf: 1
   confirmed_real: 1
   name: KK 151
   other_name:
   - PGC041314
   name_lvg: KK151
+  ref_discovery:
+  - Karachentseva1998A&AS..127..409K
 distance:
   distance_modulus: 29.52
   distance_modulus_em: 0.07

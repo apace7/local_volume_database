@@ -12,6 +12,7 @@ name_discovery:
   - dw1906-6357
   - PGC 2815832
   name_lvg: '[KK2000] 70'
+  discovery_year: 2000
   ref_discovery:
   - Karachentseva2000A&AS..146..359K
 structure:

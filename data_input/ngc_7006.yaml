@@ -9,6 +9,7 @@ name_discovery:
   name: NGC 7006
   ref_discovery:
   - Herschel1786RSPT...76..457H
+  - Dreyer1888MmRAS..49....1D
   discovery_year: 1786
   host: mw
   type: GC

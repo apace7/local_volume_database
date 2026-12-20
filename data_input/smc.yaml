@@ -5,9 +5,9 @@ location:
   dec: -72.42
   ref_location: Stanimirovic2004ApJ...604..176S
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
-  discovery_year: 0
   host: lmc
   name: SMC
   other_name:
@@ -17,6 +17,8 @@ name_discovery:
   - Small Milky Cloud
   abbreviation: SMC
   type: dIrr
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 notes:
 - The center of the SMC is debated in the literature and the center here is selected to be consistent with the proper motion measurement \citep{Stanimirovic2004ApJ...604..176S, Zivick2018ApJ...864...55Z}.
 - Distance uncertainties are the total (random and systematic) uncertainties from \citet{Graczyk2014ApJ...780...59G}.

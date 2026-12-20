@@ -5,6 +5,7 @@ location:
   dec: 40.86511111
   ref_location: McConnachie2012AJ....144....4M
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   host: m_031
@@ -14,6 +15,9 @@ name_discovery:
   - NGC 221
   - PGC002555
   type: cE
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
+  - Dreyer1888MmRAS..49....1D
 notes:
   - Star formation history uncertainties are the statistical and systematic uncertainties from \citet{Savino2025ApJ...979..205S}.
 distance:

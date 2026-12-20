@@ -4,6 +4,7 @@ location:
   ra: 289.1746
   dec: 63.9715
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   # host: m_081
@@ -12,6 +13,10 @@ name_discovery:
   - PGC063000
   - UGC11425
   - KK 245
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
+  - Karachentseva1998A&AS..127..409K
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 27.75
   distance_modulus_em: 0.04

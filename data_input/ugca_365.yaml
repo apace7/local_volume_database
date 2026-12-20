@@ -4,6 +4,7 @@ location:
   ra: 204.1283333333333  # [deg]
   dec: -29.23638888888889 # [deg]
 name_discovery:
+  discovery_year: 1974
   confirmed_dwarf: 1
   confirmed_real: 1
   host: m_083
@@ -11,6 +12,8 @@ name_discovery:
   other_name:
   - ESO444-078
   - PGC048029
+  ref_discovery:
+  - Nilson1974UppOR...5....0N
 structure:
   rhalf: 19.10
   spatial_units: arcsec

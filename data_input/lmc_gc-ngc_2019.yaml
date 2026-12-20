@@ -4,6 +4,7 @@ location:
   ra: 82.98333333333332  # [deg]
   dec: -70.16000000000001 # [deg]
 name_discovery:
+  discovery_year: 1888
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: lmc
@@ -11,6 +12,8 @@ name_discovery:
   other_name:
   - SL 554
   type: GC
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 structure:
   rhalf: 0.15
   spatial_units: arcmin

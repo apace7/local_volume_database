@@ -9,6 +9,7 @@ location:
   dec_ep: 0.0003
   ref_location: Hai2026ApJ...998...20H
 name_discovery:
+  discovery_year: 1990
   confirmed_dwarf: 1
   confirmed_real: 1
   name: KKH 78

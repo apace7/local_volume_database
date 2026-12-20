@@ -5,6 +5,7 @@ location:
   dec: 69.80111
   ref_location: Karachentsev2022AstBu..77..372K
 name_discovery:
+  discovery_year: 1973
   confirmed_dwarf: 1
   confirmed_real: 1
   host: ngc_2787
@@ -12,6 +13,8 @@ name_discovery:
   other_name:
   - PGC026348
   type: Im-N
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
 notes:
 - Assigned to the NGC 2787 group at 7.5 Mpc by \citet{Karachentsev2022AstBu..77..372K}; NGC 2787 distance is uncertain and the system lies in the M81 region on the sky.
 structure:

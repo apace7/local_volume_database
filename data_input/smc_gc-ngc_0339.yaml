@@ -4,10 +4,13 @@ location:
   ra: 14.443999999999997
   dec: -74.47033333333333
 name_discovery:
+  discovery_year: 1888
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: smc
   name: NGC 339
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 structure:
   rhalf: 19.67
   rhalf_em: 3.21

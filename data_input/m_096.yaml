@@ -4,11 +4,15 @@ location:
   ra: 161.69083333333333
   dec: 11.819722222222222
 name_discovery:
+  discovery_year: 1888
   name: M96
   other_name:
   - NGC3368
   - PGC032192
   - UGC05882
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 30.09
   ref_distance: Karachentsev2013AJ....145..101K

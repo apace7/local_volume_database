@@ -14,6 +14,7 @@ name_discovery:
   - PGC031286
   ref_discovery:
   - Boerngen1982AN....303..189B
+  - Karachentseva1998A&AS..127..409K
   type: dSph
 structure:
   rhalf: 16.6

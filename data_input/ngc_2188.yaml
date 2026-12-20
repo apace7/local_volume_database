@@ -4,6 +4,7 @@ location:
   ra: 92.539583
   dec: -34.106111
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   name: NGC 2188
@@ -11,6 +12,8 @@ name_discovery:
   - ESO 364-037
   - PGC 018536
   name_lvg: NGC2188
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 29.62
   distance_modulus_em: 0.06

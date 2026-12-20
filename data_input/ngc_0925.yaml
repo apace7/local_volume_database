@@ -5,6 +5,7 @@ location:
   dec: 33.578056
   ref_location: Karachentsev2013AJ....145..101K
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   name: NGC 925
@@ -12,6 +13,9 @@ name_discovery:
   - UGC01913
   - PGC009332
   name_lvg: NGC0925
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 29.85
   distance_modulus_em: 0.06

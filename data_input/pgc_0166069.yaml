@@ -12,6 +12,8 @@ name_discovery:
   - KK22
   - MB3
   name_lvg: MB3
+  ref_discovery:
+  - Karachentseva1998A&AS..127..409K
 distance:
   distance_modulus: 28.69
   ref_distance: Karachentsev2013AJ....145..101K

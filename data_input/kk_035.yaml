@@ -4,12 +4,15 @@ location:
   ra: 56.3025
   dec: 67.863889
 name_discovery:
+  discovery_year: 1998
   confirmed_dwarf: 1
   confirmed_real: 1
   name: KK 35
   other_name:
   - PGC 166077
   name_lvg: KK35
+  ref_discovery:
+  - Karachentseva1998A&AS..127..409K
 distance:
   distance_modulus: 28.06
   ref_distance: Anand2021AJ....162...80A

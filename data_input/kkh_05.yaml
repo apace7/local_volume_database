@@ -4,12 +4,15 @@ location:
   ra: 16.885417
   dec: 51.440278
 name_discovery:
+  discovery_year: 2001
   confirmed_dwarf: 1
   confirmed_real: 1
   name: KKH 5
   other_name:
   - PGC2807102
   name_lvg: KKH5
+  ref_discovery:
+  - Karachentsev2001A&A...366..428K
 distance:
   distance_modulus: 28.62
   ref_distance: Tully2009AJ....138..323T

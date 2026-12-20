@@ -14,6 +14,8 @@ name_discovery:
   - UGCA 194
   ref_discovery:
   - Herschel1847raom.book.....H
+  - Nilson1974UppOR...5....0N
+  - Dreyer1888MmRAS..49....1D
   type: dIrr
 notes:
 - Loose NGC 3109 subgroup. Interacting with Antlia? \citep{McConnachie2012AJ....144....4M}

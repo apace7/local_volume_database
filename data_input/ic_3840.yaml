@@ -4,6 +4,7 @@ location:
   ra: 192.942083
   dec: 21.735278
 name_discovery:
+  discovery_year: 1910
   confirmed_dwarf: 1
   confirmed_real: 1
   host: ngc_4826
@@ -11,6 +12,8 @@ name_discovery:
   other_name:
   - PGC 086644
   name_lvg: IC3840
+  ref_discovery:
+  - Dreyer1910MmRAS..59..105D
 structure:
   rhalf: 16.6
   rhalf_em: 0.9

@@ -5,6 +5,7 @@ location:
   dec: 51.6128
   ref_location: Li2026ApJ..1002...75L
 name_discovery:
+  discovery_year: 1973
   confirmed_dwarf: 1
   confirmed_real: 1
   host: ngc_4707
@@ -14,6 +15,8 @@ name_discovery:
   - HARO36
   - dw1246p5136
   name_lvg: UGC07950
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
 structure:
   rhalf: 19.6
   rhalf_em: 0.9

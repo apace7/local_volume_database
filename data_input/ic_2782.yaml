@@ -4,6 +4,7 @@ location:
   ra: 170.731
   dec: 13.441
 name_discovery:
+  discovery_year: 1910
   confirmed_dwarf: 1
   confirmed_real: 1
   host: ngc_3627
@@ -12,6 +13,9 @@ name_discovery:
   - PGC 34934
   - UGC 6395
   name_lvg: IC2782
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
+  - Dreyer1910MmRAS..59..105D
 structure:
   rhalf: 18.1
   rhalf_em: 0.9

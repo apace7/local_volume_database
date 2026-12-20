@@ -1,17 +1,22 @@
 key: kk_017
 table: dwarf_local_field_distant
 location:
-  ra: 330.042042
+  ra: 30.042042
   dec: 28.8311692
   ref_location: Makarov2014A&A...570A..13M
 name_discovery:
   confirmed_dwarf: 1
   confirmed_real: 1
+  discovery_year: 1998
   name: KK 17
   other_name:
   - PGC166065
   - AGC111164 
+  - MAGE J0200+2849
   name_lvg: KK17
+  host: ngc_0784
+  ref_discovery:
+  - Karachentseva1998A&AS..127..409K
 structure:
   rhalf: 16.6
   rhalf_em: 0.99

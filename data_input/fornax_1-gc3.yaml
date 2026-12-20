@@ -7,7 +7,7 @@ location:
 name_discovery:
   confirmed_star_cluster: 1
   confirmed_real: 1
-  discovery_year: 1938
+  discovery_year: 1888
   host: fornax_1
   name: Fornax 3
   other_name:
@@ -17,6 +17,7 @@ name_discovery:
   - ESO 356-3
   ref_discovery:
   - Shapley1938BHarO.908....1S
+  - Dreyer1888MmRAS..49....1D
   type: GC
 notes:
 - distance is from RRL \citep{Mackey2003MNRAS.345..747M} and metallicity corrected by \citep{deBoer2016A&A...590A..35D}

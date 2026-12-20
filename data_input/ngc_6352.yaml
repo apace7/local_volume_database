@@ -21,11 +21,14 @@ metallicity_spectroscopic:
   metallicity_spectroscopic: -0.64
   ref_metallicity_spectroscopic: Harris1996AJ....112.1487H
 name_discovery:
+  discovery_year: 1888
   confirmed_real: 1
   confirmed_star_cluster: 1
   name: NGC 6352
   host: mw
   type: GC
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 proper_motion:
   pmra: -2.158
   pmra_em: 0.025

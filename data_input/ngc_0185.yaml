@@ -14,6 +14,8 @@ name_discovery:
   ref_discovery:
   - Herschel1789RSPT...79..212H
   - Baade1944ApJ...100..147B
+  - Nilson1973ugcg.book.....N
+  - Dreyer1888MmRAS..49....1D
   type: dE/dSph
 notes:
 - Binary w/ NGC 147? \citep{McConnachie2012AJ....144....4M}

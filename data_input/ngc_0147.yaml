@@ -18,6 +18,9 @@ name_discovery:
   ref_discovery:
   - Herschel1833RSPT..123..359H
   - Baade1944ApJ...100..147B
+  - Nilson1973ugcg.book.....N
+  - vandenBergh1959PDDO....2..147V
+  - Dreyer1888MmRAS..49....1D
   type: dE/dSph
 notes:
 - Binary w/ NGC 185? Tidal stream \citep{McConnachie2012AJ....144....4M}

@@ -12,6 +12,7 @@ name_discovery:
   name: Andromeda II
   ref_discovery:
   - vandenBergh1972ApJ...171L..31V
+  - Karachentseva1998A&AS..127..409K
   other_name:
   - KK 12
   type: dSph

@@ -4,6 +4,7 @@ location:
   ra: 53.030292
   dec: 47.794028
 name_discovery:
+  discovery_year: 1973
   confirmed_dwarf: 1
   confirmed_real: 1
   name: UGC 2773
@@ -11,6 +12,9 @@ name_discovery:
   - KK028
   - PGC013115
   name_lvg: UGC02773
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
+  - Karachentseva1998A&AS..127..409K
 structure:
   diameter_holmberg: 1.20
 distance:

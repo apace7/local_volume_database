@@ -4,6 +4,7 @@ location:
   ra: 161.956667
   dec: 12.581667
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   name: NGC 3379
@@ -12,6 +13,9 @@ name_discovery:
   - PGC 32256
   - UGC 5902
   name_lvg: NGC3379
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 30.27
   distance_modulus_em: 0.02

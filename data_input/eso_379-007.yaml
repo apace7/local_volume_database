@@ -11,6 +11,8 @@ name_discovery:
   - KK 112
   - PGC037369
   name_lvg: ESO379-007
+  ref_discovery:
+  - Karachentseva1998A&AS..127..409K
 distance:
   distance_modulus: 28.68
   distance_modulus_em: 0.06

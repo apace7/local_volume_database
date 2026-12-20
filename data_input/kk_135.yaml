@@ -5,12 +5,15 @@ location:
   dec: 58.0439485
   ref_location: Makarov2014A&A...570A..13M
 name_discovery:
+  discovery_year: 1998
   confirmed_dwarf: 1
   confirmed_real: 1
   name: KK 135
   other_name:
   - PGC 166130
   name_lvg: KK135
+  ref_discovery:
+  - Karachentseva1998A&AS..127..409K
 distance:
   distance_modulus: 28.69
   ref_distance: Tully2009AJ....138..323T

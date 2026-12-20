@@ -4,6 +4,7 @@ location:
   ra: 194.984583
   dec: -19.413056
 name_discovery:
+  discovery_year: 1998
   confirmed_dwarf: 1
   confirmed_real: 1
   name: KK 176
@@ -11,6 +12,8 @@ name_discovery:
   - PGC 044681
   - LEDA 44681
   name_lvg: KK176
+  ref_discovery:
+  - Karachentseva1998A&AS..127..409K
 structure:
   rhalf: 35.3
   rhalf_em: 2.2

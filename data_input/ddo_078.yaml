@@ -6,13 +6,16 @@ location:
 name_discovery:
   confirmed_dwarf: 1
   confirmed_real: 1
-  discovery_year: 0
+  discovery_year: 1959
   host: m_081
   name: DDO 78
   other_name:
   - PGC030664
   - KK 89
   type: dSph
+  ref_discovery:
+  - vandenBergh1959PDDO....2..147V
+  - Karachentseva1998A&AS..127..409K
 notes:
 - velocity from GC \citep{Sharina2001A&A...380..435S}
 distance:

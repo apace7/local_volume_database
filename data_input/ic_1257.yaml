@@ -12,6 +12,7 @@ name_discovery:
   ref_discovery:
   - Spitaler1890AN....125..281S
   - Harris1997AJ....113..688H
+  - Dreyer1895MmRAS..51..185D
   type: GC
 distance:
   distance_modulus: 17.123

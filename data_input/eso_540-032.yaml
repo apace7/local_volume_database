@@ -13,6 +13,8 @@ name_discovery:
   - FG24
   - KK 010
   - PGC002933
+  ref_discovery:
+  - Karachentseva1998A&AS..127..409K
 structure:
   rhalf: 28.8
   rhalf_em: 1.4

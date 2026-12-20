@@ -11,6 +11,8 @@ name_discovery:
   other_name:
   - KKR 55
   name_lvg: KKR55
+  ref_discovery:
+  - Karachentseva1999A&AS..135..221K
 structure:
   diameter_holmberg: 0.60
   spatial_units: arcmin

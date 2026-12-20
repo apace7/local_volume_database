@@ -6,7 +6,7 @@ location:
 name_discovery:
   confirmed_dwarf: 1
   confirmed_real: 1
-  discovery_year: 2022
+  discovery_year: 1959
   host: ngc_0628
   name: UGC 1176
   name_lvg: DDO013
@@ -14,6 +14,10 @@ name_discovery:
   - DDO 13
   - KDG 8
   - PGC 6174
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
+  - vandenBergh1959PDDO....2..147V
+  - Karachentseva1968CoBAO..39...61K
 distance:
   distance_modulus: 29.78
   distance_modulus_em: 0.2

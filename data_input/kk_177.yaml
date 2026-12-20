@@ -4,6 +4,7 @@ location:
   ra: 195.674583
   dec: 21.9975
 name_discovery:
+  discovery_year: 1910
   confirmed_dwarf: 1
   confirmed_real: 1
   host: ngc_4826
@@ -12,6 +13,9 @@ name_discovery:
   - IC 4107
   - PGC 087149
   name_lvg: KK177
+  ref_discovery:
+  - Karachentseva1998A&AS..127..409K
+  - Dreyer1910MmRAS..59..105D
 structure:
   rhalf: 19.49
   rhalf_em: 1.08

@@ -11,6 +11,9 @@ name_discovery:
   other_name:
   - PGC004126
   - UGC00718
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 27.37
   distance_modulus_em: 0.02

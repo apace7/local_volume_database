@@ -4,6 +4,7 @@ location:
   ra: 89.921667
   dec: 73.4275
 name_discovery:
+  discovery_year: 2001
   confirmed_dwarf: 1
   confirmed_real: 1
   name: KKH 34
@@ -11,6 +12,8 @@ name_discovery:
   - PGC 95594
   - MAILYAN 13
   name_lvg: KKH34
+  ref_discovery:
+  - Karachentsev2001A&A...366..428K
 structure:
   spatial_units: arcmin
   diameter_holmberg: 0.93

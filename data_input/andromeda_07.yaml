@@ -16,6 +16,7 @@ name_discovery:
   - PGC2807155
   ref_discovery:
   - Karachentsev1999A&A...341..355K
+  - Karachentsev2001A&A...366..428K
   type: dSph
 notes:
   - Star formation history uncertainties are the statistical and systematic uncertainties from \citet{Savino2025ApJ...979..205S}.

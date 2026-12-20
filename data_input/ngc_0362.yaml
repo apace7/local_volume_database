@@ -4,11 +4,14 @@ location:
   ra: 15.809416
   dec: -70.848778
 name_discovery:
+  discovery_year: 1888
   confirmed_real: 1
   confirmed_star_cluster: 1
   name: NGC 362
   host: mw
   type: GC
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 age:
   age: 10.87
   age_em: 0.42

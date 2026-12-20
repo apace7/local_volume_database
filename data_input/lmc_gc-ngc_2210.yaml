@@ -4,6 +4,7 @@ location:
   ra: 92.881875
   dec: -69.12177777777777
 name_discovery:
+  discovery_year: 1888
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: lmc
@@ -12,6 +13,8 @@ name_discovery:
   - SL 858
   - LW 423
   type: GC
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 structure:
   rhalf: 16.26
   rhalf_em: 0.18

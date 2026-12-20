@@ -4,6 +4,7 @@ location:
   ra: 313.025833
   dec: -69.203889
 name_discovery:
+  discovery_year: 1910
   confirmed_dwarf: 1
   confirmed_real: 1
   name: IC 5052
@@ -11,6 +12,8 @@ name_discovery:
   - ESO074-015
   - PGC065603
   name_lvg: IC5052
+  ref_discovery:
+  - Dreyer1910MmRAS..59..105D
 distance:
   distance_modulus: 28.70
   distance_modulus_em: 0.06

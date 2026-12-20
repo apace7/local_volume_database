@@ -4,6 +4,7 @@ location:
   ra: 172.0025
   dec: 78.991389
 name_discovery:
+  discovery_year: 1973
   confirmed_dwarf: 1
   confirmed_real: 1
   name: UGC 6456
@@ -11,6 +12,8 @@ name_discovery:
   - PGC 035286
   - VII Zw 403
   name_lvg: UGC06456
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
 structure:
   rhalf: 15.16
   rhalf_em: 0.75

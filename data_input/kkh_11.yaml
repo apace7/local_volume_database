@@ -4,12 +4,15 @@ location:
   ra: 36.145833
   dec: 56.011667
 name_discovery:
+  discovery_year: 2001
   confirmed_dwarf: 1
   confirmed_real: 1
   name: KKH 11
   other_name:
   - PGC168300
   name_lvg: KKH11
+  ref_discovery:
+  - Karachentsev2001A&A...366..428K
 distance:
   distance_modulus: 28.93
   ref_distance: Karachentsev2025MNRAS.537L..21K

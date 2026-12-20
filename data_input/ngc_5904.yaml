@@ -4,6 +4,7 @@ location:
   ra: 229.638412
   dec: 2.081028
 name_discovery:
+  discovery_year: 1888
   confirmed_real: 1
   confirmed_star_cluster: 1
   name: NGC 5904
@@ -11,6 +12,8 @@ name_discovery:
   - M5
   host: mw
   type: GC
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 age:
   age: 11.46
   age_em: 0.44

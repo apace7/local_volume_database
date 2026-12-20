@@ -11,6 +11,8 @@ name_discovery:
   name: NGC 121
   other_name:
   - ESO 050-SC 012
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 structure:
   rhalf: 7.97
   rhalf_em: 0.41

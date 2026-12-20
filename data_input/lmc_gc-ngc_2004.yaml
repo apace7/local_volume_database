@@ -4,6 +4,7 @@ location:
   ra: 82.67225
   dec: -67.289397
 name_discovery:
+  discovery_year: 1888
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: lmc
@@ -12,6 +13,8 @@ name_discovery:
   - KMHK 991
   - SL 523
   - ESO 86-4
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_fixed_host: True
   distance_measurement_method: host

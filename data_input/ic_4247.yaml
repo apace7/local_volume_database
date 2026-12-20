@@ -4,6 +4,7 @@ location:
   ra: 201.685
   dec: -30.3625
 name_discovery:
+  discovery_year: 1910
   confirmed_dwarf: 1
   confirmed_real: 1
   host: m_083
@@ -11,6 +12,8 @@ name_discovery:
   other_name:
   - PGC047073
   - ESO444-034
+  ref_discovery:
+  - Dreyer1910MmRAS..59..105D
 structure:
   rhalf: 19.6
   rhalf_em: 0.4

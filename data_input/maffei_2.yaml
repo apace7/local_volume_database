@@ -11,6 +11,8 @@ name_discovery:
   - PGC010217
   - UGCA039
   name_lvg: Maffei2
+  ref_discovery:
+  - Nilson1974UppOR...5....0N
 distance:
   distance_modulus: 28.79
   distance_modulus_em: 0.17

@@ -13,6 +13,9 @@ name_discovery:
   - M110
   - UGC 426
   type: dE/dSph
+  ref_discovery:
+  - Nilson1973ugcg.book.....N
+  - Dreyer1888MmRAS..49....1D
 notes:
   - Star formation history uncertainties are the statistical and systematic uncertainties from \citet{Savino2025ApJ...979..205S}.
 distance:

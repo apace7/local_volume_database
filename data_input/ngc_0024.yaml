@@ -4,6 +4,7 @@ location:
   ra: 2.485
   dec: -24.963333
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   name: NGC 24
@@ -12,6 +13,9 @@ name_discovery:
   - ESO 472-016
   - UGCA 2
   name_lvg: NGC0024
+  ref_discovery:
+  - Nilson1974UppOR...5....0N
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 29.32
   distance_modulus_em: 0.02

@@ -4,6 +4,7 @@ location:
   ra: 3.854583
   dec: -21.44389
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   name: NGC 59
@@ -12,6 +13,9 @@ name_discovery:
   - KK2
   - PGC001034
   - ESO539-004
+  ref_discovery:
+  - Karachentseva1998A&AS..127..409K
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 28.45
   distance_modulus_em: 0.03

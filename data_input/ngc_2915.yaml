@@ -4,6 +4,7 @@ location:
   ra: 141.547917
   dec: -76.626389
 name_discovery:
+  discovery_year: 1888
   confirmed_dwarf: 1
   confirmed_real: 1
   name: NGC 2915
@@ -11,6 +12,8 @@ name_discovery:
   - PGC 026761
   - ESO 037-003
   name_lvg: NGC2915
+  ref_discovery:
+  - Dreyer1888MmRAS..49....1D
 distance:
   distance_modulus: 28.16
   distance_modulus_em: 0.03
