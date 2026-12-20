@@ -18,6 +18,8 @@ name_discovery:
   - DrlicaWagner2016ApJ...833L...5D
   abbreviation: PicII
   type: dSph
+  other_name:
+  - MagLiteS J0644-5954
 distance:
   distance_modulus: 18.26
   distance_modulus_em: 0.10

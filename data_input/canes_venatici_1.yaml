@@ -14,6 +14,8 @@ name_discovery:
   - Zucker2006ApJ...643L.103Z
   abbreviation: CVnI
   type: dSph
+  other_name:
+  - SDSS J1328+3333
 notes:
 - Star formation history uncertainties are the total (random and systematic) uncertainties from \citet{Weisz2014ApJ...789..147W}.
 distance:

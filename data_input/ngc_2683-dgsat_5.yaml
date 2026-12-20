@@ -1,0 +1,36 @@
+key: ngc_2683-dgsat_5
+table: dwarf_local_field_distant
+location:
+  ra: 133.20042
+  dec: 32.82714
+  ref_location: Javanmardi2016A&A...588A..89J
+name_discovery:
+  confirmed_dwarf: 0
+  confirmed_real: 0
+  discovery_year: 2016
+  host: ngc_2683
+  name: NGC 2683-DGSAT-5
+  ref_discovery:
+  - Javanmardi2016A&A...588A..89J
+  type: dSph
+notes:
+- Dwarf galaxy candidate from amateur-telescope luminance imaging; structure from a GALFIT S\'ersic fit with $n = 0.52 \pm 0.05$ and $\mu_e = 26.00 \pm 0.08$ mag arcsec$^{-2}$ in $r$ \citep{Javanmardi2016A&A...588A..89J}.
+- V-band magnitude estimated from the calibrated $r$ magnitude ($r = 20.08 \pm 0.08$) with $V = r + 0.15$, assuming $g - r = 0.4$ and $V = g - 0.59(g-r) - 0.01$ \citep{Javanmardi2016A&A...588A..89J}.
+structure:
+  rhalf: 6.8
+  rhalf_em: 0.4
+  rhalf_ep: 0.4
+  spatial_units: arcsec
+  spatial_model: sersic
+  ellipticity: 0.45
+  ellipticity_em: 0.03
+  ellipticity_ep: 0.03
+  ref_structure: Javanmardi2016A&A...588A..89J
+distance:
+  distance_fixed_host: true
+  distance_measurement_method: host
+m_v:
+  apparent_magnitude_v: 20.23
+  apparent_magnitude_v_em: 0.08
+  apparent_magnitude_v_ep: 0.08
+  ref_m_v: Javanmardi2016A&A...588A..89J

@@ -14,6 +14,8 @@ name_discovery:
   - Cerny2023ApJ...942..111C
   abbreviation: PegIV
   type: dSph
+  other_name:
+  - DELVE J2154+2637
 notes:
 - pmra pmdec correlation computed by ABP from 9 Spectra members.
 distance:

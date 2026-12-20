@@ -18,6 +18,8 @@ name_discovery:
   - Mau2020ApJ...890..136M
   abbreviation: CenI
   type: dSph
+  other_name:
+  - DELVE J1238-4054
 distance:
   distance_modulus: 20.354
   distance_modulus_em: 0.07

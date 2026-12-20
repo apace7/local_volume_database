@@ -14,6 +14,8 @@ name_discovery:
   - Belokurov2007ApJ...654..897B
   abbreviation: LeoIV
   type: dSph
+  other_name:
+  - SDSS J1132-0032
 notes:
 - Binary w/ Leo V? \citep{McConnachie2012AJ....144....4M}
 distance:

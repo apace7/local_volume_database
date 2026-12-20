@@ -15,6 +15,8 @@ name_discovery:
   abbreviation: CarIII
   type: dSph
   name_lvg: Carina III
+  other_name:
+  - MagLiteS J0738-5753
 distance:
   distance_modulus: 17.22
   distance_modulus_em: 0.1

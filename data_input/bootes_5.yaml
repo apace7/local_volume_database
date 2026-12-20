@@ -15,6 +15,7 @@ name_discovery:
   host: mw
   name: Bootes V
   other_name:
+  - UNIONS J1415+3254 
   - DELVE J1415+3254
   ref_discovery:
   - Smith2023AJ....166...76S

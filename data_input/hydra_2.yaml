@@ -14,6 +14,8 @@ name_discovery:
   - Martin2015ApJ...804L...5M
   abbreviation: HyaII
   type: dSph
+  other_name:
+  - SMASH J1221-3158
 distance:
   distance_modulus: 20.9
   distance_modulus_em: 0.11

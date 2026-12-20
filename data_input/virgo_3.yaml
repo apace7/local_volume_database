@@ -18,6 +18,8 @@ name_discovery:
   - Homma2024PASJ...76..733H
   abbreviation: VirIII
   type: dSph/SC
+  other_name:
+  - HSC J1225+0426
 structure:
   rhalf: 1.68
   rhalf_em: 0.30

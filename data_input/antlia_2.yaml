@@ -18,6 +18,8 @@ name_discovery:
   - Torrealba2019MNRAS.488.2743T
   abbreviation: AntII
   type: dSph
+  other_name:
+  - Gaia J0935-3641
 notes:
 - tidal stripping \citep{Ji2021ApJ...921...32J}
 distance:

@@ -15,6 +15,8 @@ name_discovery:
   abbreviation: HyiI
   type: dSph
   name_lvg: Hydrus 1 dw
+  othername:
+  - DECam J0229-7918
 notes:
 - possible rotation \citep{Koposov2018MNRAS.479.5343K}
 distance:

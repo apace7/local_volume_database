@@ -15,6 +15,8 @@ name_discovery:
   - Grillmair2006ApJ...645L..37G
   abbreviation: UMaII
   type: dSph
+  other_name:
+  - SDSS J0851+6308
 distance:
   distance_modulus: 17.7
   distance_modulus_em: 0.13

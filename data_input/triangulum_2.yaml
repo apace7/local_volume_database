@@ -18,6 +18,7 @@ name_discovery:
   - Laevens 2
   ref_discovery:
   - Laevens2015ApJ...802L..18L
+  - PSO J0213+3610
   abbreviation: TriII
   type: dSph
 distance:

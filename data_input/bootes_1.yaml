@@ -18,6 +18,8 @@ name_discovery:
   - Belokurov2006ApJ...647L.111B
   abbreviation: BooI
   type: dSph
+  other_name:
+  - SDSS J1400+1430
 distance:
   distance_modulus: 19.11
   distance_modulus_em: 0.08

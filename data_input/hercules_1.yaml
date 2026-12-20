@@ -14,6 +14,8 @@ name_discovery:
   - Belokurov2007ApJ...654..897B
   abbreviation: Her
   type: dSph
+  other_name:
+  - SDSS J1631+1247
 notes:
 - Tidally disrupting? Remnant? Cluster? \citep{McConnachie2012AJ....144....4M}
 distance:

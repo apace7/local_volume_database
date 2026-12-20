@@ -13,7 +13,9 @@ name_discovery:
   ref_discovery:
   - Torrealba2016MNRAS.463..712T
   abbreviation: AqrII
-  type: dSph  
+  type: dSph
+  other_name:
+  - ATLAS J2233-0919
 distance:
   distance_modulus: 20.16
   distance_modulus_em: 0.07

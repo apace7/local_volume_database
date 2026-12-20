@@ -9,9 +9,12 @@ name_discovery:
   host: ngc_2683
   name: dw0855+3336
   name_lvg: dw0855+3336
-  discovery_year: 2022
+  discovery_year: 2016
   ref_discovery:
+  - Javanmardi2016A&A...588A..89J
   - Carlsten2022ApJ...933...47C
+  other_name:
+  - NGC 2683-DGSAT-3
 structure:
   rhalf: 13.9
   rhalf_em: 1.2

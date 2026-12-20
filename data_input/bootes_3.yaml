@@ -18,6 +18,8 @@ name_discovery:
   - Grillmair2009ApJ...693.1118G
   abbreviation: BooIII
   type: dSph
+  other_name:
+  - SDSS J1358+2633
 notes:
 - Very diffuse. Tidal remnant? \citep{McConnachie2012AJ....144....4M}
 - confirmed dwarf  due to resolved velocity dispersion and high mass-to-light ratio.

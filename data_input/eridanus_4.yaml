@@ -18,6 +18,8 @@ name_discovery:
   - Cerny2021ApJ...920L..44C
   abbreviation: EriIV
   type: dSph
+  other_name:
+  - DELVE J0505-0931
 distance:
   distance_modulus: 19.22
   distance_modulus_em: 0.11

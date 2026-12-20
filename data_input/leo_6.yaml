@@ -18,6 +18,8 @@ name_discovery:
   - Tan2025ApJ...979..176T
   abbreviation: LeoVI
   type: dSph
+  other_name:
+  - DELVE J1124+2452
 notes:
   - age lower limit at 68 confidence interval \citep{Tan2025ApJ...979..176T}.
   - systematic error of 0.1 is not included in the distance modulus error \citep{Tan2025ApJ...979..176T}.

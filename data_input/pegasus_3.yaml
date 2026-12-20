@@ -18,6 +18,8 @@ name_discovery:
   - Kim2015ApJ...804L..44K
   abbreviation: PegIII
   type: dSph
+  other_name:
+  - SDSS J2224+0524
 distance:
   distance_modulus: 21.66
   distance_modulus_em: 0.12

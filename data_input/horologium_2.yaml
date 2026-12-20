@@ -14,6 +14,8 @@ name_discovery:
   - Kim2015ApJ...808L..39K
   abbreviation: HorII
   type: dSph
+  other_name:
+  - DES J0316-5000
 distance:
   distance_modulus: 19.46
   distance_modulus_em: 0.2
