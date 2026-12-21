@@ -1,4 +1,3 @@
-import corner
 import numpy as np
 # import matplotlib.pyplot as plt
 # %matplotlib inline
@@ -31,7 +30,7 @@ import local_volume_database as lvdb
 lvdb_path = os.environ.get('LVDBDIR')
 print('lvdb_path',lvdb_path)
 
-np.random.seed(1988)
+
 
 def make_latex_value(value, em, ep, **kwargs):
     ul = kwargs.get('ul', False)
@@ -244,30 +243,8 @@ def create_latex_table_structure(output, output_citations, input_table, **kwargs
                     letter_to_list_string+=kk  +','
                 letter_to_list_string = letter_to_list_string[:-1]
 
-            x = np.random.normal(input_table['rhalf'][i], (input_table['rhalf_em'][i]+input_table['rhalf_ep'][i])/2., 1000)
-            if ma.is_masked(input_table['ellipticity_em'][i])==False and ma.is_masked(input_table['ellipticity'][i])==False:
-                y = np.random.normal(input_table['ellipticity'][i], (input_table['ellipticity_em'][i]+input_table['ellipticity_ep'][i])/2., 1000)
-            else:
-                y = np.zeros(len(x))
-            if ma.is_masked(input_table['distance_em'][i])==False and ma.is_masked(input_table['distance_ep'][i])==False:
-                z = np.random.normal(input_table['distance'][i], (input_table['distance_em'][i]+input_table['distance_ep'][i])/2., 1000)
-            else:
-                z = np.full(1000, input_table['distance'][i])
-            x2 = x[np.logical_and(y>=0, y<1)]
-            y2 = y[np.logical_and(y>=0, y<1)]
-            z2 = z[np.logical_and(y>=0, y<1)]
-            comb = x2 *np.pi/180./spatial_units_conversion*1000.*np.sqrt(1. - y2)* z2
-            comb2 = comb[~np.isnan(comb)]
-            if len(comb2)==0:
-                str_rhalf=''
-                if ma.is_masked(input_table['rhalf_em'][i])==True or ma.is_masked(input_table['rhalf_ep'][i])==True and ma.is_masked(input_table['rhalf'][i])==False:
-                    rh = input_table['distance'][i]*input_table['rhalf'][i]/180./spatial_units_conversion*1000.*np.pi
-                    if ma.is_masked(input_table['ellipticity'][i])==False:
-                        rh = rh*np.sqrt(1.-input_table['ellipticity'][i])
-                    str_rhalf=make_latex_value(rh, input_table['rhalf_em'][i], input_table['rhalf_em'][i], n=round_rhalf)  
-            else:
-                mean = corner.quantile(comb2, [.5, .1587, .8413, 0.0227501, 0.97725])
-                str_rhalf = make_latex_value(mean[0], mean[0]-mean[1], mean[2]-mean[0], n=round_rhalf)
+            ## azimuthally averaged physical half-light radius (pc) from the combined table (computed in combine_table_general.py)
+            str_rhalf = make_latex_value(input_table['rhalf_sph_physical'][i], input_table['rhalf_sph_physical_em'][i], input_table['rhalf_sph_physical_ep'][i], n=round_rhalf)
         #     rhalf_pc = mean[0]
         #     rhalf_pc_error = (mean[2]-mean[1])/2.
             end_line = '\\\\\\relax'
@@ -395,32 +372,34 @@ def create_latex_table_mass(output, output_citations, input_table):
                 letter_to_list_string = letter_to_list_string[:-1]
 
             # input_table
-            def lum(m_x, m_x_sun=4.83):
-                return pow(10., -.4*(m_x - m_x_sun) )
-            if ma.is_masked(input_table['M_V'][i])==False:
-                mstar = lum(input_table['M_V'][i]) * 2.
+            ## stellar mass (M/L_V = 2) and Wolf dynamical mass are log10 values in the combined table
+            mstar = np.ma.masked
+            if ma.is_masked(input_table['mass_stellar'][i])==False:
+                mstar = 10.**input_table['mass_stellar'][i]
                 mstar_str = '$'+"{:0.1e}".format(mstar)[:3] + '\\times 10^{'+str(int("{:0.1e}".format(mstar).split('e')[1]))+'}'+'$'
             else:
                 mstar_str=''
         #.replace('+','')    
             mass_to_light_str = ''
             m_dyn_str = ''
-            if ma.is_masked(input_table['vlos_sigma'][i])==False and ma.is_masked(input_table['rhalf_sph_physical'][i])==False:
-                mdyn = 930 * input_table['rhalf_sph_physical'][i] * input_table['vlos_sigma'][i]**2
+            if ma.is_masked(input_table['mass_dynamical_wolf'][i])==False:
+                mdyn = 10.**input_table['mass_dynamical_wolf'][i]
                 m_dyn_str = '$'+"{:0.1e}".format(mdyn)[:3] + '\\times 10^{'+str(int("{:0.1e}".format(mdyn).split('e')[1]))+'}'+'$'
-                mass_to_light = mdyn/(mstar/2.)
-                if mass_to_light <100 and mass_to_light>.01:
-                    mass_to_light_str = '$'+"{:0.1f}".format(mass_to_light)+'$'
-                else:
-                    mass_to_light_str = '$'+"{:0.1e}".format(mass_to_light)[:3] + '\\times 10^{'+str(int("{:0.1e}".format(mass_to_light).split('e')[1]))+'}'+'$'
-            elif ma.is_masked(input_table['vlos_sigma_ul'][i])==False and ma.is_masked(input_table['rhalf_sph_physical'][i])==False:
-                mdyn_ul = 930 * input_table['rhalf_sph_physical'][i] * input_table['vlos_sigma_ul'][i]**2
+                if ma.is_masked(mstar)==False:  ## ratios need a stellar mass
+                    mass_to_light = mdyn/(mstar/2.)
+                    if mass_to_light <100 and mass_to_light>.01:
+                        mass_to_light_str = '$'+"{:0.1f}".format(mass_to_light)+'$'
+                    else:
+                        mass_to_light_str = '$'+"{:0.1e}".format(mass_to_light)[:3] + '\\times 10^{'+str(int("{:0.1e}".format(mass_to_light).split('e')[1]))+'}'+'$'
+            elif ma.is_masked(input_table['mass_dynamical_wolf_ul'][i])==False:
+                mdyn_ul = 10.**input_table['mass_dynamical_wolf_ul'][i]
                 m_dyn_str = '$<'+"{:0.1e}".format(mdyn_ul)[:3] + '\\times 10^{'+str(int("{:0.1e}".format(mdyn_ul).split('e')[1]))+'}'+'$'
-                mass_to_light = mdyn/(mstar/2.)
-                if mass_to_light <100 and mass_to_light>.01:    
-                    mass_to_light_str = '$<'+"{:0.1f}".format(mass_to_light)+'$'
-                else:
-                    mass_to_light_str = '$<'+"{:0.1e}".format(mass_to_light)[:3] + '\\times 10^{'+str(int("{:0.1e}".format(mass_to_light).split('e')[1]))+'}'+'$'
+                if ma.is_masked(mstar)==False:  ## ratios need a stellar mass
+                    mass_to_light = mdyn_ul/(mstar/2.)
+                    if mass_to_light <100 and mass_to_light>.01:    
+                        mass_to_light_str = '$<'+"{:0.1f}".format(mass_to_light)+'$'
+                    else:
+                        mass_to_light_str = '$<'+"{:0.1e}".format(mass_to_light)[:3] + '\\times 10^{'+str(int("{:0.1e}".format(mass_to_light).split('e')[1]))+'}'+'$'
         #         print(input_table['key'][i], m_dyn_str)
             else:
                 m_dyn_str = ''
@@ -430,23 +409,25 @@ def create_latex_table_mass(output, output_citations, input_table):
             if ma.is_masked(input_table['mass_HI'][i])==False:
                 mdyn = 10.**input_table['mass_HI'][i]
                 m_HI_str = '$'+"{:0.1e}".format(mdyn)[:3] + '\\times 10^{'+str(int("{:0.1e}".format(mdyn).split('e')[1]))+'}'+'$'
-                m_HI_m_star = mdyn/mstar
-                # m_HI_m_star_str = '$'+"{:0.1f}".format(m_HI_m_star)+'$'
-                if m_HI_m_star <100 and m_HI_m_star>.01:    
-                    m_HI_m_star_str = '$'+"{:0.1f}".format(m_HI_m_star)+'$'
-                else:
-                    m_HI_m_star_str = '$'+"{:0.1e}".format(m_HI_m_star)[:3] + '\\times 10^{'+str(int("{:0.1e}".format(m_HI_m_star).split('e')[1]))+'}'+'$'
+                if ma.is_masked(mstar)==False:  ## ratios need a stellar mass
+                    m_HI_m_star = mdyn/mstar
+                    # m_HI_m_star_str = '$'+"{:0.1f}".format(m_HI_m_star)+'$'
+                    if m_HI_m_star <100 and m_HI_m_star>.01:    
+                        m_HI_m_star_str = '$'+"{:0.1f}".format(m_HI_m_star)+'$'
+                    else:
+                        m_HI_m_star_str = '$'+"{:0.1e}".format(m_HI_m_star)[:3] + '\\times 10^{'+str(int("{:0.1e}".format(m_HI_m_star).split('e')[1]))+'}'+'$'
             elif ma.is_masked(input_table['mass_HI_ul'][i])==False:
                 temp = 10.**input_table['mass_HI_ul'][i]
                 m_HI_str = '$<'+"{:0.1e}".format(temp)[:3] + '\\times 10^{'+str(int("{:0.1e}".format(temp).split('e')[1]))+'}'+'$'
-                m_HI_m_star = temp/mstar
-                ul_str = abs(int("{:0.1e}".format(m_HI_m_star).split('e')[1]))
-                fmt = "{:0."+str(ul_str)+"f}"
-                # m_HI_m_star_str = '$<'+ fmt.format(m_HI_m_star)+'$'
-                if m_HI_m_star <100 and m_HI_m_star>.01:    
-                    m_HI_m_star_str = '$<'+fmt.format(m_HI_m_star)+'$'
-                else:
-                    m_HI_m_star_str = '$<'+"{:0.1e}".format(m_HI_m_star)[:3] + '\\times 10^{'+str(int("{:0.1e}".format(m_HI_m_star).split('e')[1]))+'}'+'$'
+                if ma.is_masked(mstar)==False:  ## ratios need a stellar mass
+                    m_HI_m_star = temp/mstar
+                    ul_str = abs(int("{:0.1e}".format(m_HI_m_star).split('e')[1]))
+                    fmt = "{:0."+str(ul_str)+"f}"
+                    # m_HI_m_star_str = '$<'+ fmt.format(m_HI_m_star)+'$'
+                    if m_HI_m_star <100 and m_HI_m_star>.01:    
+                        m_HI_m_star_str = '$<'+fmt.format(m_HI_m_star)+'$'
+                    else:
+                        m_HI_m_star_str = '$<'+"{:0.1e}".format(m_HI_m_star)[:3] + '\\times 10^{'+str(int("{:0.1e}".format(m_HI_m_star).split('e')[1]))+'}'+'$'
             else:
                 m_HI_str = ''
                 m_HI_m_star_str=''
@@ -476,6 +457,7 @@ gc_disk = table.Table.read('data/gc_mw_new.csv')
 gc_harris = table.Table.read('data/gc_harris.csv')
 gc_dwarf = table.Table.read('data/gc_dwarf_hosted.csv')
 table_candidate = table.Table.read('data/candidate.csv')
+candidate_row = {k: i for i, k in enumerate(table_candidate['key'])}
 
 # dsph_mw['year'] = add_year(dsph_mw)
 # dsph_m31['year'] = add_year(dsph_m31)
@@ -485,7 +467,7 @@ table_candidate = table.Table.read('data/candidate.csv')
 for tab in [dsph_mw, dsph_m31,  dsph_lf, dsph_lf_distant]:
     # tab['year'] = add_year(tab)
     add_year(tab)
-    lvdb.add_coord(tab)
+    ## ll, bb come from the combined table
     add_column(tab, 'name_discovery', 'type', col_type='U100')
 
 # gc_ufsc['year'] = add_year(gc_ufsc)
@@ -754,63 +736,25 @@ with open(output, 'w+') as f:
                     for kk in letter_to_list:
                         letter_to_list_string+=kk  +','
                     letter_to_list_string = letter_to_list_string[:-1]
-                rh_str = ''
-                str_rhalf = ''
-                if 'structure' in stream_yaml.keys() and 'rhalf' in stream_yaml['structure'].keys():
-                    rh_str = make_latex_value(stream_yaml['structure']['rhalf'], np.ma.masked,np.ma.masked, n=2)
-                    if 'spatial_units' in stream_yaml['structure'].keys():
-                        if stream_yaml['structure']['spatial_units'] =='arcsec':
-                            rh_str = make_latex_value(stream_yaml['structure']['rhalf']/60., np.ma.masked,np.ma.masked, n=2)
-                def dm(x):
-                    return pow(10., x/5.+1.)/1000.
-                dist_str = ''
-                dm_str = ''
-                if 'distance' in stream_yaml.keys() and 'distance' in stream_yaml.keys()  and 'distance_modulus' in stream_yaml['distance'].keys():
-                    d = dm(stream_yaml['distance']['distance_modulus'])
-                    dm_str = make_latex_value(stream_yaml['distance']['distance_modulus'], np.ma.masked,np.ma.masked, n=2)
-                    dist_str = make_latex_value(d, np.ma.masked,np.ma.masked, n=1)
-                elif 'distance' in stream_yaml.keys() and 'distance_fixed_host' in stream_yaml['distance'].keys() and 'host' in stream_yaml['name_discovery'].keys():
-                    with open(path+ stream_yaml['name_discovery']['host'] +'.yaml', 'r') as stream_host:
-                        try:
-                            stream_yaml_host = yaml.load(stream_host, Loader=yaml.Loader)
-                            d = dm(stream_yaml_host['distance']['distance_modulus'])
-                            dm_str = make_latex_value(stream_yaml_host['distance']['distance_modulus'], np.ma.masked,np.ma.masked, n=2)
-                            dist_str = make_latex_value(d, np.ma.masked,np.ma.masked, n=1)
-                        except yaml.YAMLError as exc2:
-                            print(exc2)
-
-                if 'distance' in stream_yaml.keys() and 'structure' in stream_yaml.keys() and 'rhalf' in stream_yaml['structure'].keys() and 'distance_modulus' in stream_yaml['distance'].keys():
-                    d = dm(stream_yaml['distance']['distance_modulus'])
-                    rh = d*stream_yaml['structure']['rhalf']/180./60.*1000.*np.pi
-                    str_rhalf = make_latex_value(rh, np.ma.masked,np.ma.masked, n=1)
-                elif 'distance' in stream_yaml.keys() and 'distance_fixed_host' in stream_yaml['distance'].keys() and 'host' in stream_yaml['name_discovery'].keys() and 'structure' in stream_yaml.keys() and 'rhalf' in stream_yaml['structure'].keys():
-                    with open(path+ stream_yaml['name_discovery']['host'] +'.yaml', 'r') as stream_host:
-                        try:
-                            stream_yaml_host = yaml.load(stream_host, Loader=yaml.Loader)
-                            d = dm(stream_yaml_host['distance']['distance_modulus'])
-                            rh = d*stream_yaml['structure']['rhalf']/180./60.*1000.*np.pi
-                            if 'spatial_units' in stream_yaml['structure'].keys():
-                                if stream_yaml['structure']['spatial_units'] =='arcsec':
-                                    rh = d*stream_yaml['structure']['rhalf']/180./3600.*1000.*np.pi
-                            str_rhalf = make_latex_value(rh, np.ma.masked,np.ma.masked, n=1)
-                        except yaml.YAMLError as exc2:
-                            print(exc2)
-                v_str = ''
-                mv_str = ''
-                if 'distance' in stream_yaml.keys() and 'distance_modulus' in stream_yaml['distance'].keys() and 'm_v' in stream_yaml.keys() and 'apparent_magnitude_v' in stream_yaml['m_v'].keys():
-                    mv_str = make_latex_value(stream_yaml['m_v']['apparent_magnitude_v']-stream_yaml['distance']['distance_modulus'], np.ma.masked,np.ma.masked, n=1)
-                if 'm_v' in stream_yaml.keys() and 'apparent_magnitude_v' in stream_yaml['m_v'].keys():
-                    v_str = make_latex_value(stream_yaml['m_v']['apparent_magnitude_v'], np.ma.masked,np.ma.masked, n=1) 
+                ## values from the combined candidate table (data/candidate.csv), not recomputed from the yaml file
+                ## rhalf is in arcmin there (arcsec inputs converted); distance is fixed to the host where the yaml says so;
+                ## rhalf_physical is the physical half-light radius without the ellipticity correction (pc)
+                row = table_candidate[candidate_row[yaml_name]]
+                rh_str = make_latex_value(row['rhalf'], np.ma.masked, np.ma.masked, n=2)
+                str_rhalf = make_latex_value(row['rhalf_physical'], np.ma.masked, np.ma.masked, n=1)
+                dm_str = make_latex_value(row['distance_modulus'], np.ma.masked, np.ma.masked, n=2)
+                dist_str = make_latex_value(row['distance'], np.ma.masked, np.ma.masked, n=1)
+                v_str = make_latex_value(row['apparent_magnitude_v'], np.ma.masked, np.ma.masked, n=1)
+                mv_str = make_latex_value(row['M_V'], np.ma.masked, np.ma.masked, n=1)
                 end_line = '\\\\\\relax'
                 if candidate == len(table_list_sort)-1:
                     end_line=''
                 ## output each row of our table, plus the citations at the end of the line
-                c_table_input = coord.SkyCoord(ra=float(stream_yaml['location']['ra'])*u.deg, dec=float(stream_yaml['location']['dec'])*u.deg,  frame='icrs',)
                 # l = c_table_input.galactic.l.value
                 # input_table['bb'] = c_table_input.galactic.b.value
                 
                 name = lvdb.latex_name(stream_yaml['name_discovery']['name'])
-                f.write(name + '&'+"{:0.4f}".format(stream_yaml['location']['ra'])+'&'+"{:0.4f}".format(stream_yaml['location']['dec'])+'&'+"{:0.4f}".format(c_table_input.galactic.l.value)+'&'+"{:0.4f}".format(c_table_input.galactic.b.value)+'&' +
+                f.write(name + '&'+"{:0.4f}".format(stream_yaml['location']['ra'])+'&'+"{:0.4f}".format(stream_yaml['location']['dec'])+'&'+"{:0.4f}".format(row['ll'])+'&'+"{:0.4f}".format(row['bb'])+'&' +
                       rh_str+'&'+
                       str_rhalf + '& '+
                       dm_str +' & '+
