@@ -184,16 +184,14 @@ def value_add(input_table, table_type='dwarf', **kwargs):
     input_table['mass_stellar'] = np.log10(lum(input_table['M_V']) * 2.)
 
     ## heliocentric distance
-    if np.ma.is_masked(input_table['distance_modulus_em']) ==True:
-        d, dem, dep = dist_mod( input_table['distance_modulus'])
-        input_table['distance'] = d
-        input_table['distance_em'] = np.ma.masked
-        input_table['distance_ep'] = np.ma.masked
-    else:
-        d, dem, dep = dist_mod( input_table['distance_modulus'], input_table['distance_modulus_em'], input_table['distance_modulus_ep'])
-        input_table['distance'] = d
-        input_table['distance_em'] = dem
-        input_table['distance_ep'] = dep
+    ## errors are computed per row and masked where distance_modulus_em/ep is missing
+    ## (a whole-column np.ma.is_masked check, plus assigning the scalar np.ma.masked, set every error to 0.0)
+    d, dem, dep = dist_mod(input_table['distance_modulus'],
+                           np.ma.filled(input_table['distance_modulus_em'], np.nan),
+                           np.ma.filled(input_table['distance_modulus_ep'], np.nan))
+    input_table['distance'] = d
+    input_table['distance_em'] = np.ma.masked_invalid(dem)
+    input_table['distance_ep'] = np.ma.masked_invalid(dep)
     
     ## Galactic longitude and latitude
     c_table_input = coord.SkyCoord(ra=input_table['ra']*u.deg, dec=input_table['dec']*u.deg,distance=input_table['distance']*u.kpc,  frame='icrs',)
