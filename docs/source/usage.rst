@@ -161,7 +161,21 @@ Most keys are single entries, and several keys are lists (especially other_name,
 
 * **key** —- unique internal LVDB identifier (required YAML key). This should be the same as the name of the file (without `.yaml`).  All keys are lowercase in LVDB. Globular clusters and some dwarf galaxies are grouped by their host. For example, all LMC globular cluster keys have the prefix lmc_gc_ and many Centaurus A dwarf galaxy keys have the prefix cena_. Most new satellite systems will have a host prefix.
 
-* **table** -- the table to place system into (required YAML key). The list of possible tables is: gc_harris, gc_dwarf_hosted, gc_mw_new, gc_abmiguous, dwarf_mw, dwarf_m31, dwarf_local_field,  dwarf_local_field_distant, candidate, misc, gc_other. The candidate and misc catalogs are only included in the release pages. The candidate systems are included in the lvdb pdf summary while the hosts/misc are not. The misc systems are primarily bright host galaxies (MW, M31, Cen A) and are partly included for distance measurements (**distance_fixed_host**) and to link systems together. 
+* **table** -- the table to place system into (required YAML key). The list of possible tables is:
+
+    * ``gc_harris`` = GC in Harris 1996 catalog
+    * ``gc_dwarf_hosted`` = GC hosted by dwarf galaxies
+    * ``gc_mw_new`` = new GCs in the MW
+    * ``gc_ambiguous`` = ambiguous MW satellites, (potential small dwarf galaxies or star clusters)
+    * ``dwarf_mw`` = MW dwarf galaxies
+    * ``dwarf_m31`` = M31 dwarf galaxies
+    * ``dwarf_local_field`` = LF (<~3 Mpc) dwarf galaxies
+    * ``dwarf_local_field_distant`` = more distant dwarf galaxies
+    * ``candidate`` = candidate systems (less confident).
+    * ``misc`` = catch-all for systems not in other tables. Generally systems brighter than dwarf galaxies with minimal properties compiled.
+    * ``gc_other`` = other GCs,  e.g., M31 GCs
+    
+    The candidate and misc catalogs are only included in the release pages. The candidate systems are included in the lvdb pdf summary while the hosts/misc are not. The misc systems are primarily bright host galaxies (MW, M31, Cen A) and are partly included for distance measurements (**distance_fixed_host**) and to link systems together. 
 
 * **location** -- YAML collection. center of the system 
 

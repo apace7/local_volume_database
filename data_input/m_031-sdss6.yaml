@@ -1,0 +1,20 @@
+key: m_031-sdss6
+table: gc_other
+location:
+  ra: 10.615000
+  dec: 39.924444
+  ref_location: Huxor2014MNRAS.442.2165H
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 2013
+  host: m_031
+  name: SDSS6
+  other_name:
+  - DZ2013 SDSS6
+  ref_discovery:
+  - diTullioZinn2013AJ....145...50D
+  - Huxor2014MNRAS.442.2165H
+  type: GC
+distance:
+  distance_fixed_host: true

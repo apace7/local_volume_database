@@ -1,0 +1,46 @@
+key: m_031-bol_336
+table: gc_other
+location:
+  ra: 10.198333
+  dec: 42.144944
+  ref_location: Forbes2024PASA...41...44F
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 1977
+  host: m_031
+  name: B336
+  other_name:
+  - G067
+  ref_discovery:
+  - Sargent1977AJ.....82..947S
+  - Battistini1987A&AS...67..447B
+  type: GC
+structure:
+  rhalf: 1.03
+  rhalf_em: 0.17
+  rhalf_ep: 0.31
+  spatial_units: arcsec
+  spatial_model: king
+  ref_structure: Barmby2007AJ....133.2764B
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 17.66
+  mean_ebv: 0.08
+  ref_m_v: Barmby2007AJ....133.2764B
+velocity:
+  vlos_systemic: -595
+  vlos_systemic_em: 2.3
+  vlos_systemic_ep: 2.3
+  ref_vlos: Forbes2024PASA...41...44F
+metallicity_spectroscopic:
+  metallicity_spectroscopic: -2.01
+  metallicity_spectroscopic_em: 0.05
+  metallicity_spectroscopic_ep: 0.06
+  ref_metallicity_spectroscopic: Forbes2024PASA...41...44F
+age:
+  age: 7.0
+  age_em: 0.7
+  age_ep: 0.6
+  ref_age: Forbes2024PASA...41...44F
