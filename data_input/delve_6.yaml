@@ -14,6 +14,8 @@ name_discovery:
   discovery_year: 2023
   host: mw
   name: DELVE 6
+  other_name:
+  - DELVE J0212-6603
   ref_discovery:
   - Cerny2023ApJ...953L..21C
   abbreviation: DEL6

@@ -10,6 +10,8 @@ name_discovery:
   discovery_year: 2014
   host: mw
   name: Kim 1
+  other_name:
+  - SDSS J2211+0701
   ref_discovery:
   - Kim2015ApJ...799...73K
   abbreviation: Kim1

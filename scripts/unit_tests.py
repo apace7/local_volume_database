@@ -66,12 +66,15 @@ def check_references():
             bad_reference.append(i)
             # print(i)
     print("bad references follow")
+    ## one line per use: reference, yaml key, field (same format as check_discovery_location_references)
+    missing = []          # (reference, yaml key, field)
     for bad in bad_reference:
-        print(bad, "used", reference_counts[bad], "times")
         for ref in ref_keys:
-            test_array = comb_all[comb_all[ref]==bad]
-            if len(test_array)>0:
-                print(test_array['key'])
+            for key in comb_all['key'][comb_all[ref]==bad]:
+                missing.append((bad, key, ref))
+    print("number of missing references", len(missing))
+    for bad, key, field in sorted(missing):
+        print(bad, key, field)
     ## summary of how many times each missing reference is used, most used first
     print("missing reference counts:", Counter({bad: reference_counts[bad] for bad in bad_reference}).most_common())
     print('references checked')

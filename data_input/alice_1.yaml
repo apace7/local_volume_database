@@ -11,6 +11,8 @@ name_discovery:
   discovery_year: 2025
   host: mw
   name: Alice
+  other_name:
+  - LSDR10 J1443-2801
   ref_discovery:
   - Popova2025Ap.....68..327P
   abbreviation: Ali1

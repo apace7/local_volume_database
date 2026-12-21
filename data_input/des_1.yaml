@@ -14,6 +14,8 @@ name_discovery:
   discovery_year: 2015
   host: mw
   name: DES 1
+  other_name:
+  - DES J0033-4902
   ref_discovery:
   - Luque2016MNRAS.458..603L
   abbreviation: DES1

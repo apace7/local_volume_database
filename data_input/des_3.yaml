@@ -24,6 +24,8 @@ name_discovery:
   discovery_year: 2017
   host: mw
   name: DES 3
+  other_name:
+  - DES J2140-5232
   ref_discovery:
   - Luque2018MNRAS.478.2006L
   abbreviation: DES3

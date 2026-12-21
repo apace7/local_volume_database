@@ -14,6 +14,8 @@ name_discovery:
   discovery_year: 2007
   host: mw
   name: Koposov 2
+  other_name:
+  - SDSS J0758+2615
   ref_discovery:
   - Koposov2007ApJ...669..337K
   abbreviation: Ko2

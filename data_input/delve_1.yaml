@@ -10,6 +10,8 @@ name_discovery:
   discovery_year: 2020
   host: mw
   name: DELVE 1
+  other_name:
+  - DELVE J1630-0058
   ref_discovery:
   - Mau2020ApJ...890..136M
   - DrlicaWagner2020ApJ...893...47D
