@@ -36,9 +36,9 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_ep: 0.10
   ref_metallicity_spectroscopic: DaCosta1988ApJ...334..159D
 velocity:
-  vlos_systemic: 345
-  vlos_systemic_em: 9
-  vlos_systemic_ep: 9
+  vlos_systemic: -226
+  vlos_systemic_em: 13
+  vlos_systemic_ep: 13
   ref_vlos: DaCosta1988ApJ...334..159D
 # age:
 #   age: 0 ## [Gyr]
