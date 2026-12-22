@@ -268,6 +268,12 @@ add_density(dsph_lf)
 add_density(gc_ambiguous)
 
 
+## sorted discovery years for the cumulative discovery plot (Figure 1)
+## systems without a discovery_year (masked) count as year 0, i.e. before the start of the plot,
+## so the step curve and the horizontal extension line end at the same height
+def sorted_years(tab):
+    return np.sort(np.ma.filled(tab['discovery_year'], 0))
+
 ## there are generally two plots created, one plot is added to the overview_plots.pdf and the second is saved in the same location as the paper_example/.ipynb notebooks
 ## axis limits are generally not included in overview_plots.pdf so that outliers can be identified.
 
@@ -275,24 +281,27 @@ with PdfPages(lvdb_path + 'paper_examples/overview_plots.pdf') as pdf:
     fig = plt.figure()
 
     ### Figure 1
-    sorted_data = np.sort(dsph_mw['discovery_year']) 
+    sorted_data = sorted_years(dsph_mw)
     plt.step(sorted_data, np.arange(sorted_data.size), where='pre' , c=color_dsph_mw, label=label_dsph_mw)
     plt.plot( [np.max(sorted_data), np.max(sorted_data)+100], [len(sorted_data)-1, len(sorted_data)-1], c=color_dsph_mw)
 
-    sorted_data = np.sort(dsph_m31['discovery_year']) 
+    sorted_data = sorted_years(dsph_m31)
     plt.step(sorted_data, np.arange(sorted_data.size), where='pre', c=color_dsph_m31, label=label_dsph_m31)
     plt.plot( [np.max(sorted_data), np.max(sorted_data)+100], [len(sorted_data)-1, len(sorted_data)-1], c=color_dsph_m31)
 
-    sorted_data = np.sort(dsph_lf['discovery_year']) 
+    sorted_data = sorted_years(dsph_lf)
     plt.step(sorted_data, np.arange(sorted_data.size), where='pre' , c=color_dsph_lf, label=label_dsph_lf)
     plt.plot( [np.max(sorted_data), np.max(sorted_data)+100], [len(sorted_data)-1, len(sorted_data)-1], c=color_dsph_lf)
 
-    sorted_data = np.sort(gc_ambiguous['discovery_year']) 
+    sorted_data = sorted_years(gc_ambiguous)
     plt.step(sorted_data, np.arange(sorted_data.size), where='pre' , c=color_gc_ufcss, label=label_gc_ufcss)
     plt.plot( [np.max(sorted_data), np.max(sorted_data)+100], [len(sorted_data)-1, len(sorted_data)-1], c=color_gc_ufcss)
 
-    plt.xlim(1920, 2030)
-    plt.ylim(0, 75)
+    # plt.xlim(1920, 2030)
+    ## axis limits from the data: latest discovery year (masked years ignored) and the largest sample
+    fig1_tables = [dsph_mw, dsph_m31, dsph_lf, gc_ambiguous]
+    plt.xlim(1920, max(np.ma.max(t['discovery_year']) for t in fig1_tables) + 5)
+    plt.ylim(0, max(len(t) for t in fig1_tables) + 5)
     plt.xlabel(r'${\rm Discovery~Year}$')
     plt.ylabel(r'${\rm Cumulative~Number}$')
     ## add lines denoting eras (SDSS, current, LSST)
