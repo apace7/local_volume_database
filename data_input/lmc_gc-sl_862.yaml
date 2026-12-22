@@ -12,6 +12,8 @@ name_discovery:
   - ESO 57-75
   - KMHK 1692
   - LW 431
+notes:
+- Incorrectly listed as SL 075 in \citet{Milone2023A&A...672A.161M}.
 distance:
   ref_distance: Milone2023A&A...672A.161M
   distance_modulus: 18.49
