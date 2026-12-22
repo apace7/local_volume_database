@@ -3,6 +3,7 @@ table: gc_dwarf_hosted
 location:
   ra: 93.36358333333332
   dec: -70.69583333333334
+  ref_location: Bica2008MNRAS.389..678B
 name_discovery:
   confirmed_star_cluster: 1
   host: lmc

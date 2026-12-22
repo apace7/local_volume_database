@@ -3,6 +3,7 @@ table: gc_dwarf_hosted
 location:
   ra: 88.245833
   dec: -69.492500
+  ref_location: Bica2008MNRAS.389..678B
 name_discovery:
   discovery_year: 1888
   confirmed_star_cluster: 1
