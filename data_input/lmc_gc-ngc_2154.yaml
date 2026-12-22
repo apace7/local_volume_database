@@ -3,6 +3,7 @@ table: gc_dwarf_hosted
 location:
   ra: 89.40925
   dec: -67.26158
+  ref_location: Milone2023A&A...672A.161M
 name_discovery:
   discovery_year: 1888
   confirmed_star_cluster: 1
@@ -11,7 +12,7 @@ name_discovery:
   name: NGC 2154
   other_name:
   - ESO 86-42
-  - ESO KMHK 1551
+  - KMHK 1551
   - LW 339
   - SL 793
   ref_discovery:
