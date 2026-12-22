@@ -20,7 +20,7 @@ m_v:
   apparent_magnitude_b: 19.49
   ref_m_v: Karachentsev2013AJ....145..101K
 velocity:
-  vlos_systemic: 121
+  vlos_systemic: -121
   vlos_systemic_em: 20
   vlos_systemic_ep: 20
   ref_vlos: Karachentsev2011MNRAS.415L..31K

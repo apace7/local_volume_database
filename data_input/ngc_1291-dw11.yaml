@@ -9,8 +9,6 @@ name_discovery:
   host: ngc_1291
   name: N1291-DW11
   name_lvg: N1291-DW11
-  other_name:
-  - dw0325m4113
   ref_discovery:
   - Byun2020ApJ...891...18B
   discovery_year: 2020
