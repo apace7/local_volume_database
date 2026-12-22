@@ -25,7 +25,7 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_ep: 0.2
   ref_metallicity_spectroscopic: Sharina2009A&A...497...65S
 velocity:
-  vlos_systemic: 187
+  vlos_systemic: -187
   vlos_systemic_em: 15
   vlos_systemic_ep: 15
   ref_vlos: Sharina2009A&A...497...65S

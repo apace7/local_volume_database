@@ -10,9 +10,9 @@ name_discovery:
   host: smc
   name: NGC 458
   other_name:
-  - Lindsay 67
-  - Kron 46
-  - ESO 51-12
+  - Lindsay 96
+  - Kron 69
+  - ESO 51-26
   ref_discovery:
   - Dreyer1888MmRAS..49....1D
 structure:

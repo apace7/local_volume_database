@@ -29,7 +29,7 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_ep: 0.029
   ref_metallicity_spectroscopic: Larsen2022A&A...660A..88L
 velocity:
-  vlos_systemic: 207
+  vlos_systemic: -207
   vlos_systemic_em: 1
   vlos_systemic_ep: 1
   vlos_sigma: 2.5
