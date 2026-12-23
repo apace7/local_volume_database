@@ -1,0 +1,33 @@
+key: m_031-bh04
+table: gc_other
+location:
+  ra: 10.113608
+  dec: 41.706867
+  ref_location: Galleti2004A&A...416..917G
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 2001
+  host: m_031
+  name: BH04
+  ref_discovery:
+  - Barmby2001AJ....122.2458B
+  type: GC
+structure:
+  rhalf: 0.80
+  rhalf_em: 0.03
+  rhalf_ep: 0.01
+  spatial_units: arcsec
+  spatial_model: king
+  ref_structure: Barmby2007AJ....133.2764B
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 19.44
+  mean_ebv: 0.082
+  ref_m_v: Galleti2004A&A...416..917G
+velocity:
+  vlos_systemic: -225
+  vlos_systemic_em: 21
+  vlos_systemic_ep: 21
+  ref_vlos: Caldwell2011AJ....141...61C

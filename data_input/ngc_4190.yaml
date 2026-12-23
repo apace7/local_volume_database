@@ -3,6 +3,7 @@ table: dwarf_local_field
 location:
   ra: 183.4358333
   dec: 36.63333333
+  ref_location: Karachentsev2013AJ....145..101K
 name_discovery:
   discovery_year: 1888
   confirmed_dwarf: 1

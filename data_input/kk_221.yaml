@@ -3,6 +3,7 @@ table: dwarf_local_field_distant
 location:
   ra: 207.1933333
   dec: -46.99694444
+  ref_location: Karachentsev2013AJ....145..101K
 name_discovery:
   discovery_year: 1998
   confirmed_dwarf: 1
@@ -14,6 +15,8 @@ name_discovery:
   - PGC166179
   ref_discovery:
   - Karachentseva1998A&AS..127..409K
+notes:
+- The systemic velocity is the error-weighted mean of the heliocentric velocities of the six spectroscopically confirmed globular clusters in \citet{Puzia2008ApJ...674..909P} (their Table 5; plain mean 509 km/s). \citet{Puzia2008ApJ...674..909P} note that the mean globular cluster velocity agrees with that of the brightest cluster (KK 221-2-966, 509 km/s) and find a velocity difference (rotation) between the clusters on the western and eastern sides of KK 221 at the 95\% confidence level.
 structure:
   rhalf: 23.8
   spatial_units: arcsec
@@ -26,6 +29,11 @@ distance:
 m_v:
   apparent_magnitude_v: 16.39
   ref_m_v: Karachentsev2013AJ....145..101K
+velocity:
+  vlos_systemic: 506
+  vlos_systemic_em: 13
+  vlos_systemic_ep: 13
+  ref_vlos: Puzia2008ApJ...674..909P
 metallicity_isochrone:
   metallicity_isochrone: -1.4
   metallicity_isochrone_em: 0.2

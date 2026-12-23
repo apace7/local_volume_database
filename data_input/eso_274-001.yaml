@@ -10,6 +10,7 @@ key: eso_274-001
 location:
   dec: -46.8125
   ra: 228.55625
+  ref_location: Karachentsev2013AJ....145..101K
 m_v:
   apparent_magnitude_v: 8.96
   ref_m_v: Tully2009AJ....138..323T

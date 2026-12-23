@@ -1,0 +1,27 @@
+key: m_031-c009
+table: gc_other
+location:
+  ra: 10.379771
+  dec: 40.770267
+  ref_location: Galleti2004A&A...416..917G
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 2009
+  host: m_031
+  name: C009
+  ref_discovery:
+  - Caldwell2009AJ....137...94C
+  - Caldwell2011AJ....141...61C
+  type: GC
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 18.80
+  mean_ebv: 0.060
+  ref_m_v: Galleti2004A&A...416..917G
+velocity:
+  vlos_systemic: -495
+  vlos_systemic_em: 32
+  vlos_systemic_ep: 32
+  ref_vlos: Caldwell2009AJ....137...94C

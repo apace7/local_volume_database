@@ -3,6 +3,7 @@ table: dwarf_local_field_distant
 location:
   ra: 203.3920833
   dec: -41.60805556
+  ref_location: Crnojevic2016ApJ...823...19C
 name_discovery:
   confirmed_dwarf: 0
   confirmed_real: 0

@@ -3,6 +3,7 @@ table: candidate
 location:
   ra: 167.305
   dec: 54.786
+  ref_location: Karachentsev2013AJ....145..101K
 name_discovery:
   confirmed_dwarf: 0
   confirmed_real: 0

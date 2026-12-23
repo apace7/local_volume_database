@@ -3,6 +3,7 @@ table: dwarf_m31
 location:
   ra: 8.298333333
   dec: 48.50777778
+  ref_location: Karachentsev2013AJ....145..101K
 name_discovery:
   confirmed_dwarf: 1
   confirmed_real: 1

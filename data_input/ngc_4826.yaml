@@ -3,6 +3,7 @@ table: misc
 location:
   ra: 194.18416666666664
   dec: 21.684722222222224
+  ref_location: Karachentsev2013AJ....145..101K
 name_discovery:
   discovery_year: 1888
   confirmed_dwarf: 1

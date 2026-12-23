@@ -3,6 +3,7 @@ table: misc
 location:
   ra: 210.8033333
   dec: 54.35055556
+  ref_location: Karachentsev2013AJ....145..101K
 name_discovery:
   discovery_year: 1888
   name: M101

@@ -3,6 +3,7 @@ table: gc_other
 location:
   ra: 201.469583
   dec: -42.903611
+  ref_location: Karachentsev2013AJ....145..101K
 name_discovery:
   confirmed_dwarf: 0
   confirmed_star_cluster: 0

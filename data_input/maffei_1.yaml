@@ -3,6 +3,7 @@ table: misc
 location:
   ra: 39.147917
   dec: 59.655
+  ref_location: Karachentsev2013AJ....145..101K
 name_discovery:
   confirmed_dwarf: 1
   confirmed_real: 1
@@ -13,15 +14,17 @@ name_discovery:
   name_lvg: Maffei1
   ref_discovery:
   - Nilson1974UppOR...5....0N
+notes:
+- The distance is the F110W TRGB distance modulus of \citet{Wu2014AJ....148....7W} with $E(B-V)=1.169$ derived from the CMD (F160W gives 27.71). \citet{Anand2019ApJ...872L...4A} re-analyzed the same HST images, found that the Wu et al. TRGB for Maffei 2 is likely the tip of the AGB (revising Maffei 2 to 5.73 Mpc), and conclude that the data cannot provide a distance to Maffei 1. The Maffei 1 distance is therefore uncertain and may be underestimated.
 structure:
   rhalf: 222
   spatial_units: arcsec
   ref_structure: Buta1999ApJS..124...33B
 distance:
-  distance_modulus: 27.69
+  distance_modulus: 27.68
   distance_modulus_em: 0.17
-  distance_modulus_ep: 0.17
-  ref_distance: Tully2009AJ....138..323T
+  distance_modulus_ep: 0.20
+  ref_distance: Wu2014AJ....148....7W
   distance_measurement_method: trgb
 m_v:
   apparent_magnitude_v: 6.47

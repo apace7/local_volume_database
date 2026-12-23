@@ -15,8 +15,6 @@ name_discovery:
   ref_discovery:
   - Huxor2014MNRAS.442.2165H
   type: GC
-notes:
-- Half-light radius is the seeing-corrected value r_h=8.7 pc from \citet{Mackey2019MNRAS.484.1756M} (converted with 3.78 pc/arcsec); the observed value is r_h=8.9 pc \citep{Huxor2014MNRAS.442.2165H}.
 structure:
   rhalf: 2.30
   spatial_units: arcsec

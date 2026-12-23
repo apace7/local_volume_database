@@ -3,6 +3,7 @@ table: misc
 location:
   ra: 56.70374999999999
   dec: 68.09583333333333
+  ref_location: Karachentsev2013AJ....145..101K
 name_discovery:
   discovery_year: 1895
   name: IC 342
@@ -13,11 +14,14 @@ name_discovery:
   ref_discovery:
   - Nilson1973ugcg.book.....N
   - Dreyer1895MmRAS..51..185D
+notes:
+- The distance is the average of the F110W (27.60 $\pm$ 0.13) and F814W (27.76 $\pm$ 0.11) TRGB distance moduli with $E(B-V)=0.541$ derived from the CMD \citep{Wu2014AJ....148....7W}. 
 distance:
-  distance_modulus: 26.80
-  distance_modulus_em: 0.10
-  distance_modulus_ep: 0.10
-  ref_distance: Tully2009AJ....138..323T
+  distance_modulus: 27.69
+  distance_modulus_em: 0.08
+  distance_modulus_ep: 0.08
+  ref_distance: Wu2014AJ....148....7W
+  distance_measurement_method: trgb
 m_v:
   apparent_magnitude_v: 5.80
   ref_m_v: Karachentsev2013AJ....145..101K
