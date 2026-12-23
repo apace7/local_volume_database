@@ -23,6 +23,8 @@ name_discovery:
 notes:
   - age lower limit at 68 confidence interval \citep{Tan2025ApJ...979..176T}.
   - systematic error of 0.1 is not included in the distance modulus error \citep{Tan2025ApJ...979..176T}.
+  - From the text of \citet{Tan2025ApJ...979..176T}, ``We note that Leo VI was also independently identified as a possible UFD among $\sim300$ candidates reported in an unpublished search of PS1 data by \citet{Grillmair2018_hand, Grillmair2019IAUS..344...73G}''.
+  - In candidate list of \citet{DarraghFord2021ApJ...915...48D}.
 structure:
   rhalf: 4.17
   rhalf_em: 1.33

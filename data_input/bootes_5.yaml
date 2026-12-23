@@ -22,6 +22,8 @@ name_discovery:
   - Cerny2023ApJ...953....1C
   abbreviation: BooV
   type: dSph
+notes:
+- In candidate list of \citet{DarraghFord2021ApJ...915...48D}.
 distance:
   distance_modulus: 20.04
   distance_modulus_em: 0.15

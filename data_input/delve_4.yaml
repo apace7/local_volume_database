@@ -16,6 +16,8 @@ name_discovery:
   - Cerny2023ApJ...953....1C
   abbreviation: DEL4
   type: UFSS
+notes:
+- In candidate list of \citet{DarraghFord2021ApJ...915...48D}.
 age:
   age: 13.5
   ref_age: Cerny2023ApJ...953....1C
