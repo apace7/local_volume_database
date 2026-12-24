@@ -1,0 +1,43 @@
+key: m_031-bol_231
+table: gc_other
+location:
+  ra: 11.160617
+  dec: 41.463089
+  ref_location: Galleti2004A&A...416..917G
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 1977
+  host: m_031
+  name: B231
+  other_name:
+  - G285
+  - M48
+  ref_discovery:
+  - Sargent1977AJ.....82..947S
+  - Battistini1987A&AS...67..447B
+  - Mochejska1998AcA....48..455M
+  type: GC
+structure:
+  rhalf: 0.35
+  rhalf_em: 0.00
+  rhalf_ep: 0.00
+  spatial_units: arcsec
+  spatial_model: king
+  ref_structure: Barmby2007AJ....133.2764B
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 17.08
+  mean_ebv: 0.060
+  ref_m_v: Galleti2004A&A...416..917G
+velocity:
+  vlos_systemic: -266
+  vlos_systemic_em: 12
+  vlos_systemic_ep: 12
+  ref_vlos: Perrett2002AJ....123.2490P
+metallicity_spectroscopic:
+  metallicity_spectroscopic: -0.85
+  metallicity_spectroscopic_em: 0.39
+  metallicity_spectroscopic_ep: 0.39
+  ref_metallicity_spectroscopic: Galleti2009A&A...508.1285G

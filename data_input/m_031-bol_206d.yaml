@@ -1,0 +1,34 @@
+key: m_031-bol_206d
+table: gc_other
+location:
+  ra: 10.419087
+  dec: 40.835228
+  ref_location: Galleti2004A&A...416..917G
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 1985
+  host: m_031
+  name: B206D
+  other_name:
+  - Bol D206
+  - DAO48
+  - SK084B
+  ref_discovery:
+  - Crampton1985ApJ...288..494C
+  - Battistini1987A&AS...67..447B
+  - Kim2007AJ....134..706K
+  type: GC
+notes:
+- young cluster (age < 1 Gyr)
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 18.60
+  mean_ebv: 0.060
+  ref_m_v: Galleti2004A&A...416..917G
+velocity:
+  vlos_systemic: -490
+  vlos_systemic_em: 12
+  vlos_systemic_ep: 12
+  ref_vlos: Perrett2002AJ....123.2490P

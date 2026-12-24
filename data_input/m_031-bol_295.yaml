@@ -1,0 +1,33 @@
+key: m_031-bol_295
+table: gc_other
+location:
+  ra: 9.194721
+  dec: 40.328364
+  ref_location: Galleti2004A&A...416..917G
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 1964
+  host: m_031
+  name: B295
+  other_name:
+  - G14
+  - BA19
+  - SH2
+  ref_discovery:
+  - Baade1964ApJ...139.1027B
+  - Sargent1977AJ.....82..947S
+  - Sharov1985SvAL...11..248S
+  - Battistini1987A&AS...67..447B
+  type: GC
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 16.51
+  mean_ebv: 0.061
+  ref_m_v: Galleti2004A&A...416..917G
+velocity:
+  vlos_systemic: -408
+  vlos_systemic_em: 11
+  vlos_systemic_ep: 11
+  ref_vlos: Galleti2006A&A...456..985G

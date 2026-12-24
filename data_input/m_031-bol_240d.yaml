@@ -1,0 +1,37 @@
+key: m_031-bol_240d
+table: gc_other
+location:
+  ra: 11.028662
+  dec: 41.674439
+  ref_location: Galleti2004A&A...416..917G
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 1985
+  host: m_031
+  name: B240D
+  other_name:
+  - Bol D240
+  - DAO66
+  ref_discovery:
+  - Crampton1985ApJ...288..494C
+  - Battistini1987A&AS...67..447B
+  type: GC
+notes:
+- young cluster (age < 1 Gyr)
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 17.76
+  mean_ebv: 0.060
+  ref_m_v: Galleti2004A&A...416..917G
+velocity:
+  vlos_systemic: -148
+  vlos_systemic_em: 12
+  vlos_systemic_ep: 12
+  ref_vlos: Perrett2002AJ....123.2490P
+metallicity_spectroscopic:
+  metallicity_spectroscopic: -1.74
+  metallicity_spectroscopic_em: 0.53
+  metallicity_spectroscopic_ep: 0.53
+  ref_metallicity_spectroscopic: Galleti2009A&A...508.1285G

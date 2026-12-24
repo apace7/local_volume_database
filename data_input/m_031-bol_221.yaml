@@ -1,0 +1,38 @@
+key: m_031-bol_221
+table: gc_other
+location:
+  ra: 11.096096
+  dec: 41.551761
+  ref_location: Galleti2004A&A...416..917G
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 1962
+  host: m_031
+  name: B221
+  other_name:
+  - G276
+  - V117
+  - M29
+  ref_discovery:
+  - Vetesnik1962BAICz..13..180V
+  - Sargent1977AJ.....82..947S
+  - Battistini1987A&AS...67..447B
+  - Mochejska1998AcA....48..455M
+  type: GC
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 16.67
+  mean_ebv: 0.060
+  ref_m_v: Galleti2004A&A...416..917G
+velocity:
+  vlos_systemic: -406
+  vlos_systemic_em: 12
+  vlos_systemic_ep: 12
+  ref_vlos: Galleti2006A&A...456..985G
+metallicity_spectroscopic:
+  metallicity_spectroscopic: -0.83
+  metallicity_spectroscopic_em: 0.39
+  metallicity_spectroscopic_ep: 0.39
+  ref_metallicity_spectroscopic: Galleti2009A&A...508.1285G

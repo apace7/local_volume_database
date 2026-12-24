@@ -1,0 +1,28 @@
+key: m_031-bol_271
+table: gc_other
+location:
+  ra: 10.846200
+  dec: 41.423950
+  ref_location: Galleti2004A&A...416..917G
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 1987
+  host: m_031
+  name: B271
+  ref_discovery:
+  - Battistini1987A&AS...67..447B
+  type: GC
+notes:
+- intermediate-age cluster (1-2 Gyr)
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 18.27
+  mean_ebv: 0.060
+  ref_m_v: Galleti2004A&A...416..917G
+velocity:
+  vlos_systemic: -352
+  vlos_systemic_em: 35
+  vlos_systemic_ep: 35
+  ref_vlos: Caldwell2009AJ....137...94C

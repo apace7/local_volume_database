@@ -1,0 +1,32 @@
+key: m_031-bol_200d
+table: gc_other
+location:
+  ra: 10.278558
+  dec: 40.574661
+  ref_location: Galleti2004A&A...416..917G
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 1985
+  host: m_031
+  name: B200D
+  other_name:
+  - Bol D200
+  - DAO43
+  ref_discovery:
+  - Crampton1985ApJ...288..494C
+  - Battistini1987A&AS...67..447B
+  type: GC
+notes:
+- young cluster (age < 1 Gyr)
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 18.46
+  mean_ebv: 0.060
+  ref_m_v: Galleti2004A&A...416..917G
+velocity:
+  vlos_systemic: -469
+  vlos_systemic_em: 20
+  vlos_systemic_ep: 20
+  ref_vlos: Caldwell2009AJ....137...94C

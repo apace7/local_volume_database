@@ -1,0 +1,38 @@
+key: m_031-bol_264
+table: gc_other
+location:
+  ra: 10.721621
+  dec: 41.270667
+  ref_location: Galleti2004A&A...416..917G
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 1987
+  host: m_031
+  name: B264
+  other_name:
+  - NB19
+  ref_discovery:
+  - Battistini1987A&AS...67..447B
+  - Battistini1993A&A...272...77B
+  type: GC
+notes:
+- The heliocentric velocity (+198 $\pm$ 36 km/s) is positive, which is unusual for an M31 cluster (about 500 km/s from the M31 systemic velocity).
+structure:
+  rhalf: 0.43
+  rhalf_em: 0.02
+  rhalf_ep: 0.01
+  spatial_units: arcsec
+  spatial_model: king
+  ref_structure: Barmby2007AJ....133.2764B
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 17.39
+  mean_ebv: 0.060
+  ref_m_v: Galleti2004A&A...416..917G
+velocity:
+  vlos_systemic: 198
+  vlos_systemic_em: 36
+  vlos_systemic_ep: 36
+  ref_vlos: Barmby2000AJ....119..727B

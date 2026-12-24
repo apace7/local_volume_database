@@ -1,0 +1,42 @@
+key: m_031-bol_315
+table: gc_other
+location:
+  ra: 9.952129
+  dec: 40.525111
+  ref_location: Galleti2004A&A...416..917G
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 1962
+  host: m_031
+  name: B315
+  other_name:
+  - G38
+  - V5
+  - BA14
+  ref_discovery:
+  - Vetesnik1962BAICz..13..180V
+  - Baade1964ApJ...139.1027B
+  - Sargent1977AJ.....82..947S
+  - Battistini1987A&AS...67..447B
+  type: GC
+notes:
+- young cluster (age < 1 Gyr)
+structure:
+  rhalf: 0.86
+  rhalf_em: 0.03
+  rhalf_ep: 0.02
+  spatial_units: arcsec
+  spatial_model: king
+  ref_structure: Barmby2007AJ....133.2764B
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 15.90
+  mean_ebv: 0.060
+  ref_m_v: Galleti2004A&A...416..917G
+velocity:
+  vlos_systemic: -437
+  vlos_systemic_em: 18
+  vlos_systemic_ep: 18
+  ref_vlos: Galleti2006A&A...456..985G

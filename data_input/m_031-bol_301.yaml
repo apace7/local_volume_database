@@ -1,0 +1,38 @@
+key: m_031-bol_301
+table: gc_other
+location:
+  ra: 9.589921
+  dec: 40.060322
+  ref_location: Galleti2004A&A...416..917G
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 1964
+  host: m_031
+  name: B301
+  other_name:
+  - G22
+  - BA15
+  - SH4
+  ref_discovery:
+  - Baade1964ApJ...139.1027B
+  - Sargent1977AJ.....82..947S
+  - Sharov1985SvAL...11..248S
+  - Battistini1987A&AS...67..447B
+  type: GC
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 16.83
+  mean_ebv: 0.060
+  ref_m_v: Galleti2004A&A...416..917G
+velocity:
+  vlos_systemic: -382
+  vlos_systemic_em: 11
+  vlos_systemic_ep: 11
+  ref_vlos: Galleti2006A&A...456..985G
+metallicity_spectroscopic:
+  metallicity_spectroscopic: -1.13
+  metallicity_spectroscopic_em: 0.32
+  metallicity_spectroscopic_ep: 0.32
+  ref_metallicity_spectroscopic: Galleti2009A&A...508.1285G
