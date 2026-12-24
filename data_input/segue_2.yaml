@@ -17,6 +17,8 @@ name_discovery:
   name_lvg: Segue 2
   other_name:
   - SDSS J0219+2009
+notes:
+- In Aries. 
 distance:
   distance_modulus: 17.81
   distance_modulus_em: 0.15

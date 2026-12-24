@@ -23,6 +23,7 @@ name_discovery:
 notes:
 - classified as likely dwarf galaxy \citep{Cerny2026arXiv261007182C}.
 - age is lower limit \citep{Cerny2021ApJ...910...18C}.
+- In Hydrus.
 age:
   age: 13.3
   ref_age: Cerny2021ApJ...910...18C

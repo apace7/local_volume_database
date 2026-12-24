@@ -17,6 +17,8 @@ name_discovery:
   name_lvg: Segue 1
   other_name:
   - SDSS J1007+1604
+notes:
+- In Leo. 
 distance:
   distance_modulus: 16.8
   distance_modulus_em: 0.2
