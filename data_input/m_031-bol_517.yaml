@@ -7,9 +7,12 @@ location:
 name_discovery:
   confirmed_star_cluster: 1
   confirmed_real: 1
+  discovery_year: 2007
   host: m_031
   name: B517
   type: GC
+  ref_discovery:
+  - Galleti2007A&A...471..127G
 distance:
   distance_fixed_host: true
 m_v:

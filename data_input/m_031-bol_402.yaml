@@ -1,0 +1,29 @@
+key: m_031-bol_402
+table: gc_other
+location:
+  ra: 12.150192
+  dec: 42.026261
+  ref_location: Galleti2004A&A...416..917G
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 1977
+  host: m_031
+  name: B402
+  other_name:
+  - G346
+  ref_discovery:
+  - Sargent1977AJ.....82..947S
+  - Battistini1987A&AS...67..447B
+  type: GC
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 17.01
+  mean_ebv: 0.084
+  ref_m_v: Galleti2004A&A...416..917G
+velocity:
+  vlos_systemic: -488
+  vlos_systemic_em: 26
+  vlos_systemic_ep: 26
+  ref_vlos: Federici1993A&A...274...87F

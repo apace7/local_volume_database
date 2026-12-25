@@ -4,6 +4,7 @@ location:
   ra: 77.39883333333333
   dec: -67.80866666666667
 name_discovery:
+  discovery_year: 1963
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: lmc

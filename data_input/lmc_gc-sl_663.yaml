@@ -4,10 +4,13 @@ location:
   ra: 85.61749999999999
   dec: -65.36394444444444
 name_discovery:
+  discovery_year: 1963
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: lmc
   name: SL 663
+  ref_discovery:
+  - Shapley1963IrAJ....6...74S
 structure:
   rhalf: 26.47
   rhalf_em: 2.82

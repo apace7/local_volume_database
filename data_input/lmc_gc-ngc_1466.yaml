@@ -15,6 +15,7 @@ name_discovery:
   - LW1
   ref_discovery:
   - Dreyer1888MmRAS..49....1D
+  - Shapley1963IrAJ....6...74S
 structure:
   rhalf: 8.83
   rhalf_em: 0.51

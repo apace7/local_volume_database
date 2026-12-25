@@ -16,6 +16,7 @@ name_discovery:
   - SL 632
   ref_discovery:
   - Dreyer1910MmRAS..59..105D
+  - Shapley1963IrAJ....6...74S
 distance:
   ref_distance: Milone2023A&A...672A.161M
   distance_modulus: 18.42

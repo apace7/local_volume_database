@@ -5,6 +5,7 @@ location:
   dec: -64.736389
   ref_location: Bica2008MNRAS.389..678B
 name_discovery:
+  discovery_year: 1960
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: lmc

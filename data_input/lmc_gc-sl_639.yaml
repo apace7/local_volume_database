@@ -4,6 +4,7 @@ location:
   ra: 84.91514
   dec: -69.19778
 name_discovery:
+  discovery_year: 1963
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: lmc
@@ -11,6 +12,8 @@ name_discovery:
   other_name:
   - M-OB3
   type: GC
+  ref_discovery:
+  - Shapley1963IrAJ....6...74S
 structure:
   rhalf: 0.214
   spatial_units: arcmin

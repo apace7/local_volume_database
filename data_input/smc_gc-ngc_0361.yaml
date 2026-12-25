@@ -15,6 +15,7 @@ name_discovery:
   - ESO 51-12
   ref_discovery:
   - Dreyer1888MmRAS..49....1D
+  - Lindsay1958MNRAS.118..172L
 structure:
   rhalf: 18.02
   rhalf_em: 2.13

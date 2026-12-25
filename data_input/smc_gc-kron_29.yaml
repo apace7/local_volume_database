@@ -4,6 +4,7 @@ location:
   ra: 12.971458
   dec: -72.95339
 name_discovery:
+  discovery_year: 1956
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: smc

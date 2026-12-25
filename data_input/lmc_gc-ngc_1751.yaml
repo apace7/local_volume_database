@@ -13,6 +13,7 @@ name_discovery:
   - SL 89
   ref_discovery:
   - Dreyer1888MmRAS..49....1D
+  - Shapley1963IrAJ....6...74S
 structure:
   rhalf: 4.5
   spatial_units: arcsec

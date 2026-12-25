@@ -15,6 +15,7 @@ name_discovery:
   type: GC
   ref_discovery:
   - Dreyer1888MmRAS..49....1D
+  - Shapley1963IrAJ....6...74S
 structure:
   rhalf: 0.68
   spatial_units: arcmin

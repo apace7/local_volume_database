@@ -15,6 +15,7 @@ name_discovery:
   - ESO 51-5
   ref_discovery:
   - Dreyer1888MmRAS..49....1D
+  - Lindsay1958MNRAS.118..172L
 distance:
   ref_distance: Milone2023A&A...672A.161M
   distance_modulus: 18.99

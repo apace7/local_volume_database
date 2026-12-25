@@ -16,6 +16,7 @@ name_discovery:
   - SL 121
   ref_discovery:
   - Dreyer1888MmRAS..49....1D
+  - Shapley1963IrAJ....6...74S
 distance:
   distance_fixed_host: True
   distance_measurement_method: host

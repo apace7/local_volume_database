@@ -15,6 +15,7 @@ name_discovery:
   - ESO 29-2
   ref_discovery:
   - Dreyer1888MmRAS..49....1D
+  - Lindsay1958MNRAS.118..172L
 structure:
   rhalf: 8.82
   rhalf_em: 0.81

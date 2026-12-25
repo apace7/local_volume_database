@@ -5,6 +5,7 @@ location:
   dec: -68.16550000000001
   ref_location: Milone2023A&A...672A.161M
 name_discovery:
+  discovery_year: 1963
   confirmed_star_cluster: 1
   confirmed_real: 1
   host: lmc

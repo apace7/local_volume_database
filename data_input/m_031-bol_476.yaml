@@ -1,0 +1,31 @@
+key: m_031-bol_476
+table: gc_other
+location:
+  ra: 11.279954
+  dec: 41.675308
+  ref_location: Galleti2004A&A...416..917G
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 1985
+  host: m_031
+  name: B476
+  other_name:
+  - DAO74
+  - M61
+  ref_discovery:
+  - Crampton1985ApJ...288..494C
+  - Battistini1987A&AS...67..447B
+  - Mochejska1998AcA....48..455M
+  type: GC
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 18.25
+  mean_ebv: 0.060
+  ref_m_v: Galleti2004A&A...416..917G
+velocity:
+  vlos_systemic: -151
+  vlos_systemic_em: 19
+  vlos_systemic_ep: 19
+  ref_vlos: Caldwell2011AJ....141...61C

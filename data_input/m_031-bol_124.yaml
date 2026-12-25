@@ -19,7 +19,7 @@ name_discovery:
   - Battistini1993A&A...272...77B
   type: GC
 notes:
-- ref\_vlos is set to the RBC itself \citep{Galleti2004A&A...416..917G} as a placeholder. The source is the the Barmby M31 GC web table and the original measurement might be \citep{Barmby2000AJ....119..727B} or  \citep{Perrett2002AJ....123.2490P}.
+- ref\_vlos is set to the RBC itself \citep{Galleti2004A&A...416..917G} as a placeholder. The source is the Barmby M31 GC web table and the original measurement might be \citep{Barmby2000AJ....119..727B} or \citep{Perrett2002AJ....123.2490P}.
 structure:
   rhalf: 0.44
   rhalf_em: 0.00

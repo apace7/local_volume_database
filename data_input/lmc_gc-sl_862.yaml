@@ -5,6 +5,7 @@ location:
   dec: -70.695833
   ref_location: Bica2008MNRAS.389..678B
 name_discovery:
+  discovery_year: 1963
   confirmed_star_cluster: 1
   host: lmc
   name: SL 862
@@ -12,6 +13,8 @@ name_discovery:
   - ESO 57-75
   - KMHK 1692
   - LW 431
+  ref_discovery:
+  - Shapley1963IrAJ....6...74S
 notes:
 - Incorrectly listed as SL 075 in Table B.2 but correctly as SL 862 in Table B.1 \citet{Milone2023A&A...672A.161M}.
 distance:

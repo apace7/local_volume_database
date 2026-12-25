@@ -1,0 +1,38 @@
+key: m_031-bol_368
+table: gc_other
+location:
+  ra: 11.199171
+  dec: 41.852517
+  ref_location: Galleti2004A&A...416..917G
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 1962
+  host: m_031
+  name: B368
+  other_name:
+  - G293
+  - V123
+  ref_discovery:
+  - Vetesnik1962BAICz..13..180V
+  - Sargent1977AJ.....82..947S
+  - Battistini1987A&AS...67..447B
+  type: GC
+structure:
+  rhalf: 0.85
+  rhalf_em: 0.03
+  rhalf_ep: 0.01
+  spatial_units: arcsec
+  spatial_model: king
+  ref_structure: Barmby2007AJ....133.2764B
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 17.73
+  mean_ebv: 0.060
+  ref_m_v: Galleti2004A&A...416..917G
+velocity:
+  vlos_systemic: -122
+  vlos_systemic_em: 55
+  vlos_systemic_ep: 55
+  ref_vlos: Huchra1991ApJ...370..495H
