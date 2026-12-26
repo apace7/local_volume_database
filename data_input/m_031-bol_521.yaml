@@ -18,7 +18,7 @@ name_discovery:
   - Galleti2007A&A...471..127G
   type: GC
 notes:
-- Caldwell et al. (2009) age class 1, young cluster (age < 1 Gyr); kept in gc_other with type GC (decision, review).
+- Caldwell et al. (2009) age class 1, young cluster (age < 1 Gyr).
 distance:
   distance_fixed_host: true
 m_v:

@@ -16,6 +16,8 @@ name_discovery:
   - Sargent1977AJ.....82..947S
   - Battistini1987A&AS...67..447B
   type: GC
+notes:
+- Confirmed as an M31 globular cluster from Keck laser guide star adaptive optics imaging \citep{Cohen2005ApJ...634L..45C}.
 distance:
   distance_fixed_host: true
 m_v:

@@ -14,7 +14,7 @@ name_discovery:
   - Barmby2001AJ....122.2458B
   type: GC
 notes:
-- young cluster (age < 1 Gyr)
+- Caldwell et al. (2009) age class 1, young cluster (age < 1 Gyr).
 structure:
   rhalf: 0.87
   rhalf_em: 0.11

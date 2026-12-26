@@ -19,7 +19,7 @@ name_discovery:
   - Battistini1987A&AS...67..447B
   type: GC
 notes:
-- young cluster (age < 1 Gyr)
+- Caldwell et al. (2009) age class 1, young cluster (age < 1 Gyr).
 distance:
   distance_fixed_host: true
 m_v:

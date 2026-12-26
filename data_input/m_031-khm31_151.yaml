@@ -1,0 +1,14 @@
+key: m_031-khm31_151
+table: gc_other
+location:
+  ra: 10.485583
+  dec: 40.766500
+  ref_location: Galleti2004A&A...416..917G
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  host: m_031
+  name: KHM31-151
+  type: GC
+distance:
+  distance_fixed_host: true

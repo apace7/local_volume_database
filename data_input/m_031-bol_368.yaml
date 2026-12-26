@@ -18,6 +18,8 @@ name_discovery:
   - Sargent1977AJ.....82..947S
   - Battistini1987A&AS...67..447B
   type: GC
+notes:
+- Confirmed as an M31 globular cluster from HST imaging \citep{Williams2001ApJ...548..190W}.
 structure:
   rhalf: 0.85
   rhalf_em: 0.03

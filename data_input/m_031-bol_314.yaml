@@ -1,12 +1,13 @@
 key: m_031-bol_314
-table: gc_other
+table: candidate
 location:
   ra: 9.935808
   dec: 40.235531
   ref_location: Galleti2004A&A...416..917G
 name_discovery:
-  confirmed_star_cluster: 1
-  confirmed_real: 1
+  confirmed_star_cluster: 0
+  confirmed_real: 0
+  false_positive: 1
   discovery_year: 1977
   host: m_031
   name: B314
@@ -15,9 +16,11 @@ name_discovery:
   ref_discovery:
   - Sargent1977AJ.....82..947S
   - Battistini1987A&AS...67..447B
+  ref_false_positive:
+  - Cohen2005ApJ...634L..45C
   type: GC
 notes:
-- young cluster (age < 1 Gyr)
+- \citet{Cohen2005ApJ...634L..45C} classify this as an asterism (a very faint loose association or cluster with superposed much brighter stars) from Keck laser guide star adaptive optics imaging; marked as a false positive.
 distance:
   distance_fixed_host: true
 m_v:

@@ -1,12 +1,13 @@
 key: m_031-bol_072d
-table: gc_other
+table: candidate
 location:
   ra: 10.690792
   dec: 41.457500
   ref_location: Galleti2004A&A...416..917G
 name_discovery:
-  confirmed_star_cluster: 1
-  confirmed_real: 1
+  confirmed_star_cluster: 0
+  confirmed_real: 0
+  false_positive: 1
   discovery_year: 1987
   host: m_031
   name: B072D
@@ -14,7 +15,11 @@ name_discovery:
   - Bol D72
   ref_discovery:
   - Battistini1987A&AS...67..447B
+  ref_false_positive:
+  - Huxor2008MNRAS.385.1989H
   type: GC
+notes:
+- High-resolution imaging classification in the RBC is K (code not defined in the RBC), with the comment HA08(4) (class 4 = galaxy in \citet{Huxor2008MNRAS.385.1989H}); considered false positive.
 distance:
   distance_fixed_host: true
 m_v:

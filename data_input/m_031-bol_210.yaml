@@ -1,12 +1,13 @@
 key: m_031-bol_210
-table: gc_other
+table: candidate
 location:
   ra: 11.011500
   dec: 41.240108
   ref_location: Galleti2004A&A...416..917G
 name_discovery:
-  confirmed_star_cluster: 1
-  confirmed_real: 1
+  confirmed_star_cluster: 0
+  confirmed_real: 0
+  false_positive: 1
   discovery_year: 1987
   host: m_031
   name: B210
@@ -15,9 +16,11 @@ name_discovery:
   ref_discovery:
   - Battistini1987A&AS...67..447B
   - Mochejska1998AcA....48..455M
+  ref_false_positive:
+  - Cohen2005ApJ...634L..45C
   type: GC
 notes:
-- young cluster (age < 1 Gyr)
+- \citet{Cohen2005ApJ...634L..45C} classify this as an asterism from archival HST/WFPC2 imaging; marked as a false positive.
 distance:
   distance_fixed_host: true
 m_v:

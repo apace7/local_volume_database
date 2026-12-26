@@ -1,0 +1,29 @@
+key: m_031-nb35
+table: gc_other
+location:
+  ra: 10.643963
+  dec: 41.311214
+  ref_location: Galleti2004A&A...416..917G
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 1992
+  host: m_031
+  name: NB35
+  other_name:
+  - AU4
+  ref_discovery:
+  - Auriere1992A&A...256...95A
+  - Battistini1993A&A...272...77B
+  type: GC
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 19.44
+  mean_ebv: 0.060
+  ref_m_v: Galleti2004A&A...416..917G
+velocity:
+  vlos_systemic: -302
+  vlos_systemic_em: 35
+  vlos_systemic_ep: 35
+  ref_vlos: Caldwell2011AJ....141...61C

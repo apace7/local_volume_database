@@ -1,0 +1,28 @@
+key: m_031-dao69
+table: gc_other
+location:
+  ra: 11.145000
+  dec: 41.890900
+  ref_location: Galleti2004A&A...416..917G
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 1985
+  host: m_031
+  name: DAO69
+  ref_discovery:
+  - Crampton1985ApJ...288..494C
+  type: GC
+notes:
+- Caldwell et al. (2009) age class 1, young cluster (age < 1 Gyr).
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 17.07
+  mean_ebv: 0.060
+  ref_m_v: Galleti2004A&A...416..917G
+velocity:
+  vlos_systemic: -132
+  vlos_systemic_em: 16
+  vlos_systemic_ep: 16
+  ref_vlos: Caldwell2009AJ....137...94C

@@ -19,7 +19,8 @@ name_discovery:
   - Battistini1987A&AS...67..447B
   type: GC
 notes:
-- young cluster (age < 1 Gyr)
+- Caldwell et al. (2009) age class 1, young cluster (age < 1 Gyr).
+- Confirmed as an M31 globular cluster from HST imaging \citep{Williams2001ApJ...548..190W}.
 structure:
   rhalf: 0.78
   rhalf_em: 0.03

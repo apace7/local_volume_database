@@ -1,0 +1,26 @@
+key: m_031-g260
+table: gc_other
+location:
+  ra: 11.003571
+  dec: 42.580133
+  ref_location: Galleti2004A&A...416..917G
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 1977
+  host: m_031
+  name: G260
+  ref_discovery:
+  - Sargent1977AJ.....82..947S
+  type: GC
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 16.66
+  mean_ebv: 0.084
+  ref_m_v: Galleti2004A&A...416..917G
+velocity:
+  vlos_systemic: 16
+  vlos_systemic_em: 26
+  vlos_systemic_ep: 26
+  ref_vlos: Federici1993A&A...274...87F

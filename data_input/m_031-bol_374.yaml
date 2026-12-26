@@ -19,7 +19,7 @@ name_discovery:
   - Mochejska1998AcA....48..455M
   type: GC
 notes:
-- Caldwell et al. (2009) age class 1, young cluster (age < 1 Gyr); kept in gc_other with type GC (decision, review).
+- Caldwell et al. (2009) age class 1, young cluster (age < 1 Gyr).
 structure:
   rhalf: 0.66
   rhalf_em: 0.03

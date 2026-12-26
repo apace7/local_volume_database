@@ -1,0 +1,23 @@
+key: m_031-mita140
+table: gc_other
+location:
+  ra: 10.539558
+  dec: 41.296003
+  ref_location: Galleti2004A&A...416..917G
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  host: m_031
+  name: MITA140
+  type: GC
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 16.88
+  mean_ebv: 0.060
+  ref_m_v: Galleti2004A&A...416..917G
+velocity:
+  vlos_systemic: -319
+  vlos_systemic_em: 11
+  vlos_systemic_ep: 11
+  ref_vlos: Caldwell2011AJ....141...61C

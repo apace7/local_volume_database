@@ -1,0 +1,21 @@
+key: m_031-m055
+table: gc_other
+location:
+  ra: 11.248350
+  dec: 41.560864
+  ref_location: Galleti2004A&A...416..917G
+name_discovery:
+  confirmed_star_cluster: 1
+  confirmed_real: 1
+  discovery_year: 1998
+  host: m_031
+  name: M055
+  ref_discovery:
+  - Mochejska1998AcA....48..455M
+  type: GC
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 18.80
+  mean_ebv: 0.060
+  ref_m_v: Galleti2004A&A...416..917G
