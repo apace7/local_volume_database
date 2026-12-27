@@ -10,11 +10,14 @@ name_discovery:
   discovery_year: 2022
   host: ngc_6744
   name: dw1903m6405
+  other_name:
+  - Dw 1903-6405
   ref_discovery:
   - Carlsten2022ApJ...933...47C
   - Karachentsev2025PASA...42...26K
 notes:
 - Candidate in \citep{Carlsten2022ApJ...933...47C}.
+- Also listed as Dw 1903-6405 by \citet{Karachentsev2025PASA...42...26K} (B = 21.7, V = 21.39, Holmberg diameter 0.32 arcmin, ellipticity 0.81).
 structure:
   rhalf: 5.5
   rhalf_em: 0.8

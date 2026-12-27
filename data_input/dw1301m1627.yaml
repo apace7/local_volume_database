@@ -10,8 +10,13 @@ name_discovery:
   discovery_year: 2025
   host: ddo_161
   name: dw1301m1627
+  other_name:
+  - Dw1301-1627
   ref_discovery:
+  - Karachentsev2025PASA...42...26K
   - Li2026ApJ...998L..24L
+notes:
+- Also listed as Dw1301-1627 by \citet{Karachentsev2025PASA...42...26K}, who associate it with NGC 5068 (B = 18.9, V = 18.59, Holmberg diameter 0.76 arcmin, ellipticity 0.61); \citet{Li2026ApJ...998L..24L} associate it with DDO 161, which is consistent with its SBF distance and projected separation (111 kpc at the distance of DDO 161).
 structure:
   rhalf: 17.1
   rhalf_em: 1.0
