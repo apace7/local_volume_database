@@ -7,13 +7,17 @@ name_discovery:
   confirmed_dwarf: 0
   confirmed_real: 0
   false_positive: 0
-  discovery_year: 2022
+  discovery_year: 2020
   host: ngc_3379
   name: dw1047p1117
+  other_name:
+  - NGC3368dwTBG
   ref_discovery:
+  - Karachentsev2020Ap.....63....5K
   - Carlsten2022ApJ...933...47C
 notes:
 - Candidate in \citep{Carlsten2022ApJ...933...47C}.
+- First reported as NGC3368dwTBG, a candidate satellite of NGC 3368 (M96), by \citet{Karachentsev2020Ap.....63....5K}
 structure:
   rhalf: 12.7
   rhalf_em: 1.2

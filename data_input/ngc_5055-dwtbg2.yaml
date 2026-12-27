@@ -3,6 +3,7 @@ table: candidate
 location:
   ra: 198.697083
   dec: 41.7275
+  ref_location: Karachentsev2020AN....341.1037K
 name_discovery:
   confirmed_dwarf: 0
   confirmed_real: 0
@@ -11,7 +12,8 @@ name_discovery:
   name: NGC 5055-dwTBG2
   ref_discovery:
   - Karachentsev2020Ap.....63....5K
-  discovery_year: 2000
+  - Karachentsev2020AN....341.1037K
+  discovery_year: 2020
 notes:
 - Candidate in \citet{Karachentsev2020AN....341.1037K}.
 distance:

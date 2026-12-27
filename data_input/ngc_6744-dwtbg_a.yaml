@@ -12,6 +12,9 @@ name_discovery:
   other_name:
   - dw1905-6316
   name_lvg: NGC6744dwTBGa
+  ref_discovery:
+  - Karachentsev2020Ap.....63....5K
+  discovery_year: 2020
 structure:
   rhalf: 11.2
   rhalf_em: 0.8
