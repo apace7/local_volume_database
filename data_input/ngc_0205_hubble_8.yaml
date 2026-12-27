@@ -11,6 +11,8 @@ name_discovery:
   name: NGC 205-Hubble VIII
   other_name:
   - Hubble VIII
+  - B317
+  - G041
   ref_discovery:
   - Hubble1932ApJ....76...44H
   type: GC

@@ -11,6 +11,8 @@ name_discovery:
   name: NGC 205-Hubble VII
   other_name:
   - Hubble VII
+  - B330
+  - G056
   ref_discovery:
   - Hubble1932ApJ....76...44H
   type: GC

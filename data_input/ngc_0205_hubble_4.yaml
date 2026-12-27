@@ -11,6 +11,8 @@ name_discovery:
   name: NGC 205-Hubble IV
   other_name:
   - Hubble IV
+  - B328
+  - G054
   ref_discovery:
   - Hubble1932ApJ....76...44H
   type: GC
