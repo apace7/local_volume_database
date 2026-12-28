@@ -14,7 +14,7 @@ name_discovery:
   - Pieres2017MNRAS.468.1349P
   # abbreviation: ''
 notes:
-  - distance assumed to match SMC Pieres2017MNRAS.468.1349P
+  - The distance is assumed to match the SMC \citep{Pieres2017MNRAS.468.1349P}.
 structure:
   rhalf: 120.4 # [arcmin]
   rhalf_em: 3.12

@@ -1,4 +1,4 @@
-key: m_094-dw1311p4051
+key: dw1311p4051
 table: dwarf_local_field_distant
 location:
   ra: 197.922
@@ -14,7 +14,8 @@ name_discovery:
   - Carlsten2022ApJ...933...47C
 notes:
 - M94 or NGC 5055 candidate in \citet{Carlsten2022ApJ...933...47C}; SBF attempted.
-- Confirmed with HST imaging and suggests NGC 5055 host \citep{Karachentsev2025arXiv250821494K}.
+- Confirmed with HST imaging and suggests NGC 5055 host \citep{Karachentsev2025Ap.....68..537K}.
+- Previous LVDB key was m\_094-dw1311p4051; it was renamed to dw1311p4051 because the host is now NGC 5055 rather than M94 \citep{Karachentsev2025Ap.....68..537K}.
 structure:
   rhalf: 7.3
   rhalf_em: 0.5

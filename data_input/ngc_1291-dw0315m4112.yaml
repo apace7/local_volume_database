@@ -6,14 +6,17 @@ location:
 name_discovery:
   confirmed_dwarf: 0
   confirmed_real: 0
-  false_positive: 0
+  false_positive: 2
   discovery_year: 2022
   host: ngc_1291
   name: dw0315m4112
   ref_discovery:
   - Carlsten2022ApJ...933...47C
+  ref_false_positive:
+  - Karachentsev2025Ap.....68..537K
 notes:
 - Candidate in \citep{Carlsten2022ApJ...933...47C}.
+- HST SNAP imaging shows a structure indicating a distant background galaxy rather than a Local Volume satellite \citep{Karachentsev2025Ap.....68..537K}.
 structure:
   rhalf: 21.4
   rhalf_em: 2.6

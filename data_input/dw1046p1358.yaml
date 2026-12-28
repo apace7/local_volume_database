@@ -1,19 +1,20 @@
-key: ngc_3379-dw1046p1358
-table: candidate
+key: dw1046p1358
+table: dwarf_local_field_distant
 location:
   ra: 161.682
   dec: 13.972
 name_discovery:
-  confirmed_dwarf: 0
-  confirmed_real: 0
-  false_positive: 0
+  confirmed_dwarf: 1
+  confirmed_real: 1
   discovery_year: 2022
-  host: ngc_3379
+  host: ngc_3377
   name: dw1046p1358
   ref_discovery:
   - Carlsten2022ApJ...933...47C
 notes:
 - Candidate in \citep{Carlsten2022ApJ...933...47C}.
+- Confirmed as a Local Volume dwarf ($D<12$ Mpc) from HST SNAP imaging resolved into stars and identified as a satellite of NGC 3377 \citep{Karachentsev2025Ap.....68..537K}.
+- Previous LVDB key was ngc\_3379-dw1046p1358; it was renamed to dw1046p1358 because the host is now NGC 3377 rather than NGC 3379 \citep{Karachentsev2025Ap.....68..537K}.
 structure:
   rhalf: 4.0
   rhalf_em: 0.7

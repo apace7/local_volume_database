@@ -12,14 +12,13 @@ name_discovery:
   ref_discovery:
   - Lauberts1982euse.book.....L
   type: dIrr
+notes:
+- \citet{Makarova2023ApJ...943..139M} find no HI at the galaxy position (upper limit only); a compact HI cloud lies $\sim11'$ ($\sim9$ kpc) to the west with $v_{\rm hel}=333\pm4$ km s$^{-1}$ and $F_{\rm HI}=0.75$ Jy km s$^{-1}$, consistent with the optical velocity ($319\pm57$ km s$^{-1}$). 
 distance:
   distance_modulus: 27.16
   distance_modulus_em: 0.09
   distance_modulus_ep: 0.09
   ref_distance: Makarova2023ApJ...943..139M
-flux_HI:
-  flux_HI: 0.75
-  ref_flux_HI: Makarova2023ApJ...943..139M
 m_v:
   apparent_magnitude_v: 14.75
   ref_m_v: Makarova2023ApJ...943..139M

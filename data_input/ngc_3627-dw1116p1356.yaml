@@ -1,12 +1,11 @@
 key: ngc_3627-dw1116p1356
-table: candidate
+table: dwarf_local_field_distant
 location:
   ra: 169.032
   dec: 13.941
 name_discovery:
-  confirmed_dwarf: 0
-  confirmed_real: 0
-  false_positive: 0
+  confirmed_dwarf: 1
+  confirmed_real: 1
   discovery_year: 2022
   host: ngc_3627
   name: dw1116p1356
@@ -14,6 +13,7 @@ name_discovery:
   - Carlsten2022ApJ...933...47C
 notes:
 - Candidate in \citep{Carlsten2022ApJ...933...47C}.
+- Confirmed as a Local Volume dwarf ($D<12$ Mpc) and a satellite of NGC 3627 from HST SNAP imaging resolved into stars \citep{Karachentsev2025Ap.....68..537K}.
 structure:
   rhalf: 8.0
   rhalf_em: 1.0

@@ -7,14 +7,17 @@ location:
 name_discovery:
   confirmed_dwarf: 0
   confirmed_real: 0
-  false_positive: 0
+  false_positive: 2
   discovery_year: 2022
   host: ngc_3556
   name: dw1122p5515
   ref_discovery:
   - Carlsten2022ApJ...933...47C
+  ref_false_positive:
+  - Karachentsev2025Ap.....68..537K
 notes:
 - NGC 3556 candidate in \citet{Carlsten2022ApJ...933...47C}; SBF attempted.
+- HST SNAP imaging shows a structure indicating a distant background galaxy rather than a Local Volume satellite \citep{Karachentsev2025Ap.....68..537K}.
 structure:
   rhalf: 6.1
   rhalf_em: 0.7
