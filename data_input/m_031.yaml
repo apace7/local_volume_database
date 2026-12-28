@@ -24,8 +24,8 @@ proper_motion:
   pmdec_em: 0.012
   pmdec_ep: 0.012
   ref_proper_motion: vanderMarel2012ApJ...753....8V
-velocity:
-  vlos_systemic: -300
-  vlos_systemic_em: 4
-  vlos_systemic_ep: 4
-  ref_vlos: deVaucouleurs1991rc3..book.....D 
+stellar_kinematics:
+  vlos_stellar: -300
+  vlos_stellar_em: 4
+  vlos_stellar_ep: 4
+  ref_stellar_kinematics: deVaucouleurs1991rc3..book.....D 

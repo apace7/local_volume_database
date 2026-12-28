@@ -27,8 +27,8 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_em: 0.08
   metallicity_spectroscopic_ep: 0.08
   ref_metallicity_spectroscopic: Chen2016AJ....152...45C
-velocity:
-  vlos_systemic: -175
-  vlos_systemic_em: 8
-  vlos_systemic_ep: 8
-  ref_vlos: Chen2016AJ....152...45C
+stellar_kinematics:
+  vlos_stellar: -175
+  vlos_stellar_em: 8
+  vlos_stellar_ep: 8
+  ref_stellar_kinematics: Chen2016AJ....152...45C

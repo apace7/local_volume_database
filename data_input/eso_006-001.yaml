@@ -28,11 +28,11 @@ structure:
   rhalf: 0.2833
   rhalf_em: 0.025
   rhalf_ep: 0.025
-velocity:
-  ref_vlos: Makarova2023ApJ...943..139M
-  vlos_systemic: 319.0
-  vlos_systemic_em: 57.0
-  vlos_systemic_ep: 57.0
+stellar_kinematics:
+  ref_stellar_kinematics: Makarova2023ApJ...943..139M
+  vlos_stellar: 319.0
+  vlos_stellar_em: 57.0
+  vlos_stellar_ep: 57.0
 metallicity_isochrone:
   metallicity_isochrone: -1.5
   metallicity_isochrone_em: 0.2

@@ -24,11 +24,11 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_em: 0.3
   metallicity_spectroscopic_ep: 0.3
   ref_metallicity_spectroscopic: Puzia2008ApJ...674..909P
-velocity:
-  vlos_systemic: 512 # [km/s]
-  vlos_systemic_em: 31
-  vlos_systemic_ep: 31
-  ref_vlos: Puzia2008ApJ...674..909P  
+stellar_kinematics:
+  vlos_stellar: 512 # [km/s]
+  vlos_stellar_em: 31
+  vlos_stellar_ep: 31
+  ref_stellar_kinematics: Puzia2008ApJ...674..909P  
 age:
   age: 9 ## [Gyr]
   age_em: 2

@@ -37,11 +37,11 @@ structure:
   rhalf: 1.07
   rhalf_em: 0.03
   rhalf_ep: 0.03
-velocity:
-  ref_vlos: Gran2024A&A...683A.167G
-  vlos_systemic: 61.24
-  vlos_systemic_em: 2.7
-  vlos_systemic_ep: 2.7
+stellar_kinematics:
+  ref_stellar_kinematics: Gran2024A&A...683A.167G
+  vlos_stellar: 61.24
+  vlos_stellar_em: 2.7
+  vlos_stellar_ep: 2.7
 metallicity_isochrone:
   metallicity_isochrone: -2.12
   ref_metallicity_isochrone: Gran2022MNRAS.509.4962G

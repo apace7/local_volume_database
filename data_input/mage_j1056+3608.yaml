@@ -33,11 +33,6 @@ distance:
 m_v:
   apparent_magnitude_v: 17.08
   ref_m_v: Hunter2025ApJ...989...58H
-velocity:
-  vlos_systemic: 567
-  vlos_systemic_em: 30
-  vlos_systemic_ep: 30
-  ref_vlos: Hunter2026ApJ..1011..265H
 flux_HI:
   flux_HI: 2.57
   flux_HI_em: 0.07

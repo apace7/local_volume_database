@@ -42,11 +42,17 @@ print("all tables")
 print(Counter(table_list))
 
 ## we don't use every possible column for the "standard" table
-col_name_dwarf = ['name','host','confirmed_real', 'confirmed_dwarf',  'rhalf', 'rhalf_em', 'rhalf_ep', 'position_angle', 'position_angle_em', 'position_angle_ep', 'ellipticity', 'ellipticity_em', 'ellipticity_ep', 'ellipticity_ul', 'ref_structure', 'distance_modulus', 'distance_modulus_em', 'distance_modulus_ep', 'ref_distance', 'apparent_magnitude_v', 'apparent_magnitude_v_em', 'apparent_magnitude_v_ep', 'ref_m_v', 'vlos_systemic', 'vlos_systemic_em', 'vlos_systemic_ep', 'vlos_sigma', 'vlos_sigma_em', 'vlos_sigma_ep', 'vlos_sigma_ul', 'ref_vlos', 'pmra', 'pmra_em', 'pmra_ep', 'pmdec', 'pmdec_em', 'pmdec_ep', 'ref_proper_motion', 'metallicity_spectroscopic', 'metallicity_spectroscopic_em', 'metallicity_spectroscopic_ep', 'metallicity_spectroscopic_sigma', 'metallicity_spectroscopic_sigma_em', 'metallicity_spectroscopic_sigma_ep', 'metallicity_spectroscopic_sigma_ul', 'ref_metallicity_spectroscopic', 'rcore', 'rcore_em', 'rcore_ep', 'rking', 'rking_em', 'rking_ep', 'ref_structure_king', 'rad_sersic', 'rad_sersic_em', 'rad_sersic_ep', 'n_sersic', 'n_sersic_em', 'n_sersic_ep', 'ref_structure_sersic', 'age', 'age_em', 'age_ep', 'ref_age', 'metallicity_isochrone', 'metallicity_isochrone_em', 'metallicity_isochrone_ep', 'ref_metallicity_isochrone', 'flux_HI', 'flux_HI_em', 'flux_HI_ep', 'flux_HI_ul', 'ref_flux_HI']
+col_name_dwarf = ['name','host','confirmed_real', 'confirmed_dwarf',  'rhalf', 'rhalf_em', 'rhalf_ep', 'position_angle', 'position_angle_em', 'position_angle_ep', 'ellipticity', 'ellipticity_em', 'ellipticity_ep', 'ellipticity_ul', 'ref_structure', 'distance_modulus', 'distance_modulus_em', 'distance_modulus_ep', 'ref_distance', 'apparent_magnitude_v', 'apparent_magnitude_v_em', 'apparent_magnitude_v_ep', 'ref_m_v', 'vlos_stellar', 'vlos_stellar_em', 'vlos_stellar_ep', 'vlos_sigma', 'vlos_sigma_em', 'vlos_sigma_ep', 'vlos_sigma_ul', 'ref_stellar_kinematics', 'pmra', 'pmra_em', 'pmra_ep', 'pmdec', 'pmdec_em', 'pmdec_ep', 'ref_proper_motion', 'metallicity_spectroscopic', 'metallicity_spectroscopic_em', 'metallicity_spectroscopic_ep', 'metallicity_spectroscopic_sigma', 'metallicity_spectroscopic_sigma_em', 'metallicity_spectroscopic_sigma_ep', 'metallicity_spectroscopic_sigma_ul', 'ref_metallicity_spectroscopic', 'rcore', 'rcore_em', 'rcore_ep', 'rking', 'rking_em', 'rking_ep', 'ref_structure_king', 'rad_sersic', 'rad_sersic_em', 'rad_sersic_ep', 'n_sersic', 'n_sersic_em', 'n_sersic_ep', 'ref_structure_sersic', 'age', 'age_em', 'age_ep', 'ref_age', 'metallicity_isochrone', 'metallicity_isochrone_em', 'metallicity_isochrone_ep', 'ref_metallicity_isochrone', 'flux_HI', 'flux_HI_em', 'flux_HI_ep', 'flux_HI_ul', 'ref_flux_HI']
 col_type_dwarf = [ 'U100','U100','i1', 'i1','f8', 'f8', 'f8','f8', 'f8', 'f8','f8', 'f8', 'f8', 'f8', 'U100', 'f8', 'f8', 'f8', 'U100', 'f8', 'f8', 'f8', 'U100', 'f8', 'f8', 'f8', 'f8', 'f8', 'f8', 'f8', 'U100', 'f8', 'f8' ,'f8', 'f8', 'f8', 'f8', 'U100', 'f8', 'f8', 'f8', 'f8', 'f8', 'f8', 'f8', 'U100', 'f8', 'f8', 'f8', 'f8', 'f8', 'f8', 'U100', 'f8', 'f8', 'f8', 'f8', 'f8', 'f8', 'U100', 'f8', 'f8', 'f8', 'U100', 'f8', 'f8', 'f8', 'U100', 'f8', 'f8', 'f8', 'f8','U100']
+## globular_cluster_kinematics block and the HI velocity from the flux_HI block
+## (used for the value-added vlos_systemic column)
+col_name_kinematics = ['vlos_systemic_gc', 'vlos_systemic_gc_em', 'vlos_systemic_gc_ep', 'gc_sigma', 'gc_sigma_em', 'gc_sigma_ep', 'gc_sigma_ul', 'ref_globular_cluster_kinematics', 'vlos_systemic_HI', 'vlos_systemic_HI_em', 'vlos_systemic_HI_ep', 'ref_HI_kinematics']
+col_type_kinematics = ['f8', 'f8', 'f8', 'f8', 'f8', 'f8', 'f8', 'U100', 'f8', 'f8', 'f8', 'U100']
+col_name_dwarf = col_name_dwarf + col_name_kinematics
+col_type_dwarf = col_type_dwarf + col_type_kinematics
 print(len(col_name_dwarf), len(col_type_dwarf))
 
-col_name_gc = ['name','host','confirmed_real', 'confirmed_star_cluster',  'rhalf', 'rhalf_em', 'rhalf_ep', 'position_angle', 'position_angle_em', 'position_angle_ep', 'ellipticity', 'ellipticity_em', 'ellipticity_ep', 'ellipticity_ul', 'ref_structure', 'distance_modulus', 'distance_modulus_em', 'distance_modulus_ep', 'ref_distance', 'apparent_magnitude_v', 'apparent_magnitude_v_em', 'apparent_magnitude_v_ep', 'ref_m_v', 'vlos_systemic', 'vlos_systemic_em', 'vlos_systemic_ep', 'vlos_sigma', 'vlos_sigma_em', 'vlos_sigma_ep', 'vlos_sigma_ul', 'ref_vlos', 'pmra', 'pmra_em', 'pmra_ep', 'pmdec', 'pmdec_em', 'pmdec_ep', 'ref_proper_motion', 'metallicity_spectroscopic', 'metallicity_spectroscopic_em', 'metallicity_spectroscopic_ep', 'metallicity_spectroscopic_sigma', 'metallicity_spectroscopic_sigma_em', 'metallicity_spectroscopic_sigma_ep', 'metallicity_spectroscopic_sigma_ul', 'ref_metallicity_spectroscopic', 'rcore', 'rcore_em', 'rcore_ep', 'rking', 'rking_em', 'rking_ep', 'ref_structure_king', 'rad_sersic', 'rad_sersic_em', 'rad_sersic_ep', 'n_sersic', 'n_sersic_em', 'n_sersic_ep', 'ref_structure_sersic', 'age', 'age_em', 'age_ep', 'ref_age', 'metallicity_isochrone', 'metallicity_isochrone_em', 'metallicity_isochrone_ep', 'ref_metallicity_isochrone']
+col_name_gc = ['name','host','confirmed_real', 'confirmed_star_cluster',  'rhalf', 'rhalf_em', 'rhalf_ep', 'position_angle', 'position_angle_em', 'position_angle_ep', 'ellipticity', 'ellipticity_em', 'ellipticity_ep', 'ellipticity_ul', 'ref_structure', 'distance_modulus', 'distance_modulus_em', 'distance_modulus_ep', 'ref_distance', 'apparent_magnitude_v', 'apparent_magnitude_v_em', 'apparent_magnitude_v_ep', 'ref_m_v', 'vlos_stellar', 'vlos_stellar_em', 'vlos_stellar_ep', 'vlos_sigma', 'vlos_sigma_em', 'vlos_sigma_ep', 'vlos_sigma_ul', 'ref_stellar_kinematics', 'pmra', 'pmra_em', 'pmra_ep', 'pmdec', 'pmdec_em', 'pmdec_ep', 'ref_proper_motion', 'metallicity_spectroscopic', 'metallicity_spectroscopic_em', 'metallicity_spectroscopic_ep', 'metallicity_spectroscopic_sigma', 'metallicity_spectroscopic_sigma_em', 'metallicity_spectroscopic_sigma_ep', 'metallicity_spectroscopic_sigma_ul', 'ref_metallicity_spectroscopic', 'rcore', 'rcore_em', 'rcore_ep', 'rking', 'rking_em', 'rking_ep', 'ref_structure_king', 'rad_sersic', 'rad_sersic_em', 'rad_sersic_ep', 'n_sersic', 'n_sersic_em', 'n_sersic_ep', 'ref_structure_sersic', 'age', 'age_em', 'age_ep', 'ref_age', 'metallicity_isochrone', 'metallicity_isochrone_em', 'metallicity_isochrone_ep', 'ref_metallicity_isochrone']
 col_type_gc = [ 'U100','U100','i1', 'i1','f8', 'f8', 'f8','f8', 'f8', 'f8','f8', 'f8', 'f8', 'f8', 'U100', 'f8', 'f8', 'f8', 'U100', 'f8', 'f8', 'f8', 'U100', 'f8', 'f8', 'f8', 'f8', 'f8', 'f8', 'f8', 'U100', 'f8', 'f8' ,'f8', 'f8', 'f8', 'f8', 'U100', 'f8', 'f8', 'f8', 'f8', 'f8', 'f8', 'f8', 'U100', 'f8', 'f8', 'f8', 'f8', 'f8', 'f8', 'U100', 'f8', 'f8', 'f8', 'f8', 'f8', 'f8', 'U100', 'f8', 'f8', 'f8', 'U100', 'f8', 'f8', 'f8', 'U100',]
 print(len(col_name_gc), len(col_type_gc))
 
@@ -102,7 +108,10 @@ def add_to_table(yaml_input, table_output, place, ):
     table_output['key'][place] = yaml_input['key']
     table_output['ra'][place] = yaml_input['location']['ra']
     table_output['dec'][place] = yaml_input['location']['dec']
-    for y in ['structure', 'distance','m_v', 'velocity', 'proper_motion', 'metallicity_spectroscopic', 'structure_king', 'structure_sersic', 'age', 'metallicity_isochrone', 'flux_HI', 'name_discovery']:
+    ## the 'velocity' YAML block was renamed 'stellar_kinematics' (with vlos_systemic -> vlos_stellar and ref_vlos -> ref_stellar_kinematics)
+    if 'velocity' in yaml_input.keys():
+        raise ValueError("'velocity' YAML block is no longer supported in %s.yaml: rename it to 'stellar_kinematics' (vlos_systemic -> vlos_stellar, ref_vlos -> ref_stellar_kinematics), or move HI/globular cluster velocities to flux_HI (vlos_systemic_HI) or globular_cluster_kinematics (vlos_systemic_gc)" % yaml_input['key'])
+    for y in ['structure', 'distance','m_v', 'stellar_kinematics', 'globular_cluster_kinematics', 'proper_motion', 'metallicity_spectroscopic', 'structure_king', 'structure_sersic', 'age', 'metallicity_isochrone', 'flux_HI', 'name_discovery']:
         if y in yaml_input.keys():
             x = list(yaml_input[y].keys())
             ## special case of distance fixed to the value in another file (ie host)
@@ -273,6 +282,41 @@ def value_add(input_table, table_type='dwarf', **kwargs):
             input_table['metallicity_ep'][i] = input_table['metallicity_isochrone_ep'][i]
             input_table['metallicity_type'][i] = 'isochrone'
     
+    ## systemic velocity
+    ## vlos_stellar: stellar systemic velocity (stellar_kinematics YAML block)
+    ## vlos_systemic: value-added systemic velocity; the measurement with the smallest error among
+    ##   stellar_kinematics (vlos_stellar), flux_HI (vlos_systemic_HI), and globular_cluster_kinematics (vlos_systemic_gc)
+    ##   error = mean of _em and _ep; measurements without errors are used only if nothing else is available
+    ##   ties keep the order stellar, HI, globular_clusters
+    ## vlos_source: stellar, HI, or globular_clusters
+    ## ref_vlos_systemic: reference for vlos_systemic
+    input_table['vlos_systemic'] = np.ma.masked_all(len(input_table), dtype=float)
+    input_table['vlos_systemic_em'] = np.ma.masked_all(len(input_table), dtype=float)
+    input_table['vlos_systemic_ep'] = np.ma.masked_all(len(input_table), dtype=float)
+    input_table['vlos_source'] = np.ma.masked_all(len(input_table), dtype='U20')
+    input_table['ref_vlos_systemic'] = np.ma.masked_all(len(input_table), dtype='U100')
+    ## (source, velocity column, reference column); ref_flux_HI is the reference for vlos_systemic_HI
+    vel_options = [('stellar', 'vlos_stellar', 'ref_stellar_kinematics'), ('HI', 'vlos_systemic_HI', 'ref_flux_HI'), ('globular_clusters', 'vlos_systemic_gc', 'ref_globular_cluster_kinematics')]
+    for i in range(len(input_table)):
+        best = None
+        for source, col, ref in vel_options:
+            if ma.is_masked(input_table[col][i]):
+                continue
+            em, ep = input_table[col+'_em'][i], input_table[col+'_ep'][i]
+            if ma.is_masked(em) or ma.is_masked(ep):
+                err = np.inf
+            else:
+                err = (em + ep)/2.
+            if best is None or err < best[0]:
+                best = (err, source, col, ref)
+        if best is not None:
+            err, source, col, ref = best
+            input_table['vlos_systemic'][i] = input_table[col][i]
+            input_table['vlos_systemic_em'][i] = input_table[col+'_em'][i]
+            input_table['vlos_systemic_ep'][i] = input_table[col+'_ep'][i]
+            input_table['vlos_source'][i] = source
+            input_table['ref_vlos_systemic'][i] = input_table[ref][i]
+
     # radial velocity in Galactic standard of rest https://docs.astropy.org/en/stable/generated/examples/coordinates/rv-to-gsr.html
     c_table_input = coord.SkyCoord(ra=input_table['ra']*u.deg, dec=input_table['dec']*u.deg,distance=input_table['distance']*u.kpc,radial_velocity=input_table['vlos_systemic']*u.km/u.s,  frame='icrs',)
     coord.galactocentric_frame_defaults.set("latest")
@@ -357,6 +401,10 @@ def value_add(input_table, table_type='dwarf', **kwargs):
             input_table['distance_modulus_ep'][i] = np.ma.masked
             input_table['ref_distance'][i] = np.ma.masked
     input_table.remove_column('distance_fixed_host')
+
+    ## globular_cluster_kinematics columns are only used for the value-added vlos_systemic and are not kept in the output tables
+    ## (the globular cluster velocity and reference are in vlos_systemic and ref_vlos_systemic when vlos_source == 'globular_clusters')
+    input_table.remove_columns(['vlos_systemic_gc', 'vlos_systemic_gc_em', 'vlos_systemic_gc_ep', 'gc_sigma', 'gc_sigma_em', 'gc_sigma_ep', 'gc_sigma_ul', 'ref_globular_cluster_kinematics'])
 
     return input_table
 
@@ -519,13 +567,19 @@ for i in range(len(comb_all)):
         comb_all['table'][i] = stream_yaml['table']
 print(Counter(comb_all['table']))
 
+## number of systemic velocities from each source (stellar, HI, globular_clusters)
+print("velocity sources (vlos_source):", Counter(comb_all['vlos_source'][~comb_all['vlos_source'].mask]))
+for tab_name in sorted(Counter(comb_all['table']).keys()):
+    sel = (comb_all['table'] == tab_name) & ~comb_all['vlos_source'].mask
+    print("   ", tab_name, dict(Counter(comb_all['vlos_source'][sel])))
+
 lvdb.add_column(comb_all, 'name_discovery', 'confirmed_star_cluster', col_type='int')
 
 def add_unts():
     unit_deg = ['ra', 'dec', 'position_angle', 'position_angle_em', 'position_angle_ep', 'll', 'bb',]
     unit_arcmin = ['rhalf', 'rhalf_em', 'rhalf_ep', 'rcore', 'rcore_em', 'rcore_ep', 'rking', 'rking_em', 'rking_ep',  'rad_sersic', 'rad_sersic_em', 'rad_sersic_ep']
     unit_mag = ['distance_modulus', 'distance_modulus_em', 'distance_modulus_ep', 'apparent_magnitude_v', 'apparent_magnitude_v_em', 'apparent_magnitude_v_ep', 'M_V', 'M_V_em', 'M_V_ep']
-    unit_km_s = ['vlos_systemic', 'vlos_systemic_em', 'vlos_systemic_ep', 'vlos_sigma', 'vlos_sigma_em', 'vlos_sigma_ep', 'vlos_sigma_ul', 'velocity_gsr', 'velocity_lg']
+    unit_km_s = ['vlos_systemic', 'vlos_systemic_em', 'vlos_systemic_ep', 'vlos_stellar', 'vlos_stellar_em', 'vlos_stellar_ep', 'vlos_systemic_HI', 'vlos_systemic_HI_em', 'vlos_systemic_HI_ep', 'vlos_sigma', 'vlos_sigma_em', 'vlos_sigma_ep', 'vlos_sigma_ul', 'velocity_gsr', 'velocity_lg']
     unit_mas_yr = ['pmra', 'pmra_em', 'pmra_ep', 'pmdec', 'pmdec_em', 'pmdec_ep',]
     # unit_dex = ['metallicity_spectroscopic', 'metallicity_spectroscopic_em', 'metallicity_spectroscopic_ep', 'metallicity_spectroscopic_sigma', 'metallicity_spectroscopic_sigma_em', 'metallicity_spectroscopic_sigma_ep', 'metallicity_spectroscopic_sigma_ul', 'metallicity_isochrone', 'metallicity_isochrone_em', 'metallicity_isochrone_ep', 'metallicity_photometric', 'metallicity_photometric_em', 'metallicity_photometric_ep', 'metallicity_photometric_sigma', 'metallicity_photometric_sigma_em', 'metallicity_photometric_sigma_ep', 'metallicity_photometric_sigma_ul', 'metallicity', 'metallicity_em', 'metallicity_ep']
     unit_dex = []

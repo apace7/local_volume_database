@@ -44,11 +44,11 @@ structure:
   rhalf_ep: 5.45
   spatial_units: arcsec
   spatial_model: king
-velocity:
-  ref_vlos: Simpson2019MNRAS.490..741S
-  vlos_systemic: 94.89
-  vlos_systemic_em: 0.53
-  vlos_systemic_ep: 0.53
+stellar_kinematics:
+  ref_stellar_kinematics: Simpson2019MNRAS.490..741S
+  vlos_stellar: 94.89
+  vlos_stellar_em: 0.53
+  vlos_stellar_ep: 0.53
   vlos_sigma: 2.27 
   vlos_sigma_em: 0.38
   vlos_sigma_ep: 0.38

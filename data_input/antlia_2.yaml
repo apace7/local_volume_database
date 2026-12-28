@@ -65,11 +65,11 @@ structure:
   rhalf: 104.6
   rhalf_em: 8.6
   rhalf_ep: 8.6
-velocity:
-  ref_vlos: Ji2021ApJ...921...32J
+stellar_kinematics:
+  ref_stellar_kinematics: Ji2021ApJ...921...32J
   vlos_sigma: 5.98
   vlos_sigma_em: 0.36
   vlos_sigma_ep: 0.37
-  vlos_systemic: 288.8
-  vlos_systemic_em: 0.4
-  vlos_systemic_ep: 0.4
+  vlos_stellar: 288.8
+  vlos_stellar_em: 0.4
+  vlos_stellar_ep: 0.4

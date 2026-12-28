@@ -17,6 +17,7 @@ name_discovery:
   host: ic_0342
 notes:
 - Companion of IC 342
+- The systemic velocity is from RC3 \citep{deVaucouleurs1991rc3..book.....D}, compiled by \citet{McConnachie2012AJ....144....4M}; it is likely an HI velocity given the large HI mass of the galaxy.
 distance:
   distance_modulus: 27.36
   distance_modulus_em: 0.17
@@ -34,8 +35,8 @@ structure:
   position_angle_ep: 1.0
   ref_structure: McConnachie2012AJ....144....4M
   rhalf: 0.94
-velocity:
-  ref_vlos: McConnachie2012AJ....144....4M
-  vlos_systemic: 67.0
-  vlos_systemic_em: 4.0
-  vlos_systemic_ep: 4.0
+flux_HI:
+  vlos_systemic_HI: 67.0
+  vlos_systemic_HI_em: 4.0
+  vlos_systemic_HI_ep: 4.0
+  ref_flux_HI: deVaucouleurs1991rc3..book.....D

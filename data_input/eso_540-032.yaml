@@ -32,11 +32,6 @@ distance:
 m_v:
   apparent_magnitude_v: 16.04
   ref_m_v: Karachentsev2013AJ....145..101K
-velocity:
-  vlos_systemic: 227.7
-  vlos_systemic_em: 0.9
-  vlos_systemic_ep: 0.9
-  ref_vlos: Bouchard2005AJ....130.2058B
 flux_HI:
   flux_HI: 0.346
   flux_HI_em: 0.019
@@ -44,4 +39,7 @@ flux_HI:
   sigma_HI: 7.4
   sigma_HI_em: 1.2
   sigma_HI_ep: 1.2
+  vlos_systemic_HI: 227.7
+  vlos_systemic_HI_em: 0.9
+  vlos_systemic_HI_ep: 0.9
   ref_flux_HI: Bouchard2005AJ....130.2058B

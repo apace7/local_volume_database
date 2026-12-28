@@ -18,8 +18,8 @@ m_v:
   apparent_magnitude_v: 18.47
   mean_ebv: 0.060
   ref_m_v: Galleti2004A&A...416..917G
-velocity:
-  vlos_systemic: -575
-  vlos_systemic_em: 31
-  vlos_systemic_ep: 31
-  ref_vlos: Caldwell2009AJ....137...94C
+stellar_kinematics:
+  vlos_stellar: -575
+  vlos_stellar_em: 31
+  vlos_stellar_ep: 31
+  ref_stellar_kinematics: Caldwell2009AJ....137...94C

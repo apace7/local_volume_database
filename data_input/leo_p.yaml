@@ -12,6 +12,8 @@ name_discovery:
   ref_discovery:
   - Giovanelli2013AJ....146...15G
   type: dSph
+notes:
+- The HI systemic velocity is from \citet{BernsteinCooper2014AJ....148...35B}; the HI flux is from \citet{Putman2021ApJ...913...53P}.
 distance:
   distance_modulus: 26.04
   distance_modulus_em: 0.07
@@ -21,6 +23,9 @@ flux_HI:
   flux_HI: 1.52
   flux_HI_em: 0.27
   flux_HI_ep: 0.27
+  vlos_systemic_HI: 260.8
+  vlos_systemic_HI_em: 2.5
+  vlos_systemic_HI_ep: 2.5
   ref_flux_HI: Putman2021ApJ...913...53P
 m_v:
   apparent_magnitude_v: 16.78
@@ -32,11 +37,6 @@ structure:
   position_angle: 335.0
   ref_structure: McQuinn2015ApJ...812..158M
   rhalf: 1.2
-velocity:
-  ref_vlos: BernsteinCooper2014AJ....148...35B
-  vlos_systemic: 260.8
-  vlos_systemic_em: 2.5
-  vlos_systemic_ep: 2.5
 star_formation_history:
   tau_50: 5.42
   tau_50_em: 0.16

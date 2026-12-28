@@ -35,11 +35,11 @@ m_v:
   apparent_magnitude_v_em: 0.10
   apparent_magnitude_v_ep: 0.10
   ref_m_v: Li2026ApJ..1002...75L
-velocity:
-  vlos_systemic: 493
-  vlos_systemic_em: 20
-  vlos_systemic_ep: 20
-  ref_vlos: Makarov2014A&A...570A..13M
+stellar_kinematics:
+  vlos_stellar: 493
+  vlos_stellar_em: 20
+  vlos_stellar_ep: 20
+  ref_stellar_kinematics: Makarov2014A&A...570A..13M
 flux_HI:
   flux_HI: 5.86
   ref_flux_HI: Makarov2014A&A...570A..13M

@@ -70,14 +70,14 @@ structure_sersic:
   rad_sersic_em: 0.04
   rad_sersic_ep: 0.04
   ref_structure_sersic: Crnojevic2014MNRAS.445.3862C
-velocity:
-  ref_vlos: McConnachie2012AJ....144....4M
+stellar_kinematics:
+  ref_stellar_kinematics: McConnachie2012AJ....144....4M
   vlos_sigma: 24.0
   vlos_sigma_em: 1.0
   vlos_sigma_ep: 1.0
-  vlos_systemic: -203.8
-  vlos_systemic_em: 1.1
-  vlos_systemic_ep: 1.1
+  vlos_stellar: -203.8
+  vlos_stellar_em: 1.1
+  vlos_stellar_ep: 1.1
 star_formation_history:
   tau_50: 13.0
   tau_50_em: 1.0

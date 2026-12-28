@@ -52,11 +52,11 @@ proper_motion:
   pmdec_em: 0.027
   pmdec_ep: 0.027
   ref_proper_motion: Chandra2026arXiv261235461C
-velocity:
-  vlos_systemic: -224
-  vlos_systemic_em: 15
-  vlos_systemic_ep: 15
-  ref_vlos: Chandra2026arXiv261235461C
+stellar_kinematics:
+  vlos_stellar: -224
+  vlos_stellar_em: 15
+  vlos_stellar_ep: 15
+  ref_stellar_kinematics: Chandra2026arXiv261235461C
 metallicity_spectroscopic:
   metallicity_spectroscopic: -2.8
   metallicity_spectroscopic_em: 0.2

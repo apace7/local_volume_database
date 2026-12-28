@@ -31,8 +31,8 @@ m_v:
   apparent_magnitude_v_em: 0.38
   apparent_magnitude_v_ep: 0.38
   ref_m_v: Carlsten2022ApJ...933...47C
-velocity:
-  vlos_systemic: 1293
-  vlos_systemic_em: 9
-  vlos_systemic_ep: 9
-  ref_vlos: Dowell2014AJ....147..150D
+stellar_kinematics:
+  vlos_stellar: 1293
+  vlos_stellar_em: 9
+  vlos_stellar_ep: 9
+  ref_stellar_kinematics: Dowell2014AJ....147..150D

@@ -37,14 +37,14 @@ metallicity_spectroscopic:
   metallicity_spectroscopic: -0.96
   metallicity_spectroscopic_sigma: 0.15
   ref_metallicity_spectroscopic: Song2021MNRAS.504.4160S
-velocity:
-  vlos_systemic: 132.7
-  vlos_systemic_em: 0.4
-  vlos_systemic_ep: 0.3
+stellar_kinematics:
+  vlos_stellar: 132.7
+  vlos_stellar_em: 0.4
+  vlos_stellar_ep: 0.3
   vlos_sigma_central: 2.1
   vlos_sigma_central_em: 0.3
   vlos_sigma_central_ep: 0.2
-  ref_vlos: Song2021MNRAS.504.4160S
+  ref_stellar_kinematics: Song2021MNRAS.504.4160S
 age:
   age: 5.6
   ref_age: Milone2023A&A...672A.161M

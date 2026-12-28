@@ -49,11 +49,11 @@ proper_motion:
 structure:
   ref_structure: Baumgardt2018MNRAS.478.1520B
   rhalf: 1.15
-velocity:
-  vlos_systemic: -147.0
-  vlos_systemic_em: 0.7
-  vlos_systemic_ep: 0.7
+stellar_kinematics:
+  vlos_stellar: -147.0
+  vlos_stellar_em: 0.7
+  vlos_stellar_ep: 0.7
   vlos_sigma: 3.85
   vlos_sigma_em: 0.46
   vlos_sigma_ep: 0.53
-  ref_vlos: Geha2026ApJ...999..140G
+  ref_stellar_kinematics: Geha2026ApJ...999..140G

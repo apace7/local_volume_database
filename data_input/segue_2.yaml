@@ -78,12 +78,12 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_sigma_em: 0.09
   metallicity_spectroscopic_sigma_ep: 0.14
   ref_metallicity_spectroscopic: Geha2026arXiv260210202G
-velocity:
-  vlos_systemic: -41.2
-  vlos_systemic_em: 0.4
-  vlos_systemic_ep: 0.4
+stellar_kinematics:
+  vlos_stellar: -41.2
+  vlos_stellar_em: 0.4
+  vlos_stellar_ep: 0.4
   vlos_sigma_ul: 2.06
-  ref_vlos: Geha2026ApJ...999..140G
+  ref_stellar_kinematics: Geha2026ApJ...999..140G
 star_formation_history:
   tau_50: 13.44
   tau_50_em: 1.87

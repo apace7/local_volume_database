@@ -26,11 +26,11 @@ proper_motion:
   pmra_em: 0.12
   pmra_ep: 0.12
   ref_proper_motion: Garro2022A&A...659A.155G
-velocity:
-  ref_vlos: Garro2023A&A...669A.136G
-  vlos_systemic: 98.68
-  vlos_systemic_em: 3.43
-  vlos_systemic_ep: 3.43
+stellar_kinematics:
+  ref_stellar_kinematics: Garro2023A&A...669A.136G
+  vlos_stellar: 98.68
+  vlos_stellar_em: 3.43
+  vlos_stellar_ep: 3.43
 metallicity_isochrone:
   metallicity_isochrone: -0.5
   metallicity_isochrone_em: 0.2

@@ -40,11 +40,11 @@ structure_king:
   rking_em: 0.07833333333
   rking_ep: 0.07833333333
   ref_structure_king: Sharina2017MNRAS.471.1955S
-velocity:
-  vlos_systemic: 316
-  vlos_systemic_em: 7
-  vlos_systemic_ep: 7
-  ref_vlos: Sharina2017MNRAS.471.1955S
+stellar_kinematics:
+  vlos_stellar: 316
+  vlos_stellar_em: 7
+  vlos_stellar_ep: 7
+  ref_stellar_kinematics: Sharina2017MNRAS.471.1955S
 age:
   age: 12.6
   age_em: 1.5

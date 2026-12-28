@@ -30,8 +30,8 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_em: 0.1
   metallicity_spectroscopic_ep: 0.1
   ref_metallicity_spectroscopic: Sharina2003A&A...397..831S
-velocity:
-  vlos_systemic: 55 
-  vlos_systemic_em: 10
-  vlos_systemic_ep: 10
-  ref_vlos: Sharina2001A&A...380..435S 
+stellar_kinematics:
+  vlos_stellar: 55 
+  vlos_stellar_em: 10
+  vlos_stellar_ep: 10
+  ref_stellar_kinematics: Sharina2001A&A...380..435S 

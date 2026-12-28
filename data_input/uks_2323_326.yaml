@@ -30,6 +30,7 @@ name_discovery:
   type: dIrr
 notes:
 - NGC 55 sub-group, forming "bridge" to Sculptor? \citep{McConnachie2012AJ....144....4M}
+- The optical systemic velocity is from \citet{daCosta1998AJ....116....1D}, compiled by \citet{McConnachie2012AJ....144....4M}.
 structure:
   ellipticity: 0.1
   ellipticity_em: 0.01
@@ -42,11 +43,11 @@ structure:
   rhalf_em: 0.1
   rhalf_ep: 0.1
 table: dwarf_local_field
-velocity:
-  ref_vlos: McConnachie2012AJ....144....4M
-  vlos_systemic: 62.0
-  vlos_systemic_em: 5.0
-  vlos_systemic_ep: 5.0
+stellar_kinematics:
+  ref_stellar_kinematics: daCosta1998AJ....116....1D
+  vlos_stellar: 62.0
+  vlos_stellar_em: 5.0
+  vlos_stellar_ep: 5.0
 metallicity_isochrone:
   metallicity_isochrone: -1.68
   metallicity_isochrone_em: 0.19

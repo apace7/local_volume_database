@@ -39,11 +39,11 @@ structure:
   rhalf_em: 0.3
   rhalf_ep: 0.3
 table: dwarf_m31
-velocity:
-  ref_vlos: Collins2013ApJ...768..172C
+stellar_kinematics:
+  ref_stellar_kinematics: Collins2013ApJ...768..172C
   vlos_sigma: 14.8
   vlos_sigma_em: 3.1
   vlos_sigma_ep: 4.3
-  vlos_systemic: -539.6
-  vlos_systemic_em: 4.5
-  vlos_systemic_ep: 4.7
+  vlos_stellar: -539.6
+  vlos_stellar_em: 4.5
+  vlos_stellar_ep: 4.7

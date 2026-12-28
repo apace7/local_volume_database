@@ -76,9 +76,9 @@ structure_plummer:
   position_angle_em: 11
   position_angle_ep: 17
   ref_structure_plummer: Cerny2025ApJ...979..164C
-velocity:
-  vlos_systemic: -13.1
-  vlos_systemic_em: 0.9
-  vlos_systemic_ep: 1.0
+stellar_kinematics:
+  vlos_stellar: -13.1
+  vlos_stellar_em: 0.9
+  vlos_stellar_ep: 1.0
   vlos_sigma_ul: 3.5
-  ref_vlos: Cerny2025ApJ...979..164C 
+  ref_stellar_kinematics: Cerny2025ApJ...979..164C 

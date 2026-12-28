@@ -14,6 +14,8 @@ name_discovery:
   - dw1241+3251
   - HSC-8
   name_lvg: LV J1241+3251
+notes:
+- The HI systemic velocity is from \citet{Kovac2009MNRAS.400..743K}; the HI flux is from \citet{Karachentsev2013AJ....145..101K}.
 structure:
   rhalf: 21.65
   rhalf_em: 1.11
@@ -31,11 +33,9 @@ m_v:
   apparent_magnitude_v_em: 0.05
   apparent_magnitude_v_ep: 0.05
   ref_m_v: Carlsten2022ApJ...933...47C
-velocity:
-  vlos_systemic: 693.1
-  vlos_systemic_em: 17
-  vlos_systemic_ep: 17
-  ref_vlos: Kovac2009MNRAS.400..743K
 flux_HI:
   flux_HI: 1.27
+  vlos_systemic_HI: 693.1
+  vlos_systemic_HI_em: 17
+  vlos_systemic_HI_ep: 17
   ref_flux_HI: Karachentsev2013AJ....145..101K

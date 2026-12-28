@@ -2,9 +2,9 @@ key: example_yaml
 table: misc
 # gc_harris , gc_dwarf_hosted , gc_mw_new , gc_ambiguous
 # dwarf_mw , dwarf_local_field , dwarf_m31 , dwarf_local_field_distant
-# misc == currently catch-all for systems that don't go elsewhere (for bright hosts)
-# candidate  == place holder, does not have catalog/table (but is included in pdf)
-# open_cluster == place holder, does not have table
+# misc == general catch-all for brighter systems
+# gc_other = general catch-all for GCs in brighter systems and ultra-compact dwarf systems
+# candidate  = table for candidates, confirmed false positives, and lower confidence systems 
 location:
   ra: 0
   dec: 0
@@ -183,10 +183,10 @@ structure_exponential:
   position_angle_em: 0
   position_angle_ep: 0
   ref_structure_exponential: ref
-velocity:
-  vlos_systemic: 0
-  vlos_systemic_em: 0
-  vlos_systemic_ep: 0
+stellar_kinematics:
+  vlos_stellar: 0
+  vlos_stellar_em: 0
+  vlos_stellar_ep: 0
   vlos_sigma: 0
   vlos_sigma_em: 0
   vlos_sigma_ep: 0
@@ -197,7 +197,16 @@ velocity:
   vlos_rotation: 0
   vlos_rotation_em: 0
   vlos_rotation_ep: 0
-  ref_vlos: ref
+  ref_stellar_kinematics: ref
+globular_cluster_kinematics:
+  vlos_systemic_gc: 0
+  vlos_systemic_gc_em: 0
+  vlos_systemic_gc_ep: 0
+  gc_sigma: 0
+  gc_sigma_em: 0
+  gc_sigma_ep: 0
+  gc_sigma_ul: 0
+  ref_globular_cluster_kinematics: ref
 flux_HI:
   flux_HI: 0
   flux_HI_em: 0

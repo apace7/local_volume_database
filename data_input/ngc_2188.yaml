@@ -15,6 +15,8 @@ name_discovery:
   name_lvg: NGC2188
   ref_discovery:
   - Dreyer1888MmRAS..49....1D
+notes:
+- The systemic velocity is a catalog value from HyperLEDA \citep{Makarov2014A&A...570A..13M}; it is likely an HI velocity as the galaxy is detected in HI.
 distance:
   distance_modulus: 29.62
   distance_modulus_em: 0.06
@@ -24,11 +26,9 @@ distance:
 m_v:
   apparent_magnitude_v: 10.53
   ref_m_v: Karachentsev2013AJ....145..101K
-velocity:
-  vlos_systemic: 743
-  vlos_systemic_em: 13
-  vlos_systemic_ep: 13
-  ref_vlos: Makarov2014A&A...570A..13M
 flux_HI:
   flux_HI: 28.3
+  vlos_systemic_HI: 743
+  vlos_systemic_HI_em: 13
+  vlos_systemic_HI_ep: 13
   ref_flux_HI: Makarov2014A&A...570A..13M

@@ -46,11 +46,11 @@ proper_motion:
   pmdec_em: 0.01
   pmdec_ep: 0.01
   ref_proper_motion: Zivick2018ApJ...864...55Z
-velocity:
-  ref_vlos: Harris2006AJ....131.2514H
-  vlos_systemic: 145.6
-  vlos_systemic_em: 0.6
-  vlos_systemic_ep: 0.6
+stellar_kinematics:
+  ref_stellar_kinematics: Harris2006AJ....131.2514H
+  vlos_stellar: 145.6
+  vlos_stellar_em: 0.6
+  vlos_stellar_ep: 0.6
   vlos_sigma: 27.6
   vlos_sigma_em: 0.5
   vlos_sigma_ep: 0.5

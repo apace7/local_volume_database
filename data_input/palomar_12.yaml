@@ -37,7 +37,6 @@ metallicity_spectroscopic:
   metallicity_spectroscopic: -0.85
   ref_metallicity_spectroscopic: Harris1996AJ....112.1487H
 proper_motion:
-proper_motion:
   pmra: -3.22
   pmra_em: 0.029
   pmra_ep: 0.029
@@ -49,8 +48,8 @@ proper_motion:
 structure:
   ref_structure: Baumgardt2018MNRAS.478.1520B
   rhalf: 1.31
-velocity:
-  ref_vlos: Baumgardt2018MNRAS.478.1520B
-  vlos_systemic: 27.91
-  vlos_systemic_em: 0.28
-  vlos_systemic_ep: 0.28
+stellar_kinematics:
+  ref_stellar_kinematics: Baumgardt2018MNRAS.478.1520B
+  vlos_stellar: 27.91
+  vlos_stellar_em: 0.28
+  vlos_stellar_ep: 0.28

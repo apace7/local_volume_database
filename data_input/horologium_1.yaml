@@ -76,14 +76,14 @@ structure_sersic:
   rad_sersic_em: 0.34
   rad_sersic_ep: 0.34
   ref_structure_sersic: Munoz2018ApJ...860...66M
-velocity:
-  ref_vlos: Koposov2015ApJ...811...62K
+stellar_kinematics:
+  ref_stellar_kinematics: Koposov2015ApJ...811...62K
   vlos_sigma: 4.9
   vlos_sigma_em: 0.9
   vlos_sigma_ep: 2.8
-  vlos_systemic: 112.8
-  vlos_systemic_em: 2.6
-  vlos_systemic_ep: 2.5
+  vlos_stellar: 112.8
+  vlos_stellar_em: 2.6
+  vlos_stellar_ep: 2.5
 star_formation_history:
   tau_50: 13.39
   tau_50_em: 0.73

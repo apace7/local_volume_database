@@ -44,14 +44,14 @@ structure:
   rhalf: 0.9
   rhalf_em: 0.2
   rhalf_ep: 0.3
-velocity:
-  ref_vlos: Collins2013ApJ...768..172C
+stellar_kinematics:
+  ref_stellar_kinematics: Collins2013ApJ...768..172C
   vlos_sigma: 2.8
   vlos_sigma_em: 1.4
   vlos_sigma_ep: 1.9
-  vlos_systemic: -129.8
-  vlos_systemic_em: 2.0
-  vlos_systemic_ep: 2.0
+  vlos_stellar: -129.8
+  vlos_stellar_em: 2.0
+  vlos_stellar_ep: 2.0
 star_formation_history:
   tau_50: 13.0
   tau_50_em: 2.4

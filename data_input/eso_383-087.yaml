@@ -27,11 +27,6 @@ distance:
 m_v:
   apparent_magnitude_v: 10.45
   ref_m_v: Muller2017A&A...597A...7M
-velocity:
-  vlos_systemic: 326 # [km/s]
-  vlos_systemic_em: 2
-  vlos_systemic_ep: 2
-  ref_vlos: Koribalski2004AJ....128...16K 
 flux_HI:
   flux_HI:  27.7 # [Jy km/s ]
   flux_HI_em: 4.2

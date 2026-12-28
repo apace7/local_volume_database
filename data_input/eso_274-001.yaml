@@ -5,6 +5,7 @@ distance:
   ref_distance: Tully2009AJ....138..323T
 flux_HI:
   flux_HI: 116.0
+  vlos_systemic_HI: 522.0
   ref_flux_HI: Tully2009AJ....138..323T
 key: eso_274-001
 location:
@@ -27,6 +28,3 @@ structure:
   ellipticity: 0.9
   ref_structure: Karachentsev2013AJ....145..101K
 table: dwarf_local_field
-velocity:
-  ref_vlos: Tully2009AJ....138..323T
-  vlos_systemic: 522.0

@@ -1,3 +1,5 @@
+notes:
+- The HI systemic velocity is from \citet{Koribalski2004AJ....128...16K}, compiled by \citet{McConnachie2012AJ....144....4M}.
 distance:
   distance_modulus: 26.94
   distance_modulus_em: 0.17
@@ -36,13 +38,13 @@ structure:
   rhalf_em: 0.05
   rhalf_ep: 0.05
 table: dwarf_local_field
-velocity:
-  ref_vlos: McConnachie2012AJ....144....4M
-  vlos_systemic: 302.0
-  vlos_systemic_em: 3.0
-  vlos_systemic_ep: 3.0
 metallicity_isochrone:
   metallicity_isochrone: -1.34
   metallicity_isochrone_em: 0.13
   metallicity_isochrone_ep: 0.13
   ref_metallicity_isochrone: McConnachie2006MNRAS.365.1263M
+flux_HI:
+  vlos_systemic_HI: 302.0
+  vlos_systemic_HI_em: 3.0
+  vlos_systemic_HI_ep: 3.0
+  ref_flux_HI: Koribalski2004AJ....128...16K

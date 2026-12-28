@@ -23,8 +23,8 @@ m_v:
   apparent_magnitude_v_em: 0.07
   apparent_magnitude_v_ep: 0.07
   ref_m_v: Sharina2005A&A...442...85S
-velocity:
-  vlos_systemic: 546 # [km/s]
-  vlos_systemic_em: 46
-  vlos_systemic_ep: 46
-  ref_vlos: Puzia2008ApJ...674..909P  
+stellar_kinematics:
+  vlos_stellar: 546 # [km/s]
+  vlos_stellar_em: 46
+  vlos_stellar_ep: 46
+  ref_stellar_kinematics: Puzia2008ApJ...674..909P  

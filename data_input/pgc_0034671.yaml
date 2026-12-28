@@ -24,8 +24,9 @@ m_v:
   ref_m_v: Carlsten2022ApJ...933...47C
 distance:
   distance_fixed_host: true
-velocity:
-  vlos_systemic: 605.1
-  vlos_systemic_em: 7.0
-  vlos_systemic_ep: 7.0
+stellar_kinematics:
+  vlos_stellar: 605.1
+  vlos_stellar_em: 7.0
+  vlos_stellar_ep: 7.0
+  ref_stellar_kinematics: SDSS2015ApJS..219...12A
 

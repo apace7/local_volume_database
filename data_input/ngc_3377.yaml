@@ -25,8 +25,8 @@ distance:
 m_v:
   apparent_magnitude_v: 10.15
   ref_m_v: Makarov2014A&A...570A..13M
-velocity:
-  vlos_systemic: 678
-  vlos_systemic_em: 6
-  vlos_systemic_ep: 6
-  ref_vlos: Smith2000MNRAS.313..469S
+stellar_kinematics:
+  vlos_stellar: 678
+  vlos_stellar_em: 6
+  vlos_stellar_ep: 6
+  ref_stellar_kinematics: Smith2000MNRAS.313..469S

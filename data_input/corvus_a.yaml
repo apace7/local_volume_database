@@ -42,11 +42,6 @@ m_v:
   apparent_magnitude_v_ep: 0.1
   mean_ebv: 0.0428
   ref_m_v: MutluPakdil2026ApJ...997..271M
-velocity:
-  vlos_systemic: 523
-  vlos_systemic_em: 2
-  vlos_systemic_ep: 2
-  ref_vlos: Jones2024ApJ...971L..37J  
 flux_HI:
   flux_HI: 1.36
   flux_HI_em: 0.05

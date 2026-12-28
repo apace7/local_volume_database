@@ -49,11 +49,11 @@ structure_king:
   rcore: 0.38
   ref_structure_king: Minniti2021A&A...650L..11M
   rking: 50.0
-velocity:
-  ref_vlos: Garro2023A&A...669A.136G
-  vlos_systemic: 245.3
-  vlos_systemic_em: 0.81
-  vlos_systemic_ep: 0.81
+stellar_kinematics:
+  ref_stellar_kinematics: Garro2023A&A...669A.136G
+  vlos_stellar: 245.3
+  vlos_stellar_em: 0.81
+  vlos_stellar_ep: 0.81
 metallicity_isochrone:
   metallicity_isochrone: -1.4
   metallicity_isochrone_em: 0.2

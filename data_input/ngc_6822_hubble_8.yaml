@@ -30,11 +30,11 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_em: 0.12
   metallicity_spectroscopic_ep: 0.12
   ref_metallicity_spectroscopic: Hwang2014ApJ...783...49H
-velocity:
-  vlos_systemic: -46.9
-  vlos_systemic_em: 31.2
-  vlos_systemic_ep: 31.2
-  ref_vlos: Hwang2014ApJ...783...49H
+stellar_kinematics:
+  vlos_stellar: -46.9
+  vlos_stellar_em: 31.2
+  vlos_stellar_ep: 31.2
+  ref_stellar_kinematics: Hwang2014ApJ...783...49H
 age:
   age: 0.50
   age_em: 0.11

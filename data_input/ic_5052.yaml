@@ -15,6 +15,8 @@ name_discovery:
   name_lvg: IC5052
   ref_discovery:
   - Dreyer1910MmRAS..59..105D
+notes:
+- The HI systemic velocity is from \citet{Koribalski2004AJ....128...16K}; the HI flux is from \citet{Karachentsev2013AJ....145..101K}.
 distance:
   distance_modulus: 28.70
   distance_modulus_em: 0.06
@@ -25,11 +27,9 @@ m_v:
   apparent_magnitude_v: 10.52
   apparent_magnitude_b: 10.83
   ref_m_v: Karachentsev2013AJ....145..101K
-velocity:
-  vlos_systemic: 584
-  vlos_systemic_em: 3
-  vlos_systemic_ep: 3
-  ref_vlos: Koribalski2004AJ....128...16K
 flux_HI:
   flux_HI: 90.4
+  vlos_systemic_HI: 584
+  vlos_systemic_HI_em: 3
+  vlos_systemic_HI_ep: 3
   ref_flux_HI: Karachentsev2013AJ....145..101K

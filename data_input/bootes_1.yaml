@@ -81,14 +81,14 @@ structure_sersic:
   rad_sersic_em: 0.27
   rad_sersic_ep: 0.27
   ref_structure_sersic: Munoz2018ApJ...860...66M
-velocity:
-  ref_vlos: Sandford2026ApJ...998...47S
+stellar_kinematics:
+  ref_stellar_kinematics: Sandford2026ApJ...998...47S
   vlos_sigma: 4.0
   vlos_sigma_em: 0.3
   vlos_sigma_ep: 0.4
-  vlos_systemic: 103.0
-  vlos_systemic_em: 0.4
-  vlos_systemic_ep: 0.4
+  vlos_stellar: 103.0
+  vlos_stellar_em: 0.4
+  vlos_stellar_ep: 0.4
 star_formation_history:
   tau_50: 13.49
   tau_50_em: 0.04

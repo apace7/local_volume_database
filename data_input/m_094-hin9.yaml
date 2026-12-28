@@ -17,9 +17,6 @@ name_discovery:
 distance:
   distance_fixed_host: true
   distance_measurement_method: host
-velocity:
-  vlos_systemic: 298.0
-  ref_vlos: Zhou2023ApJ...952..130Z
 flux_HI:
   flux_HI: 0.239
   flux_HI_em: 0.01

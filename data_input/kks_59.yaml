@@ -25,11 +25,6 @@ m_v:
   apparent_magnitude_b: 12.07
   mean_ebv: 0.494
   ref_m_v: Karachentsev2013AJ....145..101K
-velocity:
-  vlos_systemic: 686
-  vlos_systemic_em: 1
-  vlos_systemic_ep: 1
-  ref_vlos: Kirby2012MNRAS.420.2924K
 flux_HI:
   flux_HI: 48.8
   flux_HI_em: 2.6

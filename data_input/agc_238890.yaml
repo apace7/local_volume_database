@@ -24,11 +24,6 @@ distance:
 m_v:
   apparent_magnitude_v: 15.67
   ref_m_v: McQuinn2021ApJ...918...23M
-velocity:
-  vlos_systemic: 360
-  vlos_systemic_em: 3
-  vlos_systemic_ep: 3
-  ref_vlos: Haynes2011AJ....142..170H
 flux_HI:
   flux_HI: 0.35
   flux_HI_em: 0.04

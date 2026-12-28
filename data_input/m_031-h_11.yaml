@@ -23,8 +23,8 @@ m_v:
   apparent_magnitude_v: 16.59
   mean_ebv: 0.071
   ref_m_v: Huxor2014MNRAS.442.2165H
-velocity:
-  vlos_systemic: -213
-  vlos_systemic_em: 7
-  vlos_systemic_ep: 7
-  ref_vlos: Veljanoski2014MNRAS.442.2929V
+stellar_kinematics:
+  vlos_stellar: -213
+  vlos_stellar_em: 7
+  vlos_stellar_ep: 7
+  ref_stellar_kinematics: Veljanoski2014MNRAS.442.2929V

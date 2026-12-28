@@ -14,14 +14,14 @@ name_discovery:
   - KK 251
   ref_discovery:
   - Karachentseva1998A&AS..127..409K
-velocity:
-  vlos_systemic: 133
-  vlos_systemic_em: 7
-  vlos_systemic_ep: 7
-  ref_vlos: Makarov2014A&A...570A..13M
 flux_HI:
   flux_HI: 13.4
+  vlos_systemic_HI: 133
+  vlos_systemic_HI_em: 7
+  vlos_systemic_HI_ep: 7
   ref_flux_HI: Makarov2014A&A...570A..13M
+notes:
+- The systemic velocity is a catalog value from HyperLEDA \citep{Makarov2014A&A...570A..13M}; it is likely an HI velocity as the galaxy is detected in HI.
 distance:
   distance_fixed_host: True
   distance_measurement_method: host

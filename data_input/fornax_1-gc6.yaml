@@ -52,14 +52,14 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_ep: 0.03
   metallicity_spectroscopic_sigma_ul: 0.04
   ref_metallicity_spectroscopic: Crociati2027MNRAS.554g2189C
-velocity:
-  vlos_systemic: 50.8
-  vlos_systemic_em: 0.7
-  vlos_systemic_ep: 0.8
+stellar_kinematics:
+  vlos_stellar: 50.8
+  vlos_stellar_em: 0.7
+  vlos_stellar_ep: 0.8
   vlos_sigma: 3.3
   vlos_sigma_em: 1.9
   vlos_sigma_ep: 1.4
-  ref_vlos: Crociati2027MNRAS.554g2189C
+  ref_stellar_kinematics: Crociati2027MNRAS.554g2189C
 age:
   age: 3
   ref_age: Crociati2027MNRAS.554g2189C

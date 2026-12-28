@@ -37,8 +37,8 @@ m_v:
   apparent_magnitude_i_em: 0.11
   apparent_magnitude_i_ep: 0.11
   ref_m_v: Fingerhut2003ApJ...587..672F
-velocity:
-  vlos_systemic: 66.4
-  vlos_systemic_em: 5
-  vlos_systemic_ep: 5
-  ref_vlos: Fingerhut2003ApJ...587..672F
+stellar_kinematics:
+  vlos_stellar: 66.4
+  vlos_stellar_em: 5
+  vlos_stellar_ep: 5
+  ref_stellar_kinematics: Fingerhut2003ApJ...587..672F

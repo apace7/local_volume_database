@@ -32,11 +32,11 @@ proper_motion:
   pmdec_em: 0.85
   pmdec_ep: 0.85
   ref_proper_motion: Garro2022A&A...658A.120G
-velocity:
-  vlos_systemic: 86
-  vlos_systemic_em: 26
-  vlos_systemic_ep: 26
-  ref_vlos: Borissova2014A&A...569A..24B
+stellar_kinematics:
+  vlos_stellar: 86
+  vlos_stellar_em: 26
+  vlos_stellar_ep: 26
+  ref_stellar_kinematics: Borissova2014A&A...569A..24B
 age:
   age: 10
   age_em: 3

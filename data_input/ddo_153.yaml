@@ -28,11 +28,6 @@ m_v:
   apparent_magnitude_b_em: 0.03
   apparent_magnitude_b_ep: 0.03
   ref_m_v: Warren2007AJ....134.1849W
-velocity:
-  vlos_systemic: 821
-  vlos_systemic_em: 1
-  vlos_systemic_ep: 1
-  ref_vlos: Warren2007AJ....134.1849W
 flux_HI:
   flux_HI: 22.8
   flux_HI_em: 1.3

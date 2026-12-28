@@ -43,14 +43,14 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_em: 0.1
   metallicity_spectroscopic_ep: 0.1
   ref_metallicity_spectroscopic: Letarte2006A&A...453..547L
-velocity:
-  vlos_systemic: 60.4
-  vlos_systemic_em: 0.2
-  vlos_systemic_ep: 0.2
+stellar_kinematics:
+  vlos_stellar: 60.4
+  vlos_stellar_em: 0.2
+  vlos_stellar_ep: 0.2
   vlos_sigma: 6.5
   vlos_sigma_em: 0.2
   vlos_sigma_ep: 0.2
-  ref_vlos: Larsen2012A&A...546A..53L
+  ref_stellar_kinematics: Larsen2012A&A...546A..53L
 age:
   age: 12.3
   age_em: 1.4

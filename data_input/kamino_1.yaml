@@ -39,11 +39,11 @@ m_v:
   apparent_magnitude_v_em: 0.12
   apparent_magnitude_v_ep: 0.12
   ref_m_v: MutluPakdil2026ApJ...997..271M
-velocity:
-  vlos_systemic: 526
-  vlos_systemic_em: 21
-  vlos_systemic_ep: 21
-  ref_vlos: MutluPakdil2026ApJ...997..271M
+stellar_kinematics:
+  vlos_stellar: 526
+  vlos_stellar_em: 21
+  vlos_stellar_ep: 21
+  ref_stellar_kinematics: MutluPakdil2026ApJ...997..271M
 flux_HI:
   flux_HI_ul: 2.38
   ref_flux_HI: MutluPakdil2026ApJ...997..271M

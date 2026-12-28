@@ -60,12 +60,12 @@ metallicity_isochrone:
   metallicity_isochrone_em: 0.3
   metallicity_isochrone_ep: 0.45
   ref_metallicity_isochrone: Kim2016ApJ...820..119K
-velocity:
-  vlos_systemic: 163.2
-  vlos_systemic_em: 0.8
-  vlos_systemic_ep: 0.7
+stellar_kinematics:
+  vlos_stellar: 163.2
+  vlos_stellar_em: 0.8
+  vlos_stellar_ep: 0.7
   vlos_sigma_ul: 2.9
-  ref_vlos: Cerny2026arXiv260217652C
+  ref_stellar_kinematics: Cerny2026arXiv260217652C
 metallicity_spectroscopic:
   metallicity_spectroscopic: -1.78
   metallicity_spectroscopic_em: 0.30

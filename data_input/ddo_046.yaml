@@ -16,6 +16,8 @@ name_discovery:
   ref_discovery:
   - vandenBergh1959PDDO....2..147V
   - Nilson1973ugcg.book.....N
+notes:
+- The systemic velocity is a catalog value from HyperLEDA \citep{Makarov2014A&A...570A..13M}; it is likely an HI velocity as the galaxy is detected in HI.
 distance:
   distance_modulus: 30.08
   distance_modulus_em: 0.13
@@ -25,11 +27,9 @@ distance:
 m_v:
   apparent_magnitude_v: 13.8
   ref_m_v: Makarov2014A&A...570A..13M
-velocity:
-  vlos_systemic: 362
-  vlos_systemic_em: 2
-  vlos_systemic_ep: 2
-  ref_vlos: Makarov2014A&A...570A..13M
 flux_HI:
   flux_HI: 14.72
+  vlos_systemic_HI: 362
+  vlos_systemic_HI_em: 2
+  vlos_systemic_HI_ep: 2
   ref_flux_HI: Makarov2014A&A...570A..13M

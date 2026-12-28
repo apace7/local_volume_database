@@ -281,8 +281,11 @@ def create_latex_table_kinematics(output, output_citations, input_table, **kwarg
 
             ## this adds combines all the citations per object that this table is using
             cite_temp = []
-            if ma.is_masked(input_table['ref_vlos'][i])==False:
-                cite_temp.append(input_table['ref_vlos'][i])
+            if ma.is_masked(input_table['ref_vlos_systemic'][i])==False:
+                cite_temp.append(input_table['ref_vlos_systemic'][i])
+            ## velocity dispersion is from the stellar_kinematics YAML block
+            if ma.is_masked(input_table['ref_stellar_kinematics'][i])==False and (ma.is_masked(input_table['vlos_sigma'][i])==False or ma.is_masked(input_table['vlos_sigma_ul'][i])==False):
+                cite_temp.append(input_table['ref_stellar_kinematics'][i])
             if ma.is_masked(input_table['ref_proper_motion'][i])==False:
                 cite_temp.append(input_table['ref_proper_motion'][i])
             if ma.is_masked(input_table['ref_metallicity_spectroscopic'][i])==False:
@@ -346,8 +349,8 @@ def create_latex_table_mass(output, output_citations, input_table):
             cite_temp = []
             if ma.is_masked(input_table['ref_m_v'][i])==False:
                 cite_temp.append(input_table['ref_m_v'][i])
-            if ma.is_masked(input_table['ref_vlos'][i])==False:
-                cite_temp.append(input_table['ref_vlos'][i])
+            if ma.is_masked(input_table['ref_stellar_kinematics'][i])==False:
+                cite_temp.append(input_table['ref_stellar_kinematics'][i])
             if ma.is_masked(input_table['ref_structure'][i])==False:
                 cite_temp.append(input_table['ref_structure'][i])
             if ma.is_masked(input_table['ref_flux_HI'][i])==False:

@@ -1,3 +1,5 @@
+notes:
+- The HI systemic velocity is from \citet{Koribalski2004AJ....128...16K}, compiled by \citet{McConnachie2012AJ....144....4M}.
 distance:
   distance_modulus: 26.78
   distance_modulus_em: 0.18
@@ -33,8 +35,8 @@ structure:
   ref_structure: McConnachie2012AJ....144....4M
   rhalf: 2.01
 table: dwarf_local_field
-velocity:
-  ref_vlos: McConnachie2012AJ....144....4M
-  vlos_systemic: 429.0
-  vlos_systemic_em: 4.0
-  vlos_systemic_ep: 4.0
+flux_HI:
+  vlos_systemic_HI: 429.0
+  vlos_systemic_HI_em: 4.0
+  vlos_systemic_HI_ep: 4.0
+  ref_flux_HI: Koribalski2004AJ....128...16K

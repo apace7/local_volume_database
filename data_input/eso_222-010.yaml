@@ -16,11 +16,6 @@ distance:
 m_v:
   apparent_magnitude_v: 13.89
   ref_m_v: Karachentsev2013AJ....145..101K
-velocity:
-  vlos_systemic: 620
-  vlos_systemic_em: 18
-  vlos_systemic_ep: 18
-  ref_vlos: Doyle2005MNRAS.361...34D
 flux_HI:
   flux_HI:  7.586
   vlos_systemic_HI: 620 

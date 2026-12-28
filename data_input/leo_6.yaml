@@ -67,14 +67,14 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_sigma_em: 0.11
   metallicity_spectroscopic_sigma_ep: 0.14
   ref_metallicity_spectroscopic: Tan2025ApJ...979..176T
-velocity:
-  vlos_systemic: 170.03
-  vlos_systemic_em: 1.41
-  vlos_systemic_ep: 1.75
+stellar_kinematics:
+  vlos_stellar: 170.03
+  vlos_stellar_em: 1.41
+  vlos_stellar_ep: 1.75
   vlos_sigma: 2.85
   vlos_sigma_em: 1.31
   vlos_sigma_ep: 1.57
-  ref_vlos: Tan2025ApJ...979..176T 
+  ref_stellar_kinematics: Tan2025ApJ...979..176T 
 age:
   age_ll: 12.37
   ref_age: Tan2025ApJ...979..176T

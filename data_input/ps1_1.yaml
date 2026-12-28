@@ -36,14 +36,14 @@ proper_motion:
   pmdec_ep: 0.03
   pmra_pmdec_corr: 0.29
   ref_proper_motion: Cerny2026arXiv260217652C
-velocity:
-  vlos_systemic: 124.5
-  vlos_systemic_em: 0.7
-  vlos_systemic_ep: 0.7
+stellar_kinematics:
+  vlos_stellar: 124.5
+  vlos_stellar_em: 0.7
+  vlos_stellar_ep: 0.7
   vlos_sigma: 2.1
   vlos_sigma_em: 0.6
   vlos_sigma_ep: 0.8
-  ref_vlos: Cerny2026arXiv260217652C
+  ref_stellar_kinematics: Cerny2026arXiv260217652C
 metallicity_spectroscopic:
   metallicity_spectroscopic: -1.24
   metallicity_spectroscopic_em: 0.08

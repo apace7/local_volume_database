@@ -45,11 +45,11 @@ structure_king:
   rking: 1.8
   rking_em: 0.1
   rking_ep: 0.1
-velocity:
-  vlos_systemic: -27.3
-  vlos_systemic_em: 0.1
-  vlos_systemic_ep: 0.1
-  ref_vlos: Minniti2024A&A...683A.150M
+stellar_kinematics:
+  vlos_stellar: -27.3
+  vlos_stellar_em: 0.1
+  vlos_stellar_ep: 0.1
+  ref_stellar_kinematics: Minniti2024A&A...683A.150M
 metallicity_spectroscopic:
   metallicity_spectroscopic: -0.54
   metallicity_spectroscopic_em: 0.27

@@ -13,6 +13,8 @@ name_discovery:
   - ESO 346-019
   ref_discovery:
   - Dreyer1888MmRAS..49....1D
+notes:
+- The systemic velocity is a catalog value from HyperLEDA \citep{Makarov2014A&A...570A..13M}; it is likely an HI velocity as the galaxy is detected in HI.
 distance:
   distance_modulus: 29.97
   ref_distance: Karachentsev2013AJ....145..101K
@@ -21,11 +23,9 @@ m_v:
   apparent_magnitude_v: 10.10
   apparent_magnitude_b: 10.51
   ref_m_v: Makarov2014A&A...570A..13M
-velocity:
-  vlos_systemic: 737
-  vlos_systemic_em: 9
-  vlos_systemic_ep: 9
-  ref_vlos: Makarov2014A&A...570A..13M
 flux_HI:
   flux_HI: 150.0
+  vlos_systemic_HI: 737
+  vlos_systemic_HI_em: 9
+  vlos_systemic_HI_ep: 9
   ref_flux_HI: Makarov2014A&A...570A..13M

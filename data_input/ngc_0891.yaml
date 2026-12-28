@@ -15,6 +15,8 @@ name_discovery:
   ref_discovery:
   - Nilson1973ugcg.book.....N
   - Dreyer1888MmRAS..49....1D
+notes:
+- The HI systemic velocity is from \citet{StaveleySmith1987MNRAS.224..953S}; the HI flux is from \citet{Karachentsev2013AJ....145..101K}.
 distance:
   distance_modulus: 29.99
   distance_modulus_em: 0.07
@@ -23,11 +25,9 @@ distance:
 m_v:
   apparent_magnitude_v: 9.38
   ref_m_v: Karachentsev2013AJ....145..101K
-velocity:
-  vlos_systemic: 526
-  vlos_systemic_em: 7
-  vlos_systemic_ep: 7
-  ref_vlos: StaveleySmith1987MNRAS.224..953S
 flux_HI:
   flux_HI: 194.1
+  vlos_systemic_HI: 526
+  vlos_systemic_HI_em: 7
+  vlos_systemic_HI_ep: 7
   ref_flux_HI: Karachentsev2013AJ....145..101K

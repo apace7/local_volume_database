@@ -41,11 +41,11 @@ structure_sersic:
   rad_sersic_em: 0.91
   rad_sersic_ep: 0.91
   ref_structure_sersic: Muller2017A&A...597A...7M
-velocity:
-  vlos_systemic: 511.3
-  vlos_systemic_em: 16.8
-  vlos_systemic_ep: 16.8
-  ref_vlos: Muller2021A&A...645A..92M
+stellar_kinematics:
+  vlos_stellar: 511.3
+  vlos_stellar_em: 16.8
+  vlos_stellar_ep: 16.8
+  ref_stellar_kinematics: Muller2021A&A...645A..92M
 age:
   age: 12.35
   ref_age: Muller2021A&A...645A..92M

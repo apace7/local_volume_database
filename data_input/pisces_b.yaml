@@ -51,11 +51,11 @@ structure_sersic:
   position_angle_em: 0.1
   position_angle_ep: 0.1
   ref_structure_sersic: Tollerud2016ApJ...827...89T
-velocity:
-  vlos_systemic: 607.0
-  vlos_systemic_em: 35
-  vlos_systemic_ep: 35
-  ref_vlos: Tollerud2015ApJ...798L..21T
+stellar_kinematics:
+  vlos_stellar: 607.0
+  vlos_stellar_em: 35
+  vlos_stellar_ep: 35
+  ref_stellar_kinematics: Tollerud2015ApJ...798L..21T
 flux_HI:
   flux_HI: 1.6
   flux_HI_em: 0.2

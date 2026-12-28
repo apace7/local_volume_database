@@ -23,6 +23,9 @@ flux_HI:
   flux_HI: 0.342
   flux_HI_em: 0.017
   flux_HI_ep: 0.017
+  vlos_systemic_HI: 106.9
+  vlos_systemic_HI_em: 0.8
+  vlos_systemic_HI_ep: 0.8
   ref_flux_HI: Bouchard2005AJ....130.2058B
 m_v:
   apparent_magnitude_v: 14.62
@@ -39,11 +42,6 @@ structure:
   ellipticity_em: 0.02
   ellipticity_ep: 0.02
   ref_structure: Carlsten2021ApJ...922..267C
-velocity:
-  ref_vlos: Bouchard2005AJ....130.2058B
-  vlos_systemic: 106.9
-  vlos_systemic_em: 0.8
-  vlos_systemic_ep: 0.8
 metallicity_isochrone:
   metallicity_isochrone: -1.48
   metallicity_isochrone_em: 0.17

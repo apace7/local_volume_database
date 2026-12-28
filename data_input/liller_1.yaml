@@ -41,8 +41,8 @@ proper_motion:
 structure:
   ref_structure: Baumgardt2018MNRAS.478.1520B
   rhalf: 0.55
-velocity:
-  ref_vlos: Crociati2023ApJ...951...17C
-  vlos_systemic: 67.9
-  vlos_systemic_em: 0.8
-  vlos_systemic_ep: 0.8
+stellar_kinematics:
+  ref_stellar_kinematics: Crociati2023ApJ...951...17C
+  vlos_stellar: 67.9
+  vlos_stellar_em: 0.8
+  vlos_stellar_ep: 0.8

@@ -30,9 +30,9 @@ structure:
   ref_structure: Carlsten2022ApJ...933...47C
   spatial_units: arcsec
   spatial_model: sersic
-velocity:
-  vlos_systemic: 715
-  vlos_systemic_em: 5
-  vlos_systemic_ep: 5
-  ref_vlos: Makarov2014A&A...570A..13M
+stellar_kinematics:
+  vlos_stellar: 715
+  vlos_stellar_em: 5
+  vlos_stellar_ep: 5
+  ref_stellar_kinematics: Makarov2014A&A...570A..13M
 

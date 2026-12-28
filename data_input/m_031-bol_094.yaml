@@ -24,11 +24,11 @@ m_v:
   apparent_magnitude_v: 15.36
   mean_ebv: 0.060
   ref_m_v: Galleti2004A&A...416..917G
-velocity:
-  vlos_systemic: -565
-  vlos_systemic_em: 11
-  vlos_systemic_ep: 11
-  ref_vlos: Galleti2006A&A...456..985G
+stellar_kinematics:
+  vlos_stellar: -565
+  vlos_stellar_em: 11
+  vlos_stellar_ep: 11
+  ref_stellar_kinematics: Galleti2006A&A...456..985G
 metallicity_spectroscopic:
   metallicity_spectroscopic: -0.35
   metallicity_spectroscopic_em: 0.30

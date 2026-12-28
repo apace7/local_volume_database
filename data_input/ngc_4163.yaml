@@ -16,6 +16,8 @@ name_discovery:
   - Nilson1973ugcg.book.....N
   - Dreyer1888MmRAS..49....1D
   type: dIrr  
+notes:
+- The optical systemic velocity is from \citet{Huchra1995ApJS...99..391H}, compiled by \citet{McConnachie2012AJ....144....4M}.
 distance:
   distance_modulus: 27.28
   distance_modulus_em: 0.02
@@ -36,11 +38,11 @@ structure:
   ellipticity_em: 0.02
   ellipticity_ep: 0.02
   ref_structure: Carlsten2021ApJ...922..267C
-velocity:
-  ref_vlos: McConnachie2012AJ....144....4M
-  vlos_systemic: 165.0
-  vlos_systemic_em: 5.0
-  vlos_systemic_ep: 5.0
+stellar_kinematics:
+  ref_stellar_kinematics: Huchra1995ApJS...99..391H
+  vlos_stellar: 165.0
+  vlos_stellar_em: 5.0
+  vlos_stellar_ep: 5.0
 metallicity_isochrone:
   metallicity_isochrone: -1.65
   metallicity_isochrone_em: 0.15

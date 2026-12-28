@@ -16,8 +16,8 @@ name_discovery:
 distance:
   distance_fixed_host: true
   distance_measurement_method: host
-velocity:
-  vlos_systemic: 120.0
-  vlos_systemic_em: 38.0
-  vlos_systemic_ep: 38.0
-  ref_vlos: Olsen2004AJ....127.2674O
+stellar_kinematics:
+  vlos_stellar: 120.0
+  vlos_stellar_em: 38.0
+  vlos_stellar_ep: 38.0
+  ref_stellar_kinematics: Olsen2004AJ....127.2674O

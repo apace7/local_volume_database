@@ -39,11 +39,11 @@ structure_king:
   rking_em: 0.005055509957
   rking_ep: 0.005055509957
   ref_structure_king: Sharina2007AstBu..62..209S
-velocity:
-  vlos_systemic: 349.0
-  vlos_systemic_em: 5.0
-  vlos_systemic_ep: 5.0
-  ref_vlos: Sharina2007AstBu..62..209S
+stellar_kinematics:
+  vlos_stellar: 349.0
+  vlos_stellar_em: 5.0
+  vlos_stellar_ep: 5.0
+  ref_stellar_kinematics: Sharina2007AstBu..62..209S
 age:
   age: 2.0
   age_em: 1.0

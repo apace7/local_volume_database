@@ -43,11 +43,11 @@ structure_king:
   rcore: 1.2
   rking: 10.0
   ref_structure_king: Garro2021A&A...649A..86G
-velocity:
-  ref_vlos: Butler2024ApJ...963L..33B
-  vlos_systemic: -92
-  vlos_systemic_em: 10
-  vlos_systemic_ep: 10
+stellar_kinematics:
+  ref_stellar_kinematics: Butler2024ApJ...963L..33B
+  vlos_stellar: -92
+  vlos_stellar_em: 10
+  vlos_stellar_ep: 10
 metallicity_spectroscopic:
   metallicity_spectroscopic: -0.75
   metallicity_spectroscopic_em: 0.3

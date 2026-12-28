@@ -12,6 +12,8 @@ name_discovery:
   - VorontsovVelYaminov1962TrSht..32..207V
   - Nilson1973ugcg.book.....N
   type: dIrr
+notes:
+- The HI systemic velocity is from \citet{Begum2008MNRAS.386.1667B}, compiled by \citet{McConnachie2012AJ....144....4M}.
 distance:
   distance_modulus: 27.06
   distance_modulus_em: 0.03
@@ -32,13 +34,13 @@ structure:
   ellipticity_em: 0.02
   ellipticity_ep: 0.02
   ref_structure: Carlsten2021ApJ...922..267C
-velocity:
-  ref_vlos: McConnachie2012AJ....144....4M
-  vlos_systemic: 56.0
-  vlos_systemic_em: 5.0
-  vlos_systemic_ep: 5.0
 metallicity_isochrone:
   metallicity_isochrone: -1.91
   metallicity_isochrone_em: 0.19
   metallicity_isochrone_ep: 0.19
   ref_metallicity_isochrone: McConnachie2006MNRAS.365.1263M
+flux_HI:
+  vlos_systemic_HI: 56.0
+  vlos_systemic_HI_em: 5.0
+  vlos_systemic_HI_ep: 5.0
+  ref_flux_HI: Begum2008MNRAS.386.1667B

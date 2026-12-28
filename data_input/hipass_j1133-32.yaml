@@ -9,6 +9,8 @@ name_discovery:
   confirmed_real: 1
   name: HIPASS J1133-32
   name_lvg: HIPASS J1133-32
+notes:
+- The HI systemic velocity is from \citet{Doyle2005MNRAS.361...34D}; the HI flux is from \citet{Karachentsev2013AJ....145..101K}.
 distance:
   distance_modulus: 28.74
   distance_modulus_em: 0.06
@@ -19,11 +21,9 @@ m_v:
   apparent_magnitude_v: 15.70
   apparent_magnitude_b: 16.01
   ref_m_v: Karachentsev2013AJ....145..101K
-velocity:
-  vlos_systemic: 709
-  vlos_systemic_em: 18
-  vlos_systemic_ep: 18
-  ref_vlos: Doyle2005MNRAS.361...34D
 flux_HI:
   flux_HI: 2.8
+  vlos_systemic_HI: 709
+  vlos_systemic_HI_em: 18
+  vlos_systemic_HI_ep: 18
   ref_flux_HI: Karachentsev2013AJ....145..101K

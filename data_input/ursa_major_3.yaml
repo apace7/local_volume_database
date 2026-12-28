@@ -54,12 +54,12 @@ proper_motion:
   pmra_zeropoint: 0.004
   pmdec_zeropoint: -0.001
   ref_proper_motion: delPino2026arXiv261213680D
-velocity:
-  vlos_systemic: 89.0
-  vlos_systemic_em: 0.6
-  vlos_systemic_ep: 0.6
+stellar_kinematics:
+  vlos_stellar: 89.0
+  vlos_stellar_em: 0.6
+  vlos_stellar_ep: 0.6
   vlos_sigma_ul: 2.3
-  ref_vlos: Cerny2026ApJ...999L...8C
+  ref_stellar_kinematics: Cerny2026ApJ...999L...8C
 age:
   age: 12
   ref_age: Smith2024ApJ...961...92S

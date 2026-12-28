@@ -20,6 +20,7 @@ name_discovery:
 notes:
 - Loose NGC 3109 subgroup \citep{McConnachie2012AJ....144....4M}
 - Star formation history uncertainties are the total (random and systematic) uncertainties from \citet{Weisz2014ApJ...789..147W}.
+- The HI systemic velocity is from \citet{Hoffman1996ApJS..105..269H}; the HI flux is from \citet{Putman2021ApJ...913...53P}.
 distance:
   distance_modulus: 25.72
   distance_modulus_em: 0.056
@@ -60,11 +61,6 @@ structure:
   rhalf: 1.06
   rhalf_em: 0.1
   rhalf_ep: 0.1
-velocity:
-  ref_vlos: Hoffman1996ApJS..105..269H
-  vlos_systemic: 304.0
-  vlos_systemic_em: 1.0
-  vlos_systemic_ep: 1.0
 gas_phase_metallicity:
   gas_phase_metallicity: 7.53
   gas_phase_metallicity_em: 0.05

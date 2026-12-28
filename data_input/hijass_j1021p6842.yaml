@@ -14,9 +14,6 @@ name_discovery:
   - PGC 4689208
 distance:
   distance_fixed_host: true
-velocity:
-  vlos_systemic: 46
-  ref_vlos: Boyce2001ApJ...560L.127B
 flux_HI:
   flux_HI: 10
   vlos_systemic_HI: 46

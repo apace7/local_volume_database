@@ -16,6 +16,7 @@ name_discovery:
   - Dreyer1895MmRAS..51..185D
 notes:
 - The distance is the average of the F110W (27.60 $\pm$ 0.13) and F814W (27.76 $\pm$ 0.11) TRGB distance moduli with $E(B-V)=0.541$ derived from the CMD \citep{Wu2014AJ....148....7W}. 
+- The systemic velocity is a catalog value from the Updated Nearby Galaxy Catalog \citep{Karachentsev2013AJ....145..101K}; it is likely an HI velocity as the galaxy is detected in HI.
 distance:
   distance_modulus: 27.69
   distance_modulus_em: 0.08
@@ -25,6 +26,6 @@ distance:
 m_v:
   apparent_magnitude_v: 5.80
   ref_m_v: Karachentsev2013AJ....145..101K
-velocity:
-  vlos_systemic: 29
-  ref_vlos: Karachentsev2013AJ....145..101K
+flux_HI:
+  vlos_systemic_HI: 29
+  ref_flux_HI: Karachentsev2013AJ....145..101K

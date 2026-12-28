@@ -54,11 +54,11 @@ structure:
   rhalf_em: 7
   rhalf_ep: 20
   spatial_units: arcsec
-velocity:
-  ref_vlos: Fanelli2024A&A...688A.154F
-  vlos_systemic: 143.3
-  vlos_systemic_em: 1.0
-  vlos_systemic_ep: 1.0
+stellar_kinematics:
+  ref_stellar_kinematics: Fanelli2024A&A...688A.154F
+  vlos_stellar: 143.3
+  vlos_stellar_em: 1.0
+  vlos_stellar_ep: 1.0
   vlos_sigma: 5.1
   vlos_sigma_em: 0.7
   vlos_sigma_ep: 0.7

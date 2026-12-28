@@ -252,13 +252,13 @@ def add_density(input_array):
     input_array['density_dyn_mcmc_ul'] = np.zeros(len(input_array), dtype=float)
 
     for i in range(len(input_array)):
-        y= compute_density_error(input_array['rhalf'][i], input_array['rhalf_em'][i], input_array['rhalf_ep'][i], input_array['ellipticity'][i], input_array['ellipticity_em'], input_array['ellipticity_ep'][i], input_array['distance'][i], input_array['distance_em'][i], input_array['distance_ep'][i],input_array['vlos_sigma'][i], input_array['vlos_sigma_em'][i], input_array['vlos_sigma_ep'][i])
+        y= compute_density_error(input_array['rhalf'][i], input_array['rhalf_em'][i], input_array['rhalf_ep'][i], input_array['ellipticity'][i], input_array['ellipticity_em'][i], input_array['ellipticity_ep'][i], input_array['distance'][i], input_array['distance_em'][i], input_array['distance_ep'][i],input_array['vlos_sigma'][i], input_array['vlos_sigma_em'][i], input_array['vlos_sigma_ep'][i])
 
         input_array['density_dyn_mcmc'][i] = y[0]
         input_array['density_dyn_mcmc_em'][i] = y[1]
         input_array['density_dyn_mcmc_ep'][i] = y[2]
 
-        z= compute_density_error(input_array['rhalf'][i], input_array['rhalf_em'][i], input_array['rhalf_ep'][i], input_array['ellipticity'][i], input_array['ellipticity_em'], input_array['ellipticity_ep'][i], input_array['distance'][i], input_array['distance_em'][i], input_array['distance_ep'][i],input_array['vlos_sigma_ul'][i], np.ma.masked, np.ma.masked)
+        z= compute_density_error(input_array['rhalf'][i], input_array['rhalf_em'][i], input_array['rhalf_ep'][i], input_array['ellipticity'][i], input_array['ellipticity_em'][i], input_array['ellipticity_ep'][i], input_array['distance'][i], input_array['distance_em'][i], input_array['distance_ep'][i],input_array['vlos_sigma_ul'][i], np.ma.masked, np.ma.masked)
         input_array['density_dyn_mcmc_ul'][i] = z[0]
     # return input_array
 
@@ -642,12 +642,14 @@ with PdfPages(lvdb_path + 'paper_examples/overview_plots.pdf') as pdf:
     ax[1].set_xlabel(r'$d_{\rm {\rm GC}}~({\rm kpc})$')
     ax[1].set_ylabel(r'$\sqrt{3}~v_{\rm {\rm gsr}}~({\rm km~s^{-1}})$')
 
-    ax[1].errorbar( dsph_mw_extra['distance_gc'], np.sqrt(3)*dsph_mw_extra['vgsr'], fmt='o', yerr=[np.sqrt(3)*dsph_mw_extra['vgsr_em'],np.sqrt(3)*dsph_mw_extra['vgsr_ep']], xerr= [dsph_mw_extra['distance_gc_em'], dsph_mw_extra['distance_gc_ep']],mec = 'k', mew=.75)
+    ## line-of-sight velocity in the Galactic standard of rest (velocity_gsr from the combined table, no proper motion needed);
+    ## dsph_mw_extra['vgsr'] is the Galactocentric radial velocity (galcen radial_velocity), which is not v_GSR
+    ax[1].errorbar( dsph_mw_extra['distance_gc'], np.sqrt(3)*dsph_mw_extra['velocity_gsr'], fmt='o', yerr=[np.sqrt(3)*dsph_mw_extra['vlos_systemic_em'],np.sqrt(3)*dsph_mw_extra['vlos_systemic_ep']], xerr= [dsph_mw_extra['distance_gc_em'], dsph_mw_extra['distance_gc_ep']],mec = 'k', mew=.75)
 
     ## velocity relative to M31
     ax[2].errorbar(dwarf_all['distance_m31'], np.sqrt(3)*(dwarf_all['velocity_gsr'] - rv_gsr_m31), fmt='o', yerr=(dwarf_all['vlos_systemic_em']+dwarf_all['vlos_systemic_ep'])/2., mec='k')
 
-    ax[2].set_xlabel(r'${\rm d_{\rm M31}~(Mpc)}$')
+    ax[2].set_xlabel(r'$d_{\rm M31}~({\rm kpc})$')
     ax[2].set_ylabel(r'$ \sqrt{3}~ v_{\rm M31}~({\rm km~s^{-1}})$')
     ax[2].set_xlim(0,500)
     ax[2].set_ylim(-500, 500)
@@ -883,6 +885,11 @@ with PdfPages(lvdb_path + 'paper_examples/overview_plots.pdf') as pdf:
     fig, ax = plt.subplots(2,3, figsize=(18, 12))
     def apy_lum(m_x, m_x_sun=4.83):
         return pow(10., -0.4*(m_x - m_x_sun) )
+    def mdyn_err(obj, norm=1.):
+        ## linear errors of 10**mass_dynamical_wolf from the log10 errors (optionally divided by norm, e.g. L)
+        m, em, ep = [np.ma.filled(np.ma.asarray(obj[c], dtype=float), np.nan) for c in ['mass_dynamical_wolf', 'mass_dynamical_wolf_em', 'mass_dynamical_wolf_ep']]
+        norm = np.ma.filled(np.ma.asarray(norm, dtype=float), np.nan)
+        return [(10**m - 10**(m - em))/norm, (10**(m + ep) - 10**m)/norm]
     for obj, color, label in zip([dsph_mw, dsph_m31, dsph_lf, gc_ambiguous], [color_dsph_mw,color_dsph_m31, color_dsph_lf, color_gc_ufcss], [label_dsph_mw, label_dsph_m31, label_dsph_lf, label_gc_ufcss]):
     # for obj, color, label in zip([dsph_mw, dsph_m31, dsph_lf, ], [color_dsph_mw,color_dsph_m31, color_dsph_lf, ], [label_dsph_mw, label_dsph_m31, label_dsph_lf, ]):
         ax[0][1].errorbar(obj['M_V'], obj['vlos_sigma'], fmt='o', yerr=[obj['vlos_sigma_em'], obj['vlos_sigma_ep']], xerr=[obj['M_V_em'], obj['M_V_ep']], c=color, label=label,  mec='k', mew=0.75)
@@ -891,16 +898,16 @@ with PdfPages(lvdb_path + 'paper_examples/overview_plots.pdf') as pdf:
         ax[0][0].errorbar(obj['rhalf_sph_physical'], obj['vlos_sigma'], fmt='o', yerr=[obj['vlos_sigma_em'], obj['vlos_sigma_ep']], xerr=[obj['rhalf_sph_physical_em'], obj['rhalf_sph_physical_ep']], c=color,  mec='k', mew=0.75)
         ax[0][0].errorbar(obj['rhalf_sph_physical'], obj['vlos_sigma_ul'], fmt='o', yerr=obj['vlos_sigma_ul']*.4, uplims=True, c=color, xerr=[obj['rhalf_sph_physical_em'], obj['rhalf_sph_physical_ep']],  mec='k', mew=0.75 )
         
-        ax[1][0].errorbar(obj['M_V'], 10**obj['mass_dynamical_wolf'], fmt='o', yerr=[10**obj['mass_dynamical_wolf_em'], 10**obj['mass_dynamical_wolf_ep']], xerr=[obj['M_V_em'], obj['M_V_ep']], c=color,  mec='k', mew=0.75)
+        ax[1][0].errorbar(obj['M_V'], 10**obj['mass_dynamical_wolf'], fmt='o', yerr=mdyn_err(obj), xerr=[obj['M_V_em'], obj['M_V_ep']], c=color,  mec='k', mew=0.75)
         ax[1][0].errorbar(obj['M_V'], 10**obj['mass_dynamical_wolf_ul'], fmt='o', yerr=10**obj['mass_dynamical_wolf_ul']*.4, uplims=True, c=color, xerr=[obj['M_V_em'], obj['M_V_ep']],  mec='k', mew=0.75 )
         
-        ax[1][2].errorbar(obj['M_V'], 10**obj['mass_dynamical_wolf']/apy_lum(obj['M_V']), fmt='o', yerr=[10**obj['mass_dynamical_wolf_em']/apy_lum(obj['M_V']), 10**obj['mass_dynamical_wolf_ep']/apy_lum(obj['M_V'])], xerr=[obj['M_V_em'], obj['M_V_ep']], c=color,  mec='k', mew=0.75)
+        ax[1][2].errorbar(obj['M_V'], 10**obj['mass_dynamical_wolf']/apy_lum(obj['M_V']), fmt='o', yerr=mdyn_err(obj, apy_lum(obj['M_V'])), xerr=[obj['M_V_em'], obj['M_V_ep']], c=color,  mec='k', mew=0.75)
         ax[1][2].errorbar(obj['M_V'], 10**obj['mass_dynamical_wolf_ul']/apy_lum(obj['M_V']), fmt='o', yerr=10**obj['mass_dynamical_wolf_ul']/apy_lum(obj['M_V'])*.4, uplims=True, c=color, xerr=[obj['M_V_em'], obj['M_V_ep']],  mec='k', mew=0.75 )
         
         ax[0][2].errorbar(obj['rhalf_sph_physical'], obj['density_dyn_mcmc'], fmt='o', yerr=[obj['density_dyn_mcmc_em'], obj['density_dyn_mcmc_ep']], xerr=[obj['rhalf_sph_physical_em'], obj['rhalf_sph_physical_ep']], c=color,  mec='k', mew=0.75)
         ax[0][2].errorbar(obj['rhalf_sph_physical'], obj['density_dyn_mcmc_ul'], fmt='o', yerr=obj['density_dyn_mcmc_ul']*.4, uplims=True, c=color, xerr=[obj['rhalf_sph_physical_em'], obj['rhalf_sph_physical_ep']],  mec='k', mew=0.75 )
         
-        ax[1][1].errorbar(obj['rhalf_sph_physical'], 10**obj['mass_dynamical_wolf'], fmt='o', yerr=[10**obj['mass_dynamical_wolf_em'], 10**obj['mass_dynamical_wolf_ep']], xerr=[obj['rhalf_sph_physical_em'], obj['rhalf_sph_physical_ep']], c=color,  mec='k', mew=0.75)
+        ax[1][1].errorbar(obj['rhalf_sph_physical'], 10**obj['mass_dynamical_wolf'], fmt='o', yerr=mdyn_err(obj), xerr=[obj['rhalf_sph_physical_em'], obj['rhalf_sph_physical_ep']], c=color,  mec='k', mew=0.75)
         ax[1][1].errorbar(obj['rhalf_sph_physical'], 10**obj['mass_dynamical_wolf_ul'], fmt='o', yerr=10**obj['mass_dynamical_wolf_ul']*.4, uplims=True, c=color, xerr=[obj['rhalf_sph_physical_em'], obj['rhalf_sph_physical_ep']],  mec='k', mew=0.75 )
         
 
@@ -1198,3 +1205,221 @@ with PdfPages(lvdb_path + 'paper_examples/overview_plots.pdf') as pdf:
     plt.close()
 
     print("additional mass plots finished")
+
+
+## =====================================================================
+## Kinematics relative to each host (paper_examples/host_kinematics.pdf)
+## One page per host (ordered by number of systems): left, line-of-sight velocity
+## relative to the host versus projected radius; right, the systems around the host
+## in projected kpc (orthographic projection centred on the host, east to the left).
+## Systems are taken from all tables (data/comb_all.csv) by their 'host' key.
+## Proper motions are not used (only Local Group systems have them).
+## Hosts without a velocity use the median v_GSR of their members (listed in the flags file).
+## Systems that look odd are listed in paper_examples/host_kinematics_flags.txt:
+##   - |v_rel| above the escape velocity at R_proj,
+##   - R_proj beyond the estimated virial radius,
+##   - line-of-sight distance offset from the host > max(R_vir, 3 sigma) (3D distance > R_vir).
+## =====================================================================
+print("host kinematics plots")
+from astropy import constants as const
+
+comb_all = table.Table.read(lvdb_path + 'data/comb_all.csv')
+
+
+def _s(x):
+    return '' if np.ma.is_masked(x) else str(x)
+
+
+def _f(col):
+    return np.ma.filled(np.ma.asarray(col, dtype=float), np.nan)
+
+
+## virial radius estimate: 300 kpc for an MW-like host (log10 M_star = 10.78), scaled as
+## R_vir ~ M_halo^(1/3) with M_halo ~ M_star^(1/2) (a rough stellar-to-halo mass relation below MW mass),
+## so R_vir ~ M_star^(1/6). Hosts without a stellar mass (MW, M31 in misc_host) get 300 kpc.
+R_VIR_MW, LOG_MSTAR_MW = 300., 10.78
+
+
+def r_vir_estimate(log_mstar):
+    if not np.isfinite(log_mstar):
+        return R_VIR_MW
+    return R_VIR_MW * 10**((log_mstar - LOG_MSTAR_MW) / 6.)
+
+
+## virial mass inside R_vir for an overdensity of 100 x rho_crit (h = 0.7); 300 kpc -> 1.5e12 Msun
+RHO_CRIT = 136.  # Msun / kpc^3
+G_KPC = const.G.to(u.kpc * u.km**2 / u.s**2 / u.Msun).value
+
+
+def v_esc_point(r_kpc, r_vir):
+    m_vir = 4. / 3. * np.pi * 100. * RHO_CRIT * r_vir**3
+    return np.sqrt(2. * G_KPC * m_vir / r_kpc)
+
+
+def table_class(t):
+    t = str(t)
+    if t.startswith('dwarf'):
+        return 'dwarf'
+    if t.startswith('gc'):
+        return 'cluster'
+    return t  # candidate, misc
+
+
+class_style = {'dwarf': dict(marker='o', c='tab:blue', label=r'${\rm Dwarf}$', ms=8),
+               'cluster': dict(marker='s', c='tab:brown', label=r'${\rm Star~cluster}$', ms=6),
+               'misc': dict(marker='*', c='k', label=r'${\rm Host/misc}$', ms=14),
+               'candidate': dict(marker='X', c='tab:gray', label=r'${\rm Candidate/FP}$', ms=7)}
+
+host_counts = Counter(_s(h) for h in comb_all['host'] if _s(h))
+key_row = {_s(k): i for i, k in enumerate(comb_all['key'])}
+flags = []
+
+with PdfPages(lvdb_path + 'paper_examples/host_kinematics.pdf') as pdf_host:
+    for host, n_sat in host_counts.most_common():
+        sats = comb_all[[_s(h) == host for h in comb_all['host']]]
+        hrow = comb_all[key_row[host]] if host in key_row else None
+        hname = host if hrow is None else _s(hrow['name'])
+        classes = np.array([table_class(t) for t in sats['table']])
+        vlos_err = np.nan_to_num((_f(sats['vlos_systemic_em']) + _f(sats['vlos_systemic_ep'])) / 2.)
+
+        fig, ax = plt.subplots(1, 2, figsize=(15, 6.5))
+        host_v_note = ''
+
+        if host == 'mw':
+            ## the MW: Galactocentric distance and v_GSR, and an all-sky map (Galactic)
+            r_vir = R_VIR_MW
+            x, v = _f(sats['distance_gc']), _f(sats['velocity_gsr'])
+            rad = np.logspace(-1, np.log10(2e3), 300)
+            ax[0].plot(rad, vesc(MWPotential2014, rad / 8.) * 220., c='k', label=r'$v_{\rm esc}~{\rm MWPotential2014}$')
+            ax[0].plot(rad, -vesc(MWPotential2014, rad / 8.) * 220., c='k')
+            ax[0].set_xlabel(r'$d_{\rm GC}~({\rm kpc})$')
+            ax[0].set_ylabel(r'$v_{\rm GSR}~({\rm km~s^{-1}})$')
+            v_esc_here = vesc(MWPotential2014, np.clip(x, 0.1, None) / 8.) * 220.
+            ax[1].remove()
+            ax_sky = fig.add_subplot(1, 2, 2, projection='mollweide')
+            c = coord.SkyCoord(ra=_f(sats['ra']) * u.deg, dec=_f(sats['dec']) * u.deg).galactic
+            lon, lat = c.l.wrap_at(180 * u.deg).rad, c.b.rad
+            for cl, st in class_style.items():
+                sel = classes == cl
+                if np.any(sel):
+                    ax_sky.plot(-lon[sel], lat[sel], ls='none', marker=st['marker'], c=st['c'], mec='k', mew=.5, ms=st['ms'] * .7)
+            ax_sky.set_xticklabels([])
+            ax_sky.grid(ls=':')
+            ax_sky.set_title(r'${\rm Galactic~coordinates}~(l~{\rm increasing~to~the~left})$', fontsize=13)
+            r_proj = x
+            dist_offset = np.full(len(sats), np.nan)
+        else:
+            ra0, dec0, d0 = float(hrow['ra']), float(hrow['dec']), float(hrow['distance'])
+            r_vir = r_vir_estimate(_f([hrow['mass_stellar']])[0])
+            v_host = _f([hrow['velocity_gsr']])[0]
+            a0, de0 = np.radians(ra0), np.radians(dec0)
+            a, de = np.radians(_f(sats['ra'])), np.radians(_f(sats['dec']))
+            cos_t = np.sin(de0) * np.sin(de) + np.cos(de0) * np.cos(de) * np.cos(a - a0)
+            ## orthographic projection in kpc at the host distance: |(x, y)| = d_host sin(theta) = R_proj
+            xi = d0 * np.cos(de) * np.sin(a - a0)
+            eta = d0 * (np.cos(de0) * np.sin(de) - np.sin(de0) * np.cos(de) * np.cos(a - a0))
+            r_proj = np.hypot(xi, eta)
+            ## line-of-sight velocity relative to the host; the host velocity is projected onto each line of sight
+            v_sat = _f(sats['velocity_gsr'])
+            if not np.isfinite(v_host):
+                ## no host velocity in the LVDB: use the median v_GSR of its members with velocities
+                ## (candidates/false positives excluded) so the velocities are still relative to the host
+                ok_v = np.isfinite(v_sat) & (classes != 'candidate')
+                if np.any(ok_v):
+                    v_host = float(np.median(v_sat[ok_v]))
+                    host_v_note = r',~v_{\rm host}={\rm median~of~%d~members}~(%.1f~{\rm km~s^{-1}})' % (ok_v.sum(), v_host)
+                    flags.append('%s\t%s\tno_host_velocity\tmedian v_GSR of %d members (%.1f km/s) used as the host velocity' % (
+                        host, host, ok_v.sum(), v_host))
+            if np.isfinite(v_host):
+                v = v_sat - v_host * cos_t
+                ylab = r'$v_{\rm GSR}-v_{\rm GSR,host}\cos\theta~({\rm km~s^{-1}})$'
+            else:
+                v = v_sat
+                ylab = r'$v_{\rm GSR}~({\rm km~s^{-1}})~({\rm no~host~or~member~velocity})$'
+            dist_offset = _f(sats['distance']) - d0
+            x = r_proj
+            rad = np.logspace(np.log10(max(np.nanmin(r_proj[r_proj > 0]) / 3., 1e-3)) if np.any(r_proj > 0) else -2,
+                              np.log10(3 * max(r_vir, np.nanmax(r_proj))), 300)
+            ax[0].plot(rad, v_esc_point(rad, r_vir), c='k', label=r'$v_{\rm esc},~{\rm point~mass}~M_{\rm vir}(R_{\rm vir})$')
+            ax[0].plot(rad, -v_esc_point(rad, r_vir), c='k')
+            ax[0].set_xlabel(r'$R_{\rm proj}~({\rm kpc})$')
+            ax[0].set_ylabel(ylab)
+            v_esc_here = v_esc_point(np.clip(r_proj, 1e-3, None), r_vir)
+
+            ## tangent plane: colour = line-of-sight distance offset from the host
+            a1 = ax[1]
+            lim_data = 1.15 * np.nanmax(np.abs(np.concatenate([xi, eta]))) if len(sats) else 1.
+            lim = max(lim_data, 0.05 * r_vir)
+            a1.add_patch(plt.Circle((0, 0), r_vir, fill=False, ls='--', color='tab:red', lw=1.5, label=r'$R_{\rm vir}\approx%.0f~{\rm kpc}$' % r_vir))
+            if r_vir > d0:
+                a1.add_patch(plt.Circle((0, 0), d0, fill=False, ls=':', color='k', lw=1, label=r'$90^\circ~{\rm from~host}$'))
+            cb = None
+            norm = mp.colors.TwoSlopeNorm(vcenter=0., vmin=-max(r_vir, 1.), vmax=max(r_vir, 1.))
+            for cl, st in class_style.items():
+                sel = classes == cl
+                if not np.any(sel):
+                    continue
+                front = sel & (cos_t >= 0)
+                cb = a1.scatter(xi[front], eta[front], c=np.nan_to_num(dist_offset[front]), cmap='bwr', norm=norm, marker=st['marker'],
+                                s=st['ms']**2 * 1.3, ec='k', lw=.5, zorder=5, label=st['label'])
+                back = sel & (cos_t < 0)  # more than 90 deg from the host (overlaps the front in this projection)
+                if np.any(back):
+                    a1.scatter(xi[back], eta[back], facecolors='none', edgecolors='grey', marker=st['marker'], s=st['ms']**2, zorder=4)
+            a1.plot(0, 0, '+', c='k', ms=15, mew=2, zorder=6)
+            if cb is not None:
+                plt.colorbar(cb, ax=a1, pad=0.02, extend='both', label=r'$d-d_{\rm host}~({\rm kpc})$')
+            a1.set_xlim(lim, -lim)
+            a1.set_ylim(-lim, lim)
+            a1.set_aspect('equal')
+            a1.set_xlabel(r'$X~({\rm kpc,~east})$')
+            a1.set_ylabel(r'$Y~({\rm kpc,~north})$')
+            a1.legend(loc=3, fontsize=9)
+
+        ## velocity panel
+        a0_ = ax[0]
+        for cl, st in class_style.items():
+            sel = (classes == cl) & np.isfinite(v) & np.isfinite(x)
+            if np.any(sel):
+                a0_.errorbar(x[sel], v[sel], yerr=vlos_err[sel], fmt=st['marker'], c=st['c'], mec='k', mew=.5, ms=st['ms'], ecolor='grey',
+                             elinewidth=.8, label=st['label'] + r'$~(%d)$' % sel.sum())
+        a0_.axvline(r_vir, c='tab:red', ls='--', lw=1.5)
+        a0_.axhline(0, c='k', ls=':')
+        a0_.set_xscale('log')
+        a0_.xaxis.set_minor_formatter(mp.ticker.NullFormatter())
+        good_x = x[np.isfinite(x) & (x > 0)]
+        if good_x.size:
+            a0_.set_xlim(good_x.min() / 2., 2. * max(r_vir, good_x.max()))
+        vmax = np.nanmax(np.abs(v)) if np.any(np.isfinite(v)) else 100.
+        a0_.set_ylim(-1.2 * max(vmax, 100.), 1.2 * max(vmax, 100.))
+
+        ## flags (not for candidates / false positives)
+        ## without a host velocity v is not relative to the host, so no velocity flag
+        bad_v = np.isfinite(v) & (np.abs(v) > v_esc_here) & (host == 'mw' or np.isfinite(v_host))
+        bad_r = np.isfinite(r_proj) & (r_proj > r_vir)
+        d_err = np.nan_to_num((_f(sats['distance_em']) + _f(sats['distance_ep'])) / 2.)
+        bad_d = np.isfinite(dist_offset) & (np.abs(dist_offset) > np.maximum(r_vir, 3. * d_err))
+        texts = []
+        for k in range(len(sats)):
+            why = [w for w, b in [('v>v_esc', bad_v[k]), ('R_proj>R_vir', bad_r[k]), ('|d-d_host|>max(R_vir,3sig)', bad_d[k])] if b]
+            if not why or classes[k] == 'candidate':
+                continue
+            flags.append('%s\t%s\t%s\tR_proj=%.1f kpc\tv_rel=%s\td-d_host=%s\tR_vir=%.0f' % (
+                host, _s(sats['key'][k]), ','.join(why), r_proj[k],
+                '%.1f' % v[k] if np.isfinite(v[k]) else '--', '%.1f' % dist_offset[k] if np.isfinite(dist_offset[k]) else '--', r_vir))
+            if np.isfinite(v[k]) and np.isfinite(x[k]):
+                texts.append(a0_.text(x[k], v[k], r'${\rm ' + _s(sats['name'][k]).replace(' ', '~').replace('_', r'\_').replace('&', r'\&') + '}$',
+                                      fontsize=9, color='tab:red'))
+        if texts:
+            adjust_text(texts, ax=a0_, arrowprops=dict(arrowstyle='-', color='grey', lw=.5))
+        a0_.legend(loc=3, fontsize=9)
+        n_v = int(np.sum(np.isfinite(v)))
+        fig.suptitle(r'${\rm %s}~(%s):~N=%d,~N_{v}=%d,~R_{\rm vir}\approx%.0f~{\rm kpc}%s$' % (
+            hname.replace(' ', '~').replace('_', r'\_').replace('&', r'\&'), host.replace('_', r'\_'), n_sat, n_v, r_vir, host_v_note), fontsize=16)
+        plt.tight_layout()
+        pdf_host.savefig()
+        plt.close()
+
+with open(lvdb_path + 'paper_examples/host_kinematics_flags.txt', 'w') as fh:
+    fh.write('# host\tkey\tflag\tR_proj\tv_rel\td-d_host\tR_vir (from scripts/create_summary_plots.py)\n')
+    fh.write('\n'.join(flags) + '\n')
+print("host kinematics plots finished:", len(host_counts), "hosts,", len(flags), "flagged systems (paper_examples/host_kinematics_flags.txt)")

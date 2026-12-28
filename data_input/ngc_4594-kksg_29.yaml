@@ -31,11 +31,6 @@ distance:
 m_v:
   apparent_magnitude_v: 15.22
   ref_m_v: Crosby2024MNRAS.527.9118C
-velocity:
-  vlos_systemic: 756
-  vlos_systemic_em: 2
-  vlos_systemic_ep: 2
-  ref_vlos: Huchtmeier2009A&A...506..677H
 flux_HI:
   flux_HI: 0.731
   vlos_systemic_HI: 756

@@ -14,6 +14,8 @@ name_discovery:
   name_lvg: KKH12
   ref_discovery:
   - Karachentsev2001A&A...366..428K
+notes:
+- The HI systemic velocity is from \citet{Begum2008MNRAS.386.1667B}; the HI flux is from \citet{Karachentsev2013AJ....145..101K}.
 distance:
   distance_modulus: 28.73
   ref_distance: Karachentsev2013AJ....145..101K
@@ -22,11 +24,9 @@ m_v:
   apparent_magnitude_v: 14.05
   apparent_magnitude_b: 14.36
   ref_m_v: Karachentsev2013AJ....145..101K
-velocity:
-  vlos_systemic: 70
-  vlos_systemic_em: 1.7
-  vlos_systemic_ep: 1.7
-  ref_vlos: Begum2008MNRAS.386.1667B
 flux_HI:
   flux_HI: 8.1
+  vlos_systemic_HI: 70
+  vlos_systemic_HI_em: 1.7
+  vlos_systemic_HI_ep: 1.7
   ref_flux_HI: Karachentsev2013AJ....145..101K

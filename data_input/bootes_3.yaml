@@ -69,11 +69,11 @@ structure:
   rhalf: 40.6
   rhalf_em: 3.8
   rhalf_ep: 4.2
-velocity:
-  vlos_systemic: 191.22
-  vlos_systemic_em: 0.80
-  vlos_systemic_ep: 0.64
+stellar_kinematics:
+  vlos_stellar: 191.22
+  vlos_stellar_em: 0.80
+  vlos_stellar_ep: 0.64
   vlos_sigma: 1.69
   vlos_sigma_em: 0.85
   vlos_sigma_ep: 1.03
-  ref_vlos: Li2026arXiv260707803L
+  ref_stellar_kinematics: Li2026arXiv260707803L

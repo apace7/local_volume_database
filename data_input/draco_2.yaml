@@ -73,12 +73,12 @@ structure:
   rhalf: 3.0
   rhalf_em: 0.5
   rhalf_ep: 0.7
-velocity:
-  vlos_systemic: -342.4
-  vlos_systemic_em: 0.7
-  vlos_systemic_ep: 0.7
+stellar_kinematics:
+  vlos_stellar: -342.4
+  vlos_stellar_em: 0.7
+  vlos_stellar_ep: 0.7
   vlos_sigma_ul: 2.6
-  ref_vlos: Cerny2026arXiv260217652C
+  ref_stellar_kinematics: Cerny2026arXiv260217652C
 star_formation_history:
   tau_50: 13.42
   tau_50_em: 2.65

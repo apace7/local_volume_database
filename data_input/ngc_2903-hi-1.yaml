@@ -33,16 +33,11 @@ distance:
   distance_modulus_ep: 0.25
   ref_distance: Carlsten2022ApJ...933...47C
   distance_measurement_method: sbf
-velocity:
-  vlos_systemic: 582
-  vlos_systemic_em: 4
-  vlos_systemic_ep: 4
-  ref_vlos: Irwin2009ApJ...692.1447I
 flux_HI:
   flux_HI: 0.14
   flux_HI_em: 0.02
   flux_HI_ep: 0.02
   vlos_systemic_HI: 582
   vlos_systemic_HI_em: 4
-  vlos_systemic_HI_ep: 40
+  vlos_systemic_HI_ep: 4
   ref_flux_HI: Irwin2009ApJ...692.1447I

@@ -74,14 +74,14 @@ structure_king:
   rking: 8.9
   rking_em: 2.5
   rking_ep: 2.5
-velocity:
-  vlos_systemic: 148.8
-  vlos_systemic_em: 2.3
-  vlos_systemic_ep: 2.3
+stellar_kinematics:
+  vlos_stellar: 148.8
+  vlos_stellar_em: 2.3
+  vlos_stellar_ep: 2.3
   vlos_sigma: 5.96
   vlos_sigma_em: 1.81
   vlos_sigma_ep: 2.78
-  ref_vlos: Geha2026ApJ...999..140G
+  ref_stellar_kinematics: Geha2026ApJ...999..140G
 star_formation_history:
   tau_50: 13.47
   tau_50_em: 0.70

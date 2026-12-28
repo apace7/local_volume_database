@@ -15,6 +15,7 @@ distance:
   ref_distance: Karachentsev2013AJ....145..101K
 flux_HI:
   flux_HI: 0.67
+  vlos_systemic_HI: 288.0
   ref_flux_HI: Karachentsev2013AJ....145..101K
 m_v:
   apparent_magnitude_v: 19.49
@@ -23,6 +24,4 @@ structure:
   ellipticity: 0.78
   ref_structure: Karachentsev2013AJ....145..101K
   rhalf: 0.12
-velocity:
-  ref_vlos: Karachentsev2013AJ....145..101K
-  vlos_systemic: 288.0
+

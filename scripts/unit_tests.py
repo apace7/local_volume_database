@@ -43,7 +43,7 @@ def ra_dec_values():
 
 def check_references():
     print('checking references')
-    ref_keys = ['ref_structure', 'ref_age', 'ref_distance', 'ref_m_v', 'ref_vlos', 'ref_proper_motion', 'ref_metallicity_spectroscopic', 'ref_structure_king', 'ref_structure_sersic', 'ref_metallicity_isochrone', 'ref_flux_HI', 'ref_metallicity_photometric','ref_structure_exponential','ref_structure_plummer','ref_structure_eff','ref_star_formation_history']
+    ref_keys = ['ref_structure', 'ref_age', 'ref_distance', 'ref_m_v', 'ref_stellar_kinematics', 'ref_vlos_systemic', 'ref_proper_motion', 'ref_metallicity_spectroscopic', 'ref_structure_king', 'ref_structure_sersic', 'ref_metallicity_isochrone', 'ref_flux_HI', 'ref_HI_kinematics', 'ref_metallicity_photometric','ref_structure_exponential','ref_structure_plummer','ref_structure_eff','ref_star_formation_history']
 
     all_reference = np.array([])
     for i in ref_keys:

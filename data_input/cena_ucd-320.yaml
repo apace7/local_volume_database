@@ -35,12 +35,12 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_em: 0.14
   metallicity_spectroscopic_ep: 0.14
   ref_metallicity_spectroscopic: Beasley2008MNRAS.386.1443B
-velocity:
-  vlos_systemic: 505.5
-  vlos_systemic_em: 5
-  vlos_systemic_ep: 5
+stellar_kinematics:
+  vlos_stellar: 505.5
+  vlos_stellar_em: 5
+  vlos_stellar_ep: 5
   vlos_sigma: 32.18
   vlos_sigma_em: 0.77
   vlos_sigma_ep: 0.77
   vlos_rotation: 6.68
-  ref_vlos: Voggel2018ApJ...858...20V
+  ref_stellar_kinematics: Voggel2018ApJ...858...20V

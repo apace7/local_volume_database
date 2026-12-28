@@ -19,8 +19,8 @@ m_v:
   apparent_magnitude_v: 17.12
   mean_ebv: 0.060
   ref_m_v: Galleti2004A&A...416..917G
-velocity:
-  vlos_systemic: -341
-  vlos_systemic_em: 24
-  vlos_systemic_ep: 24
-  ref_vlos: Barmby2000AJ....119..727B
+stellar_kinematics:
+  vlos_stellar: -341
+  vlos_stellar_em: 24
+  vlos_stellar_ep: 24
+  ref_stellar_kinematics: Barmby2000AJ....119..727B

@@ -16,6 +16,7 @@ name_discovery:
   type: dIrr/dSph
 notes:
 - NGC 55 sub-group, forming "bridge" to Sculptor? \citep{McConnachie2012AJ....144....4M}.
+- The HI systemic velocity is from \citet{Bouchard2005AJ....130.2058B}; the HI flux is from \citet{Putman2021ApJ...913...53P}.
 distance:
   distance_modulus: 26.42
   distance_modulus_em: 0.04
@@ -25,6 +26,9 @@ flux_HI:
   flux_HI: 0.84
   flux_HI_em: 0.03
   flux_HI_ep: 0.03
+  vlos_systemic_HI: 158.9
+  vlos_systemic_HI_em: 1.9
+  vlos_systemic_HI_ep: 1.9
   ref_flux_HI: Putman2021ApJ...913...53P
 m_v:
   apparent_magnitude_v: 14.28
@@ -41,11 +45,6 @@ structure:
   ellipticity_em: 0.02
   ellipticity_ep: 0.02
   ref_structure: Carlsten2021ApJ...922..267C
-velocity:
-  ref_vlos: Bouchard2005AJ....130.2058B
-  vlos_systemic: 158.9
-  vlos_systemic_em: 1.9
-  vlos_systemic_ep: 1.9
 metallicity_isochrone:
   metallicity_isochrone: -1.93
   metallicity_isochrone_em: 0.2

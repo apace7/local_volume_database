@@ -49,11 +49,11 @@ metallicity_spectroscopic:
 #   position_angle_em: 0
 #   position_angle_ep: 0
 #   ref_structure_sersic: Muller2017A&A...597A...7M
-velocity:
-  vlos_systemic: 550.0
-  vlos_systemic_em: 23.7
-  vlos_systemic_ep: 23.7
-  ref_vlos: Muller2021A&A...645A..92M
+stellar_kinematics:
+  vlos_stellar: 550.0
+  vlos_stellar_em: 23.7
+  vlos_stellar_ep: 23.7
+  ref_stellar_kinematics: Muller2021A&A...645A..92M
 age:
   age: 5.8
   age_em: 0.5

@@ -14,6 +14,8 @@ name_discovery:
   - MAPS1236+33
   - WSRT-CVN13
   name_lvg: MAPS1236+33
+notes:
+- The HI systemic velocity is from \citet{Kovac2009MNRAS.400..743K}; the HI flux is from \citet{Karachentsev2013AJ....145..101K}.
 structure:
   rhalf: 11.80
   rhalf_em: 0.68
@@ -29,11 +31,9 @@ m_v:
   apparent_magnitude_v_em: 0.10
   apparent_magnitude_v_ep: 0.10
   ref_m_v: Carlsten2022ApJ...933...47C
-velocity:
-  vlos_systemic: 525.8
-  vlos_systemic_em: 17
-  vlos_systemic_ep: 17
-  ref_vlos: Kovac2009MNRAS.400..743K
 flux_HI:
   flux_HI: 0.92
+  vlos_systemic_HI: 525.8
+  vlos_systemic_HI_em: 17
+  vlos_systemic_HI_ep: 17
   ref_flux_HI: Karachentsev2013AJ....145..101K

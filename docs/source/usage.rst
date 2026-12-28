@@ -90,7 +90,7 @@ Columns:
 * position_angle: N->E [degree] 
 * distance_modulus [mag]
 * apparent_magnitude_v: apparent magnitude in V-band. Corrected for extinction. 
-* vlos_systemic: heliocentric velocity of system [km/s]
+* vlos_stellar: stellar heliocentric systemic velocity, from the `stellar_kinematics` YAML collection [km/s]
 * vlos_sigma: velocity dispersion in line-of-sight [km/s]
 * metallicity_spectroscopic: spectroscopic metallicity [dex]
 * metallicity_spectroscopic_sigma: spectroscopic metallicity dispersion [dex]
@@ -101,7 +101,7 @@ Columns:
 * age: age of system [Gyr] 
 * metallicity_isochrone: metallicity from isochrone or cmd fitting 
 * flux_HI: flux in HI [Jy km s^−1]
-* ref_ + x : reference columns such as ref_structure, ref_distance, ref_m_v, ref_vlos, ref_proper_motion.  All reference columns have the same format: author last name + ADS bibcode. 
+* ref_ + x : reference columns such as ref_structure, ref_distance, ref_m_v, ref_stellar_kinematics, ref_proper_motion.  All reference columns have the same format: author last name + ADS bibcode. 
 
 Value-Added Columns:
 
@@ -121,13 +121,16 @@ Value-Added Columns:
 * mass_HI: log10 HI mass computed from flux_HI and distance [log10 Msun] 
 * metallicity: union of spectroscopic, photometric, and isochrone, spectroscopic preferred over photometric metallicity, and photometric over isochrone [dex]
 * metallicity_type: lists whether `metallicity` column is photometric, isochrone or spectroscopic. 
-* velocity_gsr: Velocity in Galactic standard of rest frame [km/s]
-* velocity_lg: Velocity of system relative to the Local Group centroid [km/s]
+* vlos_systemic: best heliocentric systemic velocity: the measurement with the smallest error (mean of em and ep) among vlos_stellar, vlos_systemic_HI, and vlos_systemic_gc. Measurements without errors are only used when no other measurement is available [km/s]
+* vlos_source: source of `vlos_systemic`: stellar, HI, or globular_clusters
+* ref_vlos_systemic: reference for `vlos_systemic` (ref_stellar_kinematics, ref_flux_HI, or ref_globular_cluster_kinematics)
+* velocity_gsr: Velocity in Galactic standard of rest frame, computed from vlos_systemic [km/s]
+* velocity_lg: Velocity of system relative to the Local Group centroid, computed from vlos_systemic [km/s]
 * mass_dynamical_wolf: Dynamical mass within 3D half-light radius using the dynamical mass estimator in `Wolf et al. 2010 <https://ui.adsabs.harvard.edu/abs/2010MNRAS.406.1220W/abstract>`_ [log10 Msun]. This column has errors and upper limit columns (em, ep, ul) using the errors from the half-light radius (rhalf), ellipticity, distance, and velocity dispersion (monte carlo errors). 
 * rhalf_physical: projected (2D) half-light radius in physical units --  rhalf * distance  [parsec]. Includes monte carlo errors (distance and rhalf errors).
 * rhalf_sph_physical: projected (2D) azimuthally-averaged half-light radius (geometric mean); rhalf * distance * sqrt(1-ellipticity) in [parsec]. Includes monte carlo errors (distance, ellipticity, and rhalf errors).
 * surface_brightness_rhalf: average surface brightness within azimuthally-averaged half-light radius [mag arcsec^-2]
-* ref_ + x : reference columns such as ref_structure, ref_distance, ref_m_v, ref_vlos, ref_proper_motion.  All reference columns have the same format: author last name + ADS bibcode. 
+* ref_ + x : reference columns such as ref_structure, ref_distance, ref_m_v, ref_stellar_kinematics, ref_proper_motion.  All reference columns have the same format: author last name + ADS bibcode. 
 
 Many columns also have associated error columns. These follow the format of name + _em, + _ep + _ul (e.g., rhalf_em). 
 
@@ -270,9 +273,9 @@ Most keys are single entries, and several keys are lists (especially other_name,
 
   * **ref_m_v** -- Reference.
 
-* **velocity** -- YAML collection. stellar velocity/kinematics
+* **stellar_kinematics** -- YAML collection. stellar velocity/kinematics (previously named **velocity**; a YAML file with a **velocity** collection now stops combine_table_general.py with an error)
 
-  * **vlos_systemic** -- systemic heliocentric velocity of the system. Stellar velocities are preferred but some distant systems only have HI velocities. [km/s]
+  * **vlos_stellar** -- systemic heliocentric velocity of the system from stars or other optical spectroscopy (previously named **vlos_systemic**). HI velocities belong in the **flux_HI** collection (vlos_systemic_HI) and globular cluster velocities in the **globular_cluster_kinematics** collection (vlos_systemic_gc). [km/s]
   
   * **vlos_sigma** -- stellar velocity dispersion. [km/s]. Sometimes called the global velocity dispersion.
 
@@ -280,7 +283,15 @@ Most keys are single entries, and several keys are lists (especially other_name,
   
   * **vlos_rotation**-- stellar rotation [km/s]. 
 
-  * **ref_vlos** -- reference
+  * **ref_stellar_kinematics** -- reference (previously named **ref_vlos**)
+
+* **globular_cluster_kinematics** -- YAML collection. kinematics measured from the globular clusters (or nuclear star cluster) of a galaxy
+
+  * **vlos_systemic_gc** -- systemic heliocentric velocity from globular clusters [km/s]
+
+  * **gc_sigma** -- velocity dispersion of the globular cluster system [km/s]
+
+  * **ref_globular_cluster_kinematics** -- reference
 
 * **proper_motion** -- YAML collection
   

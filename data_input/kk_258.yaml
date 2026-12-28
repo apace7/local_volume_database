@@ -28,8 +28,8 @@ structure:
   ellipticity: 0.5
   ref_structure: Karachentsev2004AJ....127.2031K
   rhalf: 1.6
-velocity:
-  ref_vlos: Karachentsev2014MNRAS.443.1281K
-  vlos_systemic: 92.0
-  vlos_systemic_em: 5.0
-  vlos_systemic_ep: 5.0
+stellar_kinematics:
+  ref_stellar_kinematics: Karachentsev2014MNRAS.443.1281K
+  vlos_stellar: 92.0
+  vlos_stellar_em: 5.0
+  vlos_stellar_ep: 5.0

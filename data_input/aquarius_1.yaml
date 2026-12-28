@@ -61,14 +61,14 @@ structure_sersic:
   rad_sersic_em: 0.06
   rad_sersic_ep: 0.06
   ref_structure_sersic: Higgs2021MNRAS.503..176H
-velocity:
-  ref_vlos: Kirby2017ApJ...834....9K
+stellar_kinematics:
+  ref_stellar_kinematics: Kirby2017ApJ...834....9K
   vlos_sigma: 7.8
   vlos_sigma_em: 1.1
   vlos_sigma_ep: 1.8
-  vlos_systemic: -141.8
-  vlos_systemic_em: 2.0
-  vlos_systemic_ep: 1.8
+  vlos_stellar: -141.8
+  vlos_stellar_em: 2.0
+  vlos_stellar_ep: 1.8
 proper_motion:
   pmra: -0.0179
   pmra_em: 0.0123

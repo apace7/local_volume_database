@@ -52,11 +52,11 @@ structure:
   rhalf: 3.21
   rhalf_em: 0.06
   rhalf_ep: 0.06
-velocity:
-  vlos_systemic: -57.7
-  vlos_systemic_em: 0.6
-  vlos_systemic_ep: 0.6
+stellar_kinematics:
+  vlos_stellar: -57.7
+  vlos_stellar_em: 0.6
+  vlos_stellar_ep: 0.6
   vlos_sigma: 3.21
   vlos_sigma_em: 0.69
   vlos_sigma_ep: 0.71
-  ref_vlos: Geha2026ApJ...999..140G
+  ref_stellar_kinematics: Geha2026ApJ...999..140G

@@ -35,9 +35,9 @@ distance:
   distance_modulus_ep: 0.23
   ref_distance: Tully2009AJ....138..323T
   distance_measurement_method: trgb
-velocity:
-  vlos_systemic: 412
-  ref_vlos: Karachentsev2013AJ....145..101K
+stellar_kinematics:
+  vlos_stellar: 412
+  ref_stellar_kinematics: Karachentsev2013AJ....145..101K
 flux_HI:
   flux_HI: 4.83
   ref_flux_HI: Karachentsev2013AJ....145..101K

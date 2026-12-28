@@ -35,8 +35,8 @@ distance:
   distance_modulus_ep: 0.16
   distance_measurement_method: sbf
   ref_distance: Carlsten2022ApJ...933...47C
-velocity:
-  vlos_systemic: 460
-  vlos_systemic_em: 5
-  vlos_systemic_ep: 5
-  ref_vlos: Huchtmeier2009A&A...506..677H
+flux_HI:
+  vlos_systemic_HI: 460
+  vlos_systemic_HI_em: 5
+  vlos_systemic_HI_ep: 5
+  ref_flux_HI: Huchtmeier2009A&A...506..677H

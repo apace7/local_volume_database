@@ -30,11 +30,11 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_em: 0.05
   metallicity_spectroscopic_ep: 0.05
   ref_metallicity_spectroscopic: Goudfrooij2006MNRAS.369..697G
-velocity:
-  vlos_systemic: 280.6 # [km/s]
-  vlos_systemic_em: 2.3
-  vlos_systemic_ep: 2.3
-  ref_vlos: Goudfrooij2006MNRAS.369..697G
+stellar_kinematics:
+  vlos_stellar: 280.6 # [km/s]
+  vlos_stellar_em: 2.3
+  vlos_stellar_ep: 2.3
+  ref_stellar_kinematics: Goudfrooij2006MNRAS.369..697G
 age:
   age: 17.8 ## [Gyr]
   ref_age: Olsen1998MNRAS.300..665O

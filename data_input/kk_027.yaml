@@ -15,6 +15,8 @@ name_discovery:
   name_lvg: KK27
   ref_discovery:
   - Karachentseva1998A&AS..127..409K
+notes:
+- The systemic velocity is a catalog value from the Updated Nearby Galaxy Catalog \citep{Karachentsev2013AJ....145..101K}; it is likely an HI velocity as the galaxy is detected in HI.
 distance:
   distance_modulus: 28.13
   distance_modulus_em: 0.05
@@ -25,9 +27,7 @@ m_v:
   apparent_magnitude_v: 15.86
   apparent_magnitude_b: 16.17
   ref_m_v: Karachentsev2013AJ....145..101K
-velocity:
-  vlos_systemic: 533
-  ref_vlos: Karachentsev2013AJ....145..101K
 flux_HI:
   flux_HI: 0.2
+  vlos_systemic_HI: 533
   ref_flux_HI: Karachentsev2013AJ....145..101K

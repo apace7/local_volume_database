@@ -60,14 +60,14 @@ structure_sersic:
   rad_sersic_em: 0.07
   rad_sersic_ep: 0.07
   ref_structure_sersic: Rhode2023AJ....166..180R
-velocity:
-  ref_vlos: Martin2014ApJ...793L..14M
+stellar_kinematics:
+  ref_stellar_kinematics: Martin2014ApJ...793L..14M
   vlos_sigma: 4.2
   vlos_sigma_em: 4.2
   vlos_sigma_ep: 3.6
-  vlos_systemic: -326.0
-  vlos_systemic_em: 3.0
-  vlos_systemic_ep: 3.0
+  vlos_stellar: -326.0
+  vlos_stellar_em: 3.0
+  vlos_stellar_ep: 3.0
 star_formation_history:
   tau_50: 9.3
   tau_50_em: 0.4

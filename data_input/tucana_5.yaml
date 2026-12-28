@@ -69,14 +69,14 @@ structure:
   rhalf: 2.1
   rhalf_em: 0.4
   rhalf_ep: 0.6
-velocity:
-  ref_vlos: Hansen2024ApJ...968...21H
+stellar_kinematics:
+  ref_stellar_kinematics: Hansen2024ApJ...968...21H
   vlos_sigma: 1.2
   vlos_sigma_em: 0.6
   vlos_sigma_ep: 0.9
-  vlos_systemic: -34.7
-  vlos_systemic_em: 0.8
-  vlos_systemic_ep: 0.9
+  vlos_stellar: -34.7
+  vlos_stellar_em: 0.8
+  vlos_stellar_ep: 0.9
 star_formation_history:
   tau_50: 12.04
   tau_50_em: 0.48

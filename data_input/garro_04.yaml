@@ -45,14 +45,14 @@ structure_king:
   rking: 10
   spatial_units: arcmin
   ref_structure_king: Garro2026A&A...715A.120G
-velocity:
-  vlos_systemic: 28.3
-  vlos_systemic_em: 0.7
-  vlos_systemic_ep: 0.7
+stellar_kinematics:
+  vlos_stellar: 28.3
+  vlos_stellar_em: 0.7
+  vlos_stellar_ep: 0.7
   vlos_sigma: 2.69
   vlos_sigma_em: 0.48
   vlos_sigma_ep: 0.48
-  ref_vlos: Garro2026A&A...715A.120G
+  ref_stellar_kinematics: Garro2026A&A...715A.120G
 metallicity_spectroscopic:
   metallicity_spectroscopic: -0.52
   metallicity_spectroscopic_em: 0.2

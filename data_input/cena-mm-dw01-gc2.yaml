@@ -35,8 +35,8 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_em: 0.35
   metallicity_spectroscopic_ep: 0.35
   ref_metallicity_spectroscopic: Dumont2022ApJ...929..147D
-velocity:
-  vlos_systemic: 259.6
-  vlos_systemic_em: 5.9
-  vlos_systemic_ep: 5.9
-  ref_vlos: Dumont2022ApJ...929..147D
+stellar_kinematics:
+  vlos_stellar: 259.6
+  vlos_stellar_em: 5.9
+  vlos_stellar_ep: 5.9
+  ref_stellar_kinematics: Dumont2022ApJ...929..147D

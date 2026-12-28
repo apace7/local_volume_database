@@ -44,14 +44,14 @@ structure:
   rhalf: 2.7
   rhalf_em: 0.2
   rhalf_ep: 0.4
-velocity:
-  ref_vlos: Charles2023MNRAS.521.3527C
+stellar_kinematics:
+  ref_stellar_kinematics: Charles2023MNRAS.521.3527C
   vlos_sigma: 3.7
   vlos_sigma_em: 1.1
   vlos_sigma_ep: 1.2
-  vlos_systemic: -107.7
-  vlos_systemic_em: 1.0
-  vlos_systemic_ep: 1.0
+  vlos_stellar: -107.7
+  vlos_stellar_em: 1.0
+  vlos_stellar_ep: 1.0
 star_formation_history:
   tau_50: 12.8
   tau_50_em: 1.2

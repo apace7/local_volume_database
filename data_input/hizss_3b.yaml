@@ -7,6 +7,9 @@ flux_HI:
   flux_HI: 3.93
   flux_HI_em: 0.45
   flux_HI_ep: 0.45
+  vlos_systemic_HI: 322.6
+  vlos_systemic_HI_em: 1.4
+  vlos_systemic_HI_ep: 1.4
   ref_flux_HI: Putman2021ApJ...913...53P
 key: hizss_3b
 location:
@@ -24,9 +27,5 @@ name_discovery:
   type: (d)Irr?
 notes:
 - Zone of obscuration. Binary with HIZSS 3A? \citep{McConnachie2012AJ....144....4M}
+- The HI systemic velocity is from \citet{Begum2005MNRAS.359L..53B}, compiled by \citet{McConnachie2012AJ....144....4M}.
 table: dwarf_local_field
-velocity:
-  ref_vlos: McConnachie2012AJ....144....4M
-  vlos_systemic: 322.6
-  vlos_systemic_em: 1.4
-  vlos_systemic_ep: 1.4

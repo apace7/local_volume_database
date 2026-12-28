@@ -66,12 +66,12 @@ structure:
   rhalf: 5.1
   rhalf_em: 1.2
   rhalf_ep: 1.2
-velocity:
-  ref_vlos: Simon2017ApJ...838...11S
+stellar_kinematics:
+  ref_stellar_kinematics: Simon2017ApJ...838...11S
   vlos_sigma_ul: 1.5
-  vlos_systemic: -102.3
-  vlos_systemic_em: 0.4
-  vlos_systemic_ep: 0.4
+  vlos_stellar: -102.3
+  vlos_stellar_em: 0.4
+  vlos_stellar_ep: 0.4
 star_formation_history:
   tau_50: 13.48
   tau_50_em: 1.67

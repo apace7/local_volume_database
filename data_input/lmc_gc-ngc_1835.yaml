@@ -32,11 +32,11 @@ m_v:
 metallicity_spectroscopic:
   metallicity_spectroscopic: -1.79
   ref_metallicity_spectroscopic: Olszewski1991AJ....101..515O
-velocity:
-  vlos_systemic: 188
-  vlos_systemic_em: 5
-  vlos_systemic_ep: 5
-  ref_vlos: Olszewski1991AJ....101..515O
+stellar_kinematics:
+  vlos_stellar: 188
+  vlos_stellar_em: 5
+  vlos_stellar_ep: 5
+  ref_stellar_kinematics: Olszewski1991AJ....101..515O
 structure_king:
   rcore: 3.5
   rcore_em: 0.5

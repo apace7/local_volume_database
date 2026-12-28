@@ -66,12 +66,12 @@ structure_sersic:
   rad_sersic_em: 0.09
   rad_sersic_ep: 0.09
   ref_structure_sersic: Munoz2018ApJ...860...66M
-velocity:
-  vlos_systemic: 26.0
-  vlos_systemic_em: 0.3
-  vlos_systemic_ep: 0.3
+stellar_kinematics:
+  vlos_stellar: 26.0
+  vlos_stellar_em: 0.3
+  vlos_stellar_ep: 0.3
   vlos_sigma_ul: 1.52
-  ref_vlos: Geha2026ApJ...999..140G
+  ref_stellar_kinematics: Geha2026ApJ...999..140G
 age:
   age: 13.4
   age_em: 0.5

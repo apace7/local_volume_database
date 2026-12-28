@@ -55,11 +55,11 @@ structure_sersic:
   rad_sersic_em: 0.05
   rad_sersic_ep: 0.05
   ref_structure_sersic: Higgs2021MNRAS.503..176H
-velocity:
-  ref_vlos: Kvasova2024ApJ...972..180K
+stellar_kinematics:
+  ref_stellar_kinematics: Kvasova2024ApJ...972..180K
   vlos_sigma: 9.9
   vlos_sigma_em: 1.0
   vlos_sigma_ep: 1.1
-  vlos_systemic: -337.2
-  vlos_systemic_em: 1.4
-  vlos_systemic_ep: 1.4
+  vlos_stellar: -337.2
+  vlos_stellar_em: 1.4
+  vlos_stellar_ep: 1.4

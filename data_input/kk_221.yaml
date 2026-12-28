@@ -29,11 +29,11 @@ distance:
 m_v:
   apparent_magnitude_v: 16.39
   ref_m_v: Karachentsev2013AJ....145..101K
-velocity:
-  vlos_systemic: 506
-  vlos_systemic_em: 13
-  vlos_systemic_ep: 13
-  ref_vlos: Puzia2008ApJ...674..909P
+globular_cluster_kinematics:
+  vlos_systemic_gc: 506
+  vlos_systemic_gc_em: 13
+  vlos_systemic_gc_ep: 13
+  ref_globular_cluster_kinematics: Puzia2008ApJ...674..909P
 metallicity_isochrone:
   metallicity_isochrone: -1.4
   metallicity_isochrone_em: 0.2

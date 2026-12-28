@@ -46,11 +46,11 @@ structure_sersic:
   position_angle: 168.1
   spatial_units: arcsec
   ref_structure_sersic: Muller2017A&A...597A...7M
-velocity:
-  vlos_systemic: 497.0
-  vlos_systemic_em: 12.4
-  vlos_systemic_ep: 12.4
-  ref_vlos: Muller2021A&A...645A..92M
+stellar_kinematics:
+  vlos_stellar: 497.0
+  vlos_stellar_em: 12.4
+  vlos_stellar_ep: 12.4
+  ref_stellar_kinematics: Muller2021A&A...645A..92M
 age:
   age: 13.9
   ref_age: Muller2021A&A...645A..92M

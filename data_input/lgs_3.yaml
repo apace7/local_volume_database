@@ -41,14 +41,14 @@ structure:
   rhalf: 2.1
   rhalf_em: 0.2
   rhalf_ep: 0.2
-velocity:
-  ref_vlos: McConnachie2012AJ....144....4M
+stellar_kinematics:
+  ref_stellar_kinematics: McConnachie2012AJ....144....4M
   vlos_sigma: 7.9
   vlos_sigma_em: 2.9
   vlos_sigma_ep: 5.3
-  vlos_systemic: -286.5
-  vlos_systemic_em: 0.3
-  vlos_systemic_ep: 0.3
+  vlos_stellar: -286.5
+  vlos_stellar_em: 0.3
+  vlos_stellar_ep: 0.3
 proper_motion:
   pmra: 0.023
   pmra_em: 0.0100

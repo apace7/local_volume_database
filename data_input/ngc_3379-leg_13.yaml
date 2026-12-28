@@ -35,11 +35,9 @@ m_v:
   apparent_magnitude_v_em: 0.1
   apparent_magnitude_v_ep: 0.1
   ref_m_v: Carlsten2022ApJ...933...47C
-velocity:
-  vlos_systemic: 871
-  vlos_systemic_em: 3
-  vlos_systemic_ep: 3
-  ref_vlos: Stierwalt2009AJ....138..338S
 flux_HI:
   flux_HI: 0.22
+  vlos_systemic_HI: 871
+  vlos_systemic_HI_em: 3
+  vlos_systemic_HI_ep: 3
   ref_flux_HI: Stierwalt2009AJ....138..338S

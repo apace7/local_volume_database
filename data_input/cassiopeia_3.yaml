@@ -46,14 +46,14 @@ structure:
   rhalf: 4.73
   rhalf_em: 0.09
   rhalf_ep: 0.09
-velocity:
-  ref_vlos: Martin2014ApJ...793L..14M
+stellar_kinematics:
+  ref_stellar_kinematics: Martin2014ApJ...793L..14M
   vlos_sigma: 8.4
   vlos_sigma_em: 0.6
   vlos_sigma_ep: 0.6
-  vlos_systemic: -371.6
-  vlos_systemic_em: 0.7
-  vlos_systemic_ep: 0.7
+  vlos_stellar: -371.6
+  vlos_stellar_em: 0.7
+  vlos_stellar_ep: 0.7
 structure_sersic:
   n_sersic: 0.57
   n_sersic_em: 0.02

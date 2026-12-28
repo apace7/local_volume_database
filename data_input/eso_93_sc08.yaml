@@ -24,7 +24,8 @@ proper_motion:
   ref_proper_motion: Vasiliev2021MNRAS.505.5978V
 distance:
   distance_modulus: 15.7
-velocity:
-  vlos_systemic: 86
-  vlos_systemic_em: 10
-  vlos_systemic_ep: 10
+stellar_kinematics:
+  vlos_stellar: 86
+  vlos_stellar_em: 10
+  vlos_stellar_ep: 10
+  ref_stellar_kinematics: Baumgardt2018MNRAS.478.1520B

@@ -29,9 +29,9 @@ distance:
   distance_modulus: 29.50
   ref_distance: Anand2021AJ....162...80A
   distance_measurement_method: trgb
-velocity:
-  vlos_systemic: 734.8
-  vlos_systemic_em: 55.2
-  vlos_systemic_ep: 55.2
-  ref_vlos: Karachentsev2013AJ....145..101K
+stellar_kinematics:
+  vlos_stellar: 734.8
+  vlos_stellar_em: 55.2
+  vlos_stellar_ep: 55.2
+  ref_stellar_kinematics: Karachentsev2013AJ....145..101K
 

@@ -36,11 +36,11 @@ distance:
   distance_modulus_ep: 0.04
   ref_distance: Tully2009AJ....138..323T
   distance_measurement_method: trgb
-velocity:
-  vlos_systemic: 628
-  vlos_systemic_em: 9
-  vlos_systemic_ep: 9
-  ref_vlos: Meurer1992AJ....103...60M
+stellar_kinematics:
+  vlos_stellar: 628
+  vlos_stellar_em: 9
+  vlos_stellar_ep: 9
+  ref_stellar_kinematics: Meurer1992AJ....103...60M
 flux_HI:
   flux_HI: 15
   ref_flux_HI: Karachentsev2013AJ....145..101K

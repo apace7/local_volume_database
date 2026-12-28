@@ -36,9 +36,6 @@ structure:
   ellipticity_em: 0.02
   ellipticity_ep: 0.02
   ref_structure: Carlsten2021ApJ...922..267C
-velocity:
-  vlos_systemic: 47
-  ref_vlos: Huchtmeier1998A&AS..127..269H
 flux_HI:
   vlos_systemic_HI: 47
   ref_flux_HI: Huchtmeier1998A&AS..127..269H

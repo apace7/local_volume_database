@@ -63,11 +63,11 @@ structure_sersic:
   rad_sersic_em: 0.01
   rad_sersic_ep: 0.01
   ref_structure_sersic: Munoz2018ApJ...860...66M
-velocity:
-  vlos_systemic: -175.4
-  vlos_systemic_em: 0.5
-  vlos_systemic_ep: 0.5
+stellar_kinematics:
+  vlos_stellar: -175.4
+  vlos_stellar_em: 0.5
+  vlos_stellar_ep: 0.5
   vlos_sigma: 1.75
   vlos_sigma_em: 0.46
   vlos_sigma_ep: 0.51
-  ref_vlos: Geha2026ApJ...999..140G
+  ref_stellar_kinematics: Geha2026ApJ...999..140G

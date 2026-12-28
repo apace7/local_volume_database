@@ -32,9 +32,8 @@ distance:
   distance_modulus: 29.65
   ref_distance: Tully2009AJ....138..323T
   distance_measurement_method: trgb
-velocity:
-  vlos_systemic: 491
-  vlos_systemic_em: 4
-  vlos_systemic_ep: 4
-  ref_vlos: Springob2005ApJS..160..149S
-
+flux_HI:
+  vlos_systemic_HI: 491
+  vlos_systemic_HI_em: 4
+  vlos_systemic_HI_ep: 4
+  ref_flux_HI: Springob2005ApJS..160..149S

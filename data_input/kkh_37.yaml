@@ -35,11 +35,11 @@ structure:
   ellipticity_em: 0.02
   ellipticity_ep: 0.02
   ref_structure: Carlsten2021ApJ...922..267C
-velocity:
-  vlos_systemic: 11
-  vlos_systemic_em: 7
-  vlos_systemic_ep: 7
-  ref_vlos: Makarov2003A&A...405..951M
+stellar_kinematics:
+  vlos_stellar: 11
+  vlos_stellar_em: 7
+  vlos_stellar_ep: 7
+  ref_stellar_kinematics: Makarov2003A&A...405..951M
 flux_HI:
   flux_HI: 1.837
   ref_flux_HI: Karachentsev2013AJ....145..101K

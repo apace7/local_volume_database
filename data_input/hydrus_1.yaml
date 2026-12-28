@@ -62,14 +62,14 @@ structure:
   rhalf: 7.42
   rhalf_em: 0.54
   rhalf_ep: 0.62
-velocity:
-  ref_vlos: Koposov2018MNRAS.479.5343K
+stellar_kinematics:
+  ref_stellar_kinematics: Koposov2018MNRAS.479.5343K
   vlos_sigma: 2.7
   vlos_sigma_em: 0.43
   vlos_sigma_ep: 0.51
-  vlos_systemic: 80.4
-  vlos_systemic_em: 0.6
-  vlos_systemic_ep: 0.6
+  vlos_stellar: 80.4
+  vlos_stellar_em: 0.6
+  vlos_stellar_ep: 0.6
 star_formation_history:
   tau_50: 13.42
   tau_50_em: 1.16

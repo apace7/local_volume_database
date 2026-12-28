@@ -45,8 +45,8 @@ structure_sersic:
   ellipticity: 0.15
   position_angle: 17.0
   ref_structure_sersic: Chiboucas2009AJ....137.3009C
-velocity:
-  vlos_systemic: 150
-  vlos_systemic_em: 50
-  vlos_systemic_ep: 50
-  ref_vlos: Chiboucas2009AJ....137.3009C
+stellar_kinematics:
+  vlos_stellar: 150
+  vlos_stellar_em: 50
+  vlos_stellar_ep: 50
+  ref_stellar_kinematics: Chiboucas2009AJ....137.3009C

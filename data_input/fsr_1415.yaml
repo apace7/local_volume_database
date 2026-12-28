@@ -52,11 +52,11 @@ structure_king:
 age:
   age: 3
   ref_age: Saroon2024A&A...689A.115S
-velocity:
-  vlos_systemic: 54.82
-  vlos_systemic_em: 4.93
-  vlos_systemic_ep: 4.93
-  ref_vlos: He2023ApJS..267...34H
+stellar_kinematics:
+  vlos_stellar: 54.82
+  vlos_stellar_em: 4.93
+  vlos_stellar_ep: 4.93
+  ref_stellar_kinematics: He2023ApJS..267...34H
 metallicity_isochrone:
   metallicity_isochrone: -0.1
   metallicity_isochrone_em: 0.2

@@ -17,8 +17,8 @@ name_discovery:
   type: GC
 distance:
   distance_fixed_host: true
-velocity:
-  vlos_systemic: -226
-  vlos_systemic_em: 5
-  vlos_systemic_ep: 5
-  ref_vlos: Veljanoski2014MNRAS.442.2929V
+stellar_kinematics:
+  vlos_stellar: -226
+  vlos_stellar_em: 5
+  vlos_stellar_ep: 5
+  ref_stellar_kinematics: Veljanoski2014MNRAS.442.2929V

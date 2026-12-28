@@ -15,6 +15,8 @@ name_discovery:
   name_lvg: NGC7090
   ref_discovery:
   - Dreyer1888MmRAS..49....1D
+notes:
+- The systemic velocity is a catalog value from HyperLEDA \citep{Makarov2014A&A...570A..13M}; it is likely an HI velocity as the galaxy is detected in HI.
 distance:
   distance_modulus: 29.89
   distance_modulus_em: 0.06
@@ -25,11 +27,9 @@ m_v:
   apparent_magnitude_v: 9.62
   apparent_magnitude_b: 10.07
   ref_m_v: Makarov2014A&A...570A..13M
-velocity:
-  vlos_systemic: 850
-  vlos_systemic_em: 4
-  vlos_systemic_ep: 4
-  ref_vlos: Makarov2014A&A...570A..13M
 flux_HI:
   flux_HI: 73.8
+  vlos_systemic_HI: 850
+  vlos_systemic_HI_em: 4
+  vlos_systemic_HI_ep: 4
   ref_flux_HI: Makarov2014A&A...570A..13M

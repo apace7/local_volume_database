@@ -33,11 +33,11 @@ proper_motion:
 structure:
   ref_structure: Baumgardt2018MNRAS.478.1520B
   rhalf: 0.48
-velocity:
-  ref_vlos: Garro2023A&A...669A.136G
-  vlos_systemic: -123.56
-  vlos_systemic_em: 2.86
-  vlos_systemic_ep: 2.86
+stellar_kinematics:
+  ref_stellar_kinematics: Garro2023A&A...669A.136G
+  vlos_stellar: -123.56
+  vlos_stellar_em: 2.86
+  vlos_stellar_ep: 2.86
 metallicity_isochrone:
   metallicity_isochrone: -0.7
   metallicity_isochrone_em: 0.3

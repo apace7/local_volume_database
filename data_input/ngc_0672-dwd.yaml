@@ -36,6 +36,3 @@ flux_HI:
   flux_HI_ep: 0.0034
   vlos_systemic_HI: 507
   ref_flux_HI: Davis2024arXiv240903999D
-velocity:
-  vlos_systemic: 507
-  ref_vlos: Davis2024arXiv240903999D

@@ -36,9 +36,9 @@ distance:
   distance_modulus_ep: 0.09
   ref_distance: Cohen2018ApJ...868...96C
   distance_measurement_method: trgb
-velocity:
-  vlos_systemic: 886
-  vlos_systemic_em: 60
-  vlos_systemic_ep: 60
-  ref_vlos: Makarov2014A&A...570A..13M
+stellar_kinematics:
+  vlos_stellar: 886
+  vlos_stellar_em: 60
+  vlos_stellar_ep: 60
+  ref_stellar_kinematics: Makarov2014A&A...570A..13M
 

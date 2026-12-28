@@ -71,14 +71,14 @@ structure_king:
   rking: 69.1
   rking_em: 0.4
   rking_ep: 0.4
-velocity:
-  ref_vlos: Walker2009AJ....137.3100W
+stellar_kinematics:
+  ref_stellar_kinematics: Walker2009AJ....137.3100W
   vlos_sigma: 12.1
   vlos_sigma_em: 0.2
   vlos_sigma_ep: 0.2
-  vlos_systemic: 55.2
-  vlos_systemic_em: 0.1
-  vlos_systemic_ep: 0.1
+  vlos_stellar: 55.2
+  vlos_stellar_em: 0.1
+  vlos_stellar_ep: 0.1
 star_formation_history:
   tau_50: 7.478
   tau_50_em: 1.072

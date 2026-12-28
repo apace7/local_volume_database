@@ -26,11 +26,6 @@ distance:
 m_v:
   apparent_magnitude_v: 8.8
   ref_m_v: Makarov2014A&A...570A..13M
-velocity:
-  vlos_systemic: 803
-  vlos_systemic_em: 2
-  vlos_systemic_ep: 2
-  ref_vlos: Haynes2018ApJ...861...49H
 flux_HI:
   flux_HI: 12.2
   flux_HI_em: 0.1

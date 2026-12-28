@@ -57,8 +57,8 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_em: 0.13
   metallicity_spectroscopic_ep: 0.13
   ref_metallicity_spectroscopic: Ceccarelli2026A&A...711A.183C
-velocity:
-  vlos_systemic: -316
-  vlos_systemic_em: 6
-  vlos_systemic_ep: 6
-  ref_vlos: Ceccarelli2026A&A...711A.183C
+stellar_kinematics:
+  vlos_stellar: -316
+  vlos_stellar_em: 6
+  vlos_stellar_ep: 6
+  ref_stellar_kinematics: Ceccarelli2026A&A...711A.183C

@@ -63,11 +63,11 @@ structure:
   rhalf_ep: 0.30
   spatial_model: exponential
   spatial_units: arcmin
-velocity:
-  ref_vlos: Heiger2024ApJ...961..234H
+stellar_kinematics:
+  ref_stellar_kinematics: Heiger2024ApJ...961..234H
   vlos_sigma: 4.2
   vlos_sigma_em: 0.5
   vlos_sigma_ep: 0.6
-  vlos_systemic: 44.8
-  vlos_systemic_em: 0.8
-  vlos_systemic_ep: 0.8
+  vlos_stellar: 44.8
+  vlos_stellar_em: 0.8
+  vlos_stellar_ep: 0.8

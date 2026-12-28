@@ -40,11 +40,11 @@ structure:
   position_angle_em: 2
   position_angle_ep: 2
   ref_structure: Garling2020MNRAS.492.1713G
-velocity:
-  ref_vlos: McConnachie2012AJ....144....4M
-  vlos_systemic: 284.0
-  vlos_systemic_em: 6.0
-  vlos_systemic_ep: 6.0
+stellar_kinematics:
+  ref_stellar_kinematics: McConnachie2012AJ....144....4M
+  vlos_stellar: 284.0
+  vlos_stellar_em: 6.0
+  vlos_stellar_ep: 6.0
 metallicity_isochrone:
   metallicity_isochrone: -1.99
   metallicity_isochrone_em: 0.21

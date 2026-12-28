@@ -58,14 +58,14 @@ structure:
   rhalf: 342.0
   rhalf_em: 12.0
   rhalf_ep: 12.0
-velocity:
-  ref_vlos: McConnachie2012AJ....144....4M
+stellar_kinematics:
+  ref_stellar_kinematics: McConnachie2012AJ....144....4M
   vlos_sigma: 11.4
   vlos_sigma_em: 0.7
   vlos_sigma_ep: 0.7
-  vlos_systemic: 140.0
-  vlos_systemic_em: 2.0
-  vlos_systemic_ep: 2.0
+  vlos_stellar: 140.0
+  vlos_stellar_em: 2.0
+  vlos_stellar_ep: 2.0
 star_formation_history:
   tau_50: 5.623
   tau_50_em: 0.568

@@ -31,13 +31,13 @@ proper_motion:
   pmdec_em: 0.27
   pmdec_ep: 0.27
   ref_proper_motion: Garro2024A&A...688L...3G
-structure_king:
+structure:
   rhalf: 1.0
   rhalf_em: 0.16
   rhalf_ep: 0.14
   spatial_units: arcmin
   spatial_model: king
-  ref_structure_king: Garro2024A&A...688L...3G
+  ref_structure: Garro2024A&A...688L...3G
 structure_king:
   rcore: 0.75
   rcore_em: 0.24

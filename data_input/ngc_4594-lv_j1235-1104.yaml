@@ -13,6 +13,8 @@ name_discovery:
   other_name:
   - PGC970397
   type: BCD
+notes:
+- The systemic velocity is a catalog value from the Updated Nearby Galaxy Catalog \citep{Karachentsev2013AJ....145..101K}; it is likely an HI velocity as the galaxy is detected in HI.
 structure:
   rhalf: 5.99
   spatial_units: arcsec
@@ -25,12 +27,10 @@ distance:
 m_v:
   apparent_magnitude_v: 14.84
   ref_m_v: Crosby2024MNRAS.527.9118C
-velocity:
-  vlos_systemic: 1110
-  vlos_systemic_em: 10
-  vlos_systemic_ep: 10
-  ref_vlos: Karachentsev2013AJ....145..101K
 flux_HI:
   flux_HI: 1.160
+  vlos_systemic_HI: 1110
+  vlos_systemic_HI_em: 10
+  vlos_systemic_HI_ep: 10
   ref_flux_HI: Karachentsev2013AJ....145..101K
   

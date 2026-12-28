@@ -24,11 +24,11 @@ m_v:
   apparent_magnitude_v: 9.22
   apparent_magnitude_b: 9.53
   ref_m_v: Karachentsev2013AJ....145..101K
-velocity:
-  vlos_systemic: 20
-  vlos_systemic_em: 5
-  vlos_systemic_ep: 5
-  ref_vlos: Makarov2014A&A...570A..13M
+stellar_kinematics:
+  vlos_stellar: 20
+  vlos_stellar_em: 5
+  vlos_stellar_ep: 5
+  ref_stellar_kinematics: Makarov2014A&A...570A..13M
 flux_HI:
   flux_HI: 325
   ref_flux_HI: Karachentsev2013AJ....145..101K

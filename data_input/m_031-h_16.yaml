@@ -18,8 +18,8 @@ distance:
 m_v:
   apparent_magnitude_v: 17.53
   ref_m_v: Huxor2008MNRAS.385.1989H
-velocity:
-  vlos_systemic: -410
-  vlos_systemic_em: 16
-  vlos_systemic_ep: 16
-  ref_vlos: Chen2016AJ....152...45C
+stellar_kinematics:
+  vlos_stellar: -410
+  vlos_stellar_em: 16
+  vlos_stellar_ep: 16
+  ref_stellar_kinematics: Chen2016AJ....152...45C

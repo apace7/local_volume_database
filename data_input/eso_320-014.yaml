@@ -11,6 +11,8 @@ name_discovery:
   other_name:
   - PGC036014
   name_lvg: ESO320-014
+notes:
+- The HI systemic velocity is from \citet{Doyle2005MNRAS.361...34D}; the HI flux is from \citet{Karachentsev2013AJ....145..101K}.
 distance:
   distance_modulus: 28.89
   distance_modulus_em: 0.04
@@ -21,11 +23,9 @@ m_v:
   apparent_magnitude_v: 14.92
   apparent_magnitude_b: 15.23
   ref_m_v: Karachentsev2013AJ....145..101K
-velocity:
-  vlos_systemic: 654.2
-  vlos_systemic_em: 18
-  vlos_systemic_ep: 18
-  ref_vlos: Doyle2005MNRAS.361...34D
 flux_HI:
   flux_HI: 2.44
+  vlos_systemic_HI: 654.2
+  vlos_systemic_HI_em: 18
+  vlos_systemic_HI_ep: 18
   ref_flux_HI: Karachentsev2013AJ....145..101K

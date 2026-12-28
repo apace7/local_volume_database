@@ -14,6 +14,8 @@ name_discovery:
   name_lvg: NGC3521
   ref_discovery:
   - Dreyer1888MmRAS..49....1D
+notes:
+- The systemic velocity is a catalog value from HyperLEDA \citep{Makarov2014A&A...570A..13M}; it is likely an HI velocity as the galaxy is detected in HI.
 distance:
   distance_modulus: 30.15
   ref_distance: Karachentsev2013AJ....145..101K
@@ -22,11 +24,9 @@ m_v:
   apparent_magnitude_v: 8.62
   apparent_magnitude_b: 8.93
   ref_m_v: Karachentsev2013AJ....145..101K
-velocity:
-  vlos_systemic: 802
-  vlos_systemic_em: 3
-  vlos_systemic_ep: 3
-  ref_vlos: Makarov2014A&A...570A..13M
 flux_HI:
   flux_HI: 167.5
+  vlos_systemic_HI: 802
+  vlos_systemic_HI_em: 3
+  vlos_systemic_HI_ep: 3
   ref_flux_HI: Karachentsev2013AJ....145..101K

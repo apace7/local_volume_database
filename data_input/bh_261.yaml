@@ -45,11 +45,11 @@ proper_motion:
 structure:
   ref_structure: Baumgardt2018MNRAS.478.1520B
   rhalf: 1.65
-velocity:
-  ref_vlos: Kunder2024AJ....167...21K
-  vlos_systemic: -61
-  vlos_systemic_em: 2.6
-  vlos_systemic_ep: 2.6
+stellar_kinematics:
+  ref_stellar_kinematics: Kunder2024AJ....167...21K
+  vlos_stellar: -61
+  vlos_stellar_em: 2.6
+  vlos_stellar_ep: 2.6
   vlos_sigma: 6.1
   vlos_sigma_em: 1.9
   vlos_sigma_ep: 1.9

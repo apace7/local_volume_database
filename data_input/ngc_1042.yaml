@@ -12,14 +12,14 @@ name_discovery:
   name_hyperleda: NGC1042
   ref_discovery:
   - Dreyer1888MmRAS..49....1D
-velocity:
-  vlos_systemic: 1371
-  vlos_systemic_em: 1
-  vlos_systemic_ep: 1
-  ref_vlos: Makarov2014A&A...570A..13M
 flux_HI:
   flux_HI: 38.37
+  vlos_systemic_HI: 1371
+  vlos_systemic_HI_em: 1
+  vlos_systemic_HI_ep: 1
   ref_flux_HI: Makarov2014A&A...570A..13M
+notes:
+- The systemic velocity is a catalog value from HyperLEDA \citep{Makarov2014A&A...570A..13M}; it is likely an HI velocity as the galaxy is detected in HI.
 distance:
   distance_modulus: 28.12
   distance_modulus_em: 0.36

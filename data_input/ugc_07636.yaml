@@ -14,6 +14,8 @@ name_discovery:
   name_lvg: UGC07636
   ref_discovery:
   - Nilson1973ugcg.book.....N
+notes:
+- The HI systemic velocity is from \citet{Schneider1990ApJS...72..245S}; the HI flux is from \citet{Karachentsev2013AJ....145..101K}.
 distance:
   distance_modulus: 28.58
   ref_distance: Karachentsev2013AJ....145..101K
@@ -22,11 +24,9 @@ m_v:
   apparent_magnitude_v: 14.50
   apparent_magnitude_b: 14.81
   ref_m_v: Karachentsev2013AJ....145..101K
-velocity:
-  vlos_systemic: 469
-  vlos_systemic_em: 16
-  vlos_systemic_ep: 16
-  ref_vlos: Schneider1990ApJS...72..245S
 flux_HI:
   flux_HI: 0.23
+  vlos_systemic_HI: 469
+  vlos_systemic_HI_em: 16
+  vlos_systemic_HI_ep: 16
   ref_flux_HI: Karachentsev2013AJ....145..101K

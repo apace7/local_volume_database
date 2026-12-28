@@ -42,12 +42,12 @@ structure_eff:
   rad_eff_em: 0.011166666666666667
   rad_eff_ep: 0.011166666666666667
   ref_structure_eff: Mackey2003MNRAS.338..120M
-velocity:
-  vlos_systemic: 146.9
-  vlos_systemic_em: 0.9
-  vlos_systemic_ep: 0.9
+stellar_kinematics:
+  vlos_stellar: 146.9
+  vlos_stellar_em: 0.9
+  vlos_stellar_ep: 0.9
   vlos_sigma_central: 4.49
-  ref_vlos: Baumgardt2018MNRAS.478.1520B
+  ref_stellar_kinematics: Baumgardt2018MNRAS.478.1520B
 age:
   age: 10.6
   age_em: 0.7

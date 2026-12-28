@@ -34,14 +34,14 @@ structure:
   rhalf: 6.5
   rhalf_em: 0.4
   rhalf_ep: 0.4
-velocity:
-  ref_vlos: Simpson2017MNRAS.471.4087S
+stellar_kinematics:
+  ref_stellar_kinematics: Simpson2017MNRAS.471.4087S
   vlos_sigma: 0.94
   vlos_sigma_em: 0.15
   vlos_sigma_ep: 0.15
-  vlos_systemic: 58.3
-  vlos_systemic_em: 0.22
-  vlos_systemic_ep: 0.22
+  vlos_stellar: 58.3
+  vlos_stellar_em: 0.22
+  vlos_stellar_ep: 0.22
 metallicity_isochrone:
   metallicity_isochrone: -0.7
   ref_metallicity_isochrone: Koposov2017MNRAS.470.2702K

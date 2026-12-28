@@ -80,12 +80,12 @@ structure_sersic:
   rad_sersic_em: 0.27
   rad_sersic_ep: 0.27
   ref_structure_sersic: Munoz2018ApJ...860...66M
-velocity:
-  ref_vlos: Fritz2019A&A...623A.129F
+stellar_kinematics:
+  ref_stellar_kinematics: Fritz2019A&A...623A.129F
   vlos_sigma_ul: 21.2
-  vlos_systemic: 32.4
-  vlos_systemic_em: 3.75
-  vlos_systemic_ep: 3.75
+  vlos_stellar: 32.4
+  vlos_stellar_em: 3.75
+  vlos_stellar_ep: 3.75
 star_formation_history:
   tau_50: 13.48
   tau_50_em: 0.14

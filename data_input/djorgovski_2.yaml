@@ -45,11 +45,11 @@ proper_motion:
 structure:
   ref_structure: Baumgardt2018MNRAS.478.1520B
   rhalf: 1.82
-velocity:
-  ref_vlos: Baumgardt2018MNRAS.478.1520B
-  vlos_systemic: -149.75
-  vlos_systemic_em: 1.1
-  vlos_systemic_ep: 1.1
+stellar_kinematics:
+  ref_stellar_kinematics: Baumgardt2018MNRAS.478.1520B
+  vlos_stellar: -149.75
+  vlos_stellar_em: 1.1
+  vlos_stellar_ep: 1.1
 age:
   age: 12.70
   age_em: 0.69

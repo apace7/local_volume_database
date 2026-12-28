@@ -30,11 +30,6 @@ distance:
   distance_modulus_ep: 0.05
   ref_distance: McQuinn2021ApJ...918...23M
   distance_measurement_method: trgb
-velocity:
-  vlos_systemic: 274
-  vlos_systemic_em: 1
-  vlos_systemic_ep: 1
-  ref_vlos: Haynes2011AJ....142..170H
 flux_HI:
   flux_HI: 0.69
   flux_HI_em: 0.04

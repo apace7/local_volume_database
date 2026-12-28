@@ -43,12 +43,12 @@ proper_motion:
   pmdec_em: 0.03
   pmdec_ep: 0.035
   ref_proper_motion: Milone2023A&A...672A.161M
-velocity:
-  vlos_systemic: 299.09
-  vlos_systemic_em: 0.26
-  vlos_systemic_ep: 0.26
+stellar_kinematics:
+  vlos_stellar: 299.09
+  vlos_stellar_em: 0.26
+  vlos_stellar_ep: 0.26
   vlos_sigma_central: 2.08
-  ref_vlos: Baumgardt2018MNRAS.478.1520B
+  ref_stellar_kinematics: Baumgardt2018MNRAS.478.1520B
 age:
   age: 0.2
   ref_age: Milone2023A&A...672A.161M

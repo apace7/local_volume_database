@@ -92,12 +92,12 @@ metallicity_photometric:
   metallicity_photometric_sigma_em: 0.18
   metallicity_photometric_sigma_ep: 0.22
   ref_metallicity_photometric: Fu2023ApJ...958..167F
-velocity:
-  vlos_systemic: 54.0
-  vlos_systemic_em: 2.1
-  vlos_systemic_ep: 2.5
+stellar_kinematics:
+  vlos_stellar: 54.0
+  vlos_stellar_em: 2.1
+  vlos_stellar_ep: 2.5
   vlos_sigma_ul: 8.7
-  ref_vlos: Cerny2026arXiv260217652C
+  ref_stellar_kinematics: Cerny2026arXiv260217652C
 metallicity_isochrone:
   metallicity_isochrone: -2.4
   metallicity_isochrone_em: 0.12

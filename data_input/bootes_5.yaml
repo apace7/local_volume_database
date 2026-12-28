@@ -67,12 +67,12 @@ structure:
   rhalf_ep: 0.08
   spatial_model: plummer
   spatial_units: arcmin
-velocity:
-  vlos_systemic: -9.7
-  vlos_systemic_em: 0.7
-  vlos_systemic_ep: 0.7
+stellar_kinematics:
+  vlos_stellar: -9.7
+  vlos_stellar_em: 0.7
+  vlos_stellar_ep: 0.7
   vlos_sigma_ul: 2.7
-  ref_vlos: Cerny2026arXiv261007182C
+  ref_stellar_kinematics: Cerny2026arXiv261007182C
 metallicity_isochrone:
   metallicity_isochrone: -2.2
   ref_metallicity_isochrone: Cerny2023ApJ...953....1C

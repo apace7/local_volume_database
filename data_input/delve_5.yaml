@@ -49,8 +49,8 @@ structure:
 metallicity_isochrone:
   metallicity_isochrone: -2.2
   ref_metallicity_isochrone: Cerny2023ApJ...953....1C
-velocity:
-  vlos_systemic: -233.5
-  vlos_systemic_em: 6.2
-  vlos_systemic_ep: 6.3
-  ref_vlos: Cerny2026arXiv260217652C
+stellar_kinematics:
+  vlos_stellar: -233.5
+  vlos_stellar_em: 6.2
+  vlos_stellar_ep: 6.3
+  ref_stellar_kinematics: Cerny2026arXiv260217652C

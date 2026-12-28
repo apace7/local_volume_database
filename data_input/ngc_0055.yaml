@@ -5,6 +5,9 @@ distance:
   ref_distance: McConnachie2012AJ....144....4M
 flux_HI:
   flux_HI: 1522.0
+  vlos_systemic_HI: 129.0
+  vlos_systemic_HI_em: 2.0
+  vlos_systemic_HI_ep: 2.0
   ref_flux_HI: Puche1991AJ....101..447P
 key: ngc_0055
 location:
@@ -27,6 +30,7 @@ name_discovery:
   type: Irr
 notes:
 - NGC 55 sub-group, forming "bridge" to Sculptor? \citep{McConnachie2012AJ....144....4M}
+- The HI systemic velocity is from \citet{Koribalski2004AJ....128...16K}, compiled by \citet{McConnachie2012AJ....144....4M}.
 structure:
   ellipticity: 0.83
   ellipticity_em: 0.01
@@ -39,8 +43,3 @@ structure:
   rhalf_em: 0.2
   rhalf_ep: 0.02
 table: dwarf_local_field
-velocity:
-  ref_vlos: McConnachie2012AJ....144....4M
-  vlos_systemic: 129.0
-  vlos_systemic_em: 2.0
-  vlos_systemic_ep: 2.0

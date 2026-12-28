@@ -56,14 +56,14 @@ structure_king:
   rking: 10.4
   rking_em: 0.9
   rking_ep: 0.9
-velocity:
-  ref_vlos: Tollerud2012ApJ...752...45T
+stellar_kinematics:
+  ref_stellar_kinematics: Tollerud2012ApJ...752...45T
   vlos_sigma: 10.2
   vlos_sigma_em: 1.9
   vlos_sigma_ep: 1.9
-  vlos_systemic: -376.3
-  vlos_systemic_em: 2.2
-  vlos_systemic_ep: 2.2
+  vlos_stellar: -376.3
+  vlos_stellar_em: 2.2
+  vlos_stellar_ep: 2.2
 star_formation_history:
   tau_50: 12.7
   tau_50_em: 2.6

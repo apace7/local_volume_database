@@ -14,6 +14,8 @@ name_discovery:
   name_lvg: KK144
   ref_discovery:
   - Karachentseva1998A&AS..127..409K
+notes:
+- The HI systemic velocity is from \citet{Begum2008MNRAS.386.1667B}; the HI flux is from \citet{Karachentsev2013AJ....145..101K}.
 distance:
   distance_modulus: 28.89
   distance_modulus_em: 0.08
@@ -35,11 +37,9 @@ structure:
   ellipticity_em: 0.02
   ellipticity_ep: 0.02
   ref_structure: Carlsten2021ApJ...922..267C
-velocity:
-  vlos_systemic: 480
-  vlos_systemic_em: 1.7
-  vlos_systemic_ep: 1.7
-  ref_vlos: Begum2008MNRAS.386.1667B
 flux_HI:
   flux_HI: 8.2
+  vlos_systemic_HI: 480
+  vlos_systemic_HI_em: 1.7
+  vlos_systemic_HI_ep: 1.7
   ref_flux_HI: Karachentsev2013AJ....145..101K

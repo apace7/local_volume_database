@@ -51,11 +51,11 @@ structure_king:
   rking_em: 1.82
   rking_ep: 2.8
   ref_structure_king: Pallanca2023ApJ...950..138P
-velocity:
-  ref_vlos: Pallanca2023ApJ...950..138P
-  vlos_systemic: -48.5
-  vlos_systemic_em: 0.3
-  vlos_systemic_ep: 0.3
+stellar_kinematics:
+  ref_stellar_kinematics: Pallanca2023ApJ...950..138P
+  vlos_stellar: -48.5
+  vlos_stellar_em: 0.3
+  vlos_stellar_ep: 0.3
   vlos_sigma_central: 6.7
   vlos_sigma_central_em: 0.3
   vlos_sigma_central_ep: 0.3

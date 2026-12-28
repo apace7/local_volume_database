@@ -35,11 +35,11 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_em: 0.15
   metallicity_spectroscopic_ep: 0.15
   ref_metallicity_spectroscopic: Piatti2018MNRAS.481...49P
-velocity:
-  vlos_systemic: 258.8
-  vlos_systemic_em: 7.4
-  vlos_systemic_ep: 7.4
-  ref_vlos: Piatti2018MNRAS.481...49P
+stellar_kinematics:
+  vlos_stellar: 258.8
+  vlos_stellar_em: 7.4
+  vlos_stellar_ep: 7.4
+  ref_stellar_kinematics: Piatti2018MNRAS.481...49P
 age:
   age: 13.3
   ref_age: Milone2023A&A...672A.161M

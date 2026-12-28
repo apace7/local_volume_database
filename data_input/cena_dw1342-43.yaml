@@ -46,11 +46,11 @@ structure_sersic:
   ellipticity: 0.28
   position_angle: 67.4
   ref_structure_sersic: Muller2017A&A...597A...7M
-velocity:
-  vlos_systemic: 510.3
-  vlos_systemic_em: 8.1
-  vlos_systemic_ep: 8.1
-  ref_vlos: Muller2021A&A...645A..92M
+stellar_kinematics:
+  vlos_stellar: 510.3
+  vlos_stellar_em: 8.1
+  vlos_stellar_ep: 8.1
+  ref_stellar_kinematics: Muller2021A&A...645A..92M
 age:
   age: 12.2
   age_em: 1.8

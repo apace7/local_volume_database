@@ -64,12 +64,12 @@ structure:
   position_angle_em: 12
   position_angle_ep: 9
   ref_structure: Prabhu2026ApJ..1010..150P
-velocity:
-  ref_vlos: Simon2020ApJ...892..137S
+stellar_kinematics:
+  ref_stellar_kinematics: Simon2020ApJ...892..137S
   vlos_sigma_ul: 2.0
-  vlos_systemic: -110.0
-  vlos_systemic_em: 0.5
-  vlos_systemic_ep: 0.5
+  vlos_stellar: -110.0
+  vlos_stellar_em: 0.5
+  vlos_stellar_ep: 0.5
 star_formation_history:
   tau_50: 13.47
   tau_50_em: 1.58

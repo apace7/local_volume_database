@@ -33,8 +33,8 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_em: 0.23
   metallicity_spectroscopic_ep: 0.23
   ref_metallicity_spectroscopic: Muller2025A&A...699A.207M
-velocity:
-  vlos_systemic: 439.9
-  vlos_systemic_em: 15.6
-  vlos_systemic_ep: 15.6
-  ref_vlos: Muller2025A&A...699A.207M
+stellar_kinematics:
+  vlos_stellar: 439.9
+  vlos_stellar_em: 15.6
+  vlos_stellar_ep: 15.6
+  ref_stellar_kinematics: Muller2025A&A...699A.207M

@@ -16,14 +16,14 @@ Bruce et al (2023) made new and improved measurements of the systemic velocity, 
 
 .. code-block:: yaml
 
-    velocity:
-        ref_vlos: Bruce2023ApJ...950..167B
+    stellar_kinematics:
+        ref_stellar_kinematics: Bruce2023ApJ...950..167B
         vlos_sigma: 2.9
         vlos_sigma_em: 1.2
         vlos_sigma_ep: 1.6
-        vlos_systemic: -130.4
-        vlos_systemic_em: 1.1
-        vlos_systemic_ep: 1.4
+        vlos_stellar: -130.4
+        vlos_stellar_em: 1.1
+        vlos_stellar_ep: 1.4
     metallicity_spectroscopic:
         metallicity_spectroscopic: -2.71
         metallicity_spectroscopic_em: 0.1

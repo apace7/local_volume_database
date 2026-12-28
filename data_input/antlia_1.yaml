@@ -15,6 +15,7 @@ name_discovery:
 notes:
 - Loose NGC 3109 subgroup. Interacting with NGC 3109? \citep{McConnachie2012AJ....144....4M}
 - Detected in HI \citep{Fouque1990A&AS...86..473F}
+- The HI systemic velocity is from \citet{Barnes2001AJ....122..825B}; the HI flux is from \citet{Putman2021ApJ...913...53P}.
 distance:
   distance_modulus: 25.6
   distance_modulus_em: 0.07
@@ -25,6 +26,9 @@ flux_HI:
   flux_HI: 1.7
   flux_HI_em: 0.16
   flux_HI_ep: 0.16
+  vlos_systemic_HI: 362.0
+  vlos_systemic_HI_em: 2.0
+  vlos_systemic_HI_ep: 2.0
   ref_flux_HI: Putman2021ApJ...913...53P
 m_v:
   apparent_magnitude_v: 15.2
@@ -42,11 +46,6 @@ structure:
   rhalf: 1.2
   rhalf_em: 0.12
   rhalf_ep: 0.12
-velocity:
-  ref_vlos: Barnes2001AJ....122..825B
-  vlos_systemic: 362.0
-  vlos_systemic_em: 2.0
-  vlos_systemic_ep: 2.0
 metallicity_isochrone:
   metallicity_isochrone: -1.6
   metallicity_isochrone_em: 0.1

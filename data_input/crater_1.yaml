@@ -68,14 +68,14 @@ structure_sersic:
   rad_sersic_em: 0.07
   rad_sersic_ep: 0.07
   ref_structure_sersic: Munoz2018ApJ...860...66M
-velocity:
-  ref_vlos: Voggel2016MNRAS.460.3384V
+stellar_kinematics:
+  ref_stellar_kinematics: Voggel2016MNRAS.460.3384V
   vlos_sigma: 2.04
   vlos_sigma_em: 1.06
   vlos_sigma_ep: 2.19
-  vlos_systemic: 148.18
-  vlos_systemic_em: 1.08
-  vlos_systemic_ep: 1.15
+  vlos_stellar: 148.18
+  vlos_stellar_em: 1.08
+  vlos_stellar_ep: 1.15
 metallicity_isochrone:
   metallicity_isochrone: -1.66
   metallicity_isochrone_em: 0.04

@@ -22,8 +22,8 @@ m_v:
   apparent_magnitude_v: 17.09
   apparent_magnitude_b: 17.40
   ref_m_v: Karachentsev2013AJ....145..101K
-velocity:
-  vlos_systemic: 215
-  vlos_systemic_em: 40
-  vlos_systemic_ep: 40
-  ref_vlos: Karachentsev2015Ap.....58..309K
+stellar_kinematics:
+  vlos_stellar: 215
+  vlos_stellar_em: 40
+  vlos_stellar_ep: 40
+  ref_stellar_kinematics: Karachentsev2015Ap.....58..309K

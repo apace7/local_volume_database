@@ -13,6 +13,8 @@ name_discovery:
   - PGC 10124
   ref_discovery:
   - Nilson1973ugcg.book.....N
+notes:
+- The systemic velocity is a catalog value from HyperLEDA \citep{Makarov2014A&A...570A..13M}; it is likely an HI velocity as the galaxy is detected in HI.
 structure:
   rhalf: 30.1
   rhalf_em: 0.8
@@ -30,9 +32,7 @@ m_v:
   ref_m_v: Carlsten2022ApJ...933...47C
 flux_HI:
   flux_HI: 1.69
+  vlos_systemic_HI: 489
+  vlos_systemic_HI_em: 4
+  vlos_systemic_HI_ep: 4
   ref_flux_HI: Makarov2014A&A...570A..13M
-velocity:
-  vlos_systemic: 489
-  vlos_systemic_em: 4
-  vlos_systemic_ep: 4
-  ref_vlos: Makarov2014A&A...570A..13M

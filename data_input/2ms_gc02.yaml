@@ -24,11 +24,11 @@ m_v:
 structure:
   ref_structure: Baumgardt2018MNRAS.478.1520B
   rhalf: 1.39
-velocity:
-  ref_vlos: Kunder2021AJ....162...86K
-  vlos_systemic: -87
-  vlos_systemic_em: 7
-  vlos_systemic_ep: 7
+stellar_kinematics:
+  ref_stellar_kinematics: Kunder2021AJ....162...86K
+  vlos_stellar: -87
+  vlos_stellar_em: 7
+  vlos_stellar_ep: 7
 metallicity_isochrone:
   metallicity_isochrone: -1.08
   ref_metallicity_isochrone: Harris1996AJ....112.1487H

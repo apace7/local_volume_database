@@ -28,8 +28,8 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_em: 0.23
   metallicity_spectroscopic_ep: 0.23
   ref_metallicity_spectroscopic: Nantais2010AJ....139.1178N
-velocity:
-  vlos_systemic: 177.0
-  vlos_systemic_em: 18.0
-  vlos_systemic_ep: 18.0
-  ref_vlos: Nantais2010AJ....139.1178N
+stellar_kinematics:
+  vlos_stellar: 177.0
+  vlos_stellar_em: 18.0
+  vlos_stellar_ep: 18.0
+  ref_stellar_kinematics: Nantais2010AJ....139.1178N

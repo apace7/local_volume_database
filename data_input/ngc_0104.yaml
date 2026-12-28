@@ -47,8 +47,8 @@ proper_motion:
 structure:
   ref_structure: Baumgardt2018MNRAS.478.1520B
   rhalf: 3.07
-velocity:
-  ref_vlos: Baumgardt2018MNRAS.478.1520B
-  vlos_systemic: -17.45
-  vlos_systemic_em: 0.16
-  vlos_systemic_ep: 0.16
+stellar_kinematics:
+  ref_stellar_kinematics: Baumgardt2018MNRAS.478.1520B
+  vlos_stellar: -17.45
+  vlos_stellar_em: 0.16
+  vlos_stellar_ep: 0.16

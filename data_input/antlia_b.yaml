@@ -39,11 +39,11 @@ structure:
   rhalf: 0.72
   rhalf_em: 0.07
   rhalf_ep: 0.07
-velocity:
-  ref_vlos: Zoutendijk2021arXiv211209374Z
+stellar_kinematics:
+  ref_stellar_kinematics: Zoutendijk2021arXiv211209374Z
   vlos_sigma: 8.0
   vlos_sigma_em: 1.4
   vlos_sigma_ep: 1.6
-  vlos_systemic: 375.5
-  vlos_systemic_em: 1.5
-  vlos_systemic_ep: 1.5
+  vlos_stellar: 375.5
+  vlos_stellar_em: 1.5
+  vlos_stellar_ep: 1.5

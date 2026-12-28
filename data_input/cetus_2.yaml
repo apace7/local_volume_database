@@ -59,8 +59,8 @@ star_formation_history:
   tau_90_em: 0.00
   tau_90_ep: 1.77
   ref_star_formation_history: Durbin2025ApJ...992..106D
-velocity:
-  vlos_systemic: -81.64
-  vlos_systemic_em: 10.01
-  vlos_systemic_ep: 10.01
-  ref_vlos: Webber2023ApJ...959..141W
+stellar_kinematics:
+  vlos_stellar: -81.64
+  vlos_stellar_em: 10.01
+  vlos_stellar_ep: 10.01
+  ref_stellar_kinematics: Webber2023ApJ...959..141W

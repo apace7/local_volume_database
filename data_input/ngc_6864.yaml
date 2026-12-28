@@ -62,11 +62,11 @@ structure_king:
   rking_ep: 11.9
   spatial_units: arcsec
   ref_structure_king: Leanza2024A&A...688A.133L
-velocity:
-  ref_vlos: Leanza2024A&A...688A.133L
-  vlos_systemic: -189.5
-  vlos_systemic_em: 0.3
-  vlos_systemic_ep: 0.3
+stellar_kinematics:
+  ref_stellar_kinematics: Leanza2024A&A...688A.133L
+  vlos_stellar: -189.5
+  vlos_stellar_em: 0.3
+  vlos_stellar_ep: 0.3
   vlos_sigma_central: 8.8
   vlos_sigma_central_em: 0.3
   vlos_sigma_central_ep: 0.3

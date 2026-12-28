@@ -33,11 +33,11 @@ distance:
   distance_modulus_ep: 0.12
   distance_measurement_method: sbf
   ref_distance: Carlsten2022ApJ...933...47C
-velocity:
-  vlos_systemic: 596
-  vlos_systemic_em: 8
-  vlos_systemic_ep: 8
-  ref_vlos: Makarov2014A&A...570A..13M
+stellar_kinematics:
+  vlos_stellar: 596
+  vlos_stellar_em: 8
+  vlos_stellar_ep: 8
+  ref_stellar_kinematics: Makarov2014A&A...570A..13M
 flux_HI:
   flux_HI: 4.66
   ref_flux_HI: Karachentsev2013AJ....145..101K

@@ -44,14 +44,14 @@ structure_king:
   rking_em: 0.25
   rking_ep: 0.25
   ref_structure_king: Hodge1999ApJ...521..577H
-velocity:
-  vlos_systemic: -105.8
-  vlos_systemic_em: 0.4
-  vlos_systemic_ep: 0.4
+stellar_kinematics:
+  vlos_stellar: -105.8
+  vlos_stellar_em: 0.4
+  vlos_stellar_ep: 0.4
   vlos_sigma_central: 9.1
   vlos_sigma_central_em: 5.8
   vlos_sigma_central_ep: 16.3
-  ref_vlos: Stephens2006AJ....131.1426S
+  ref_stellar_kinematics: Stephens2006AJ....131.1426S
 age:
   age: 14.8
   age_em: 0.6

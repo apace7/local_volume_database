@@ -68,12 +68,12 @@ structure:
   rhalf_ep: 0.25
   spatial_model: plummer
   spatial_units: arcmin
-velocity:
-  ref_vlos: Fritz2019A&A...623A.129F
+stellar_kinematics:
+  ref_stellar_kinematics: Fritz2019A&A...623A.129F
   vlos_sigma_ul: 8.3
-  vlos_systemic: 274.2
-  vlos_systemic_em: 7.45
-  vlos_systemic_ep: 7.45
+  vlos_stellar: 274.2
+  vlos_stellar_em: 7.45
+  vlos_stellar_ep: 7.45
 star_formation_history:
   tau_50: 13.42
   tau_50_em: 1.19

@@ -12,6 +12,8 @@ name_discovery:
   other_name:
   - PGC385975
   name_lvg: LV J0616-5745
+notes:
+- The HI systemic velocity is from \citet{Warren2006AJ....131.2056W}; the HI flux is from \citet{Karachentsev2013AJ....145..101K}.
 distance:
   distance_fixed_host: true
   distance_measurement_method: host
@@ -19,11 +21,9 @@ m_v:
   apparent_magnitude_v: 16.53
   apparent_magnitude_b: 16.84
   ref_m_v: Karachentsev2013AJ....145..101K
-velocity:
-  vlos_systemic: 554
-  vlos_systemic_em: 4
-  vlos_systemic_ep: 4
-  ref_vlos: Warren2006AJ....131.2056W
 flux_HI:
   flux_HI: 2.7
+  vlos_systemic_HI: 554
+  vlos_systemic_HI_em: 4
+  vlos_systemic_HI_ep: 4
   ref_flux_HI: Karachentsev2013AJ....145..101K

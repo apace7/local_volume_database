@@ -39,11 +39,11 @@ proper_motion:
 structure:
   ref_structure: Minniti2011A&A...527A..81M
   rhalf: 1.0
-velocity:
-  ref_vlos: OlivaresCarvajal2022MNRAS.513.3993O
-  vlos_systemic: -324.9
-  vlos_systemic_em: 0.8
-  vlos_systemic_ep: 0.8
+stellar_kinematics:
+  ref_stellar_kinematics: OlivaresCarvajal2022MNRAS.513.3993O
+  vlos_stellar: -324.9
+  vlos_stellar_em: 0.8
+  vlos_stellar_ep: 0.8
 age:
   age: 12.1
   age_em: 1.2

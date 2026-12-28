@@ -26,11 +26,6 @@ m_v:
   apparent_magnitude_v: 12.59
   apparent_magnitude_b: 12.90
   ref_m_v: Karachentsev2013AJ....145..101K
-velocity:
-  vlos_systemic: 191
-  vlos_systemic_em: 8
-  vlos_systemic_ep: 8
-  ref_vlos: Stil2002A&A...389...29S
 flux_HI:
   flux_HI: 50.58
   vlos_systemic_HI: 191

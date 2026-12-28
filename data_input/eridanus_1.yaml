@@ -33,12 +33,12 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_ep: 0.05
   metallicity_spectroscopic_sigma_ul: 0.23
   ref_metallicity_spectroscopic: Geha2026arXiv260210202G
-velocity:
-  vlos_systemic: -18.4
-  vlos_systemic_em: 0.3
-  vlos_systemic_ep: 0.3
+stellar_kinematics:
+  vlos_stellar: -18.4
+  vlos_stellar_em: 0.3
+  vlos_stellar_ep: 0.3
   vlos_sigma_ul: 0.89
-  ref_vlos: Geha2026ApJ...999..140G
+  ref_stellar_kinematics: Geha2026ApJ...999..140G
 proper_motion:
   pmra: 0.51
   pmra_em: 0.039

@@ -13,6 +13,8 @@ name_discovery:
   - PGC 2793674
   ref_discovery:
   - Dreyer1910MmRAS..59..105D
+notes:
+- The systemic velocity is a catalog value from HyperLEDA \citep{Makarov2014A&A...570A..13M}; it is likely an HI velocity as the galaxy is detected in HI.
 distance:
   distance_fixed_host: true
   distance_measurement_method: host
@@ -28,11 +30,9 @@ structure:
   ref_structure: Carlsten2022ApJ...933...47C
   spatial_units: arcsec
   spatial_model: sersic
-velocity:
-  vlos_systemic: 1175
-  vlos_systemic_em: 33
-  vlos_systemic_ep: 33
-  ref_vlos: Makarov2014A&A...570A..13M
 flux_HI:
   flux_HI: 5.6
+  vlos_systemic_HI: 1175
+  vlos_systemic_HI_em: 33
+  vlos_systemic_HI_ep: 33
   ref_flux_HI: Makarov2014A&A...570A..13M

@@ -80,12 +80,12 @@ structure_sersic:
   rad_sersic_em: 0.4
   rad_sersic_ep: 0.4
   ref_structure_sersic: Munoz2018ApJ...860...66M
-velocity:
-  ref_vlos: Buttry2022MNRAS.514.1706B
+stellar_kinematics:
+  ref_stellar_kinematics: Buttry2022MNRAS.514.1706B
   vlos_sigma_ul: 3.5
-  vlos_systemic: -382.3
-  vlos_systemic_em: 0.7
-  vlos_systemic_ep: 0.7
+  vlos_stellar: -382.3
+  vlos_stellar_em: 0.7
+  vlos_stellar_ep: 0.7
 star_formation_history:
   tau_50: 12.88
   tau_50_em: 1.44

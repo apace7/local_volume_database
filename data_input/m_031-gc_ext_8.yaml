@@ -40,12 +40,12 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_em: 0.04
   metallicity_spectroscopic_ep: 0.04
   ref_metallicity_spectroscopic: Larsen2020Sci...370..970L
-velocity:
-  vlos_systemic: -118.4
+stellar_kinematics:
+  vlos_stellar: -118.4
   vlos_sigma: 13.3
   vlos_sigma_em: 0.8
   vlos_sigma_ep: 0.8
-  ref_vlos: Larsen2020Sci...370..970L
+  ref_stellar_kinematics: Larsen2020Sci...370..970L
 age:
   age: 13
   ref_age: Larsen2021A&A...651A.102L

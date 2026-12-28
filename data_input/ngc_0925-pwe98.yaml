@@ -12,6 +12,8 @@ name_discovery:
   type: dTrans
   ref_discovery:
   - Pisano1998AJ....115..975P
+notes:
+- The HI systemic velocity is from \citet{Pisano1998AJ....115..975P}; the HI flux is from \citet{Davis2024arXiv240903999D}.
 structure:
   rhalf: 32.3
   rhalf_em: 1.0
@@ -30,7 +32,5 @@ flux_HI:
   flux_HI: 10.3
   flux_HI_em: 0.44
   flux_HI_ep: 0.46
+  vlos_systemic_HI: 520
   ref_flux_HI: Davis2024arXiv240903999D
-velocity:
-  vlos_systemic: 520
-  ref_vlos: Pisano1998AJ....115..975P

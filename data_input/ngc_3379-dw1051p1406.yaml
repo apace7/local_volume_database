@@ -27,8 +27,8 @@ structure:
   ref_structure: Carlsten2022ApJ...933...47C
   spatial_units: arcsec
   spatial_model: sersic
-velocity:
-  vlos_systemic: 832
-  vlos_systemic_em: 53
-  vlos_systemic_ep: 53
-  ref_vlos: Karachentsev2013AJ....145..101K
+stellar_kinematics:
+  vlos_stellar: 832
+  vlos_stellar_em: 53
+  vlos_stellar_ep: 53
+  ref_stellar_kinematics: Karachentsev2013AJ....145..101K

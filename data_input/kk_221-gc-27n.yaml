@@ -18,8 +18,8 @@ distance:
 m_v:
   apparent_magnitude_v: 22.25
   ref_m_v: Sharina2005A&A...442...85S
-velocity:
-  vlos_systemic: 466 # [km/s]
-  vlos_systemic_em: 35
-  vlos_systemic_ep: 35
-  ref_vlos: Puzia2008ApJ...674..909P  
+stellar_kinematics:
+  vlos_stellar: 466 # [km/s]
+  vlos_stellar_em: 35
+  vlos_stellar_ep: 35
+  ref_stellar_kinematics: Puzia2008ApJ...674..909P  

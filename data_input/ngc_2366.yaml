@@ -35,9 +35,6 @@ structure:
   ellipticity_em: 0.02
   ellipticity_ep: 0.02
   ref_structure: Carlsten2021ApJ...922..267C
-velocity:
-  vlos_systemic: 100.1
-  ref_vlos: Walter2008AJ....136.2563W
 flux_HI:
   flux_HI:  233
   vlos_systemic_HI: 100.1

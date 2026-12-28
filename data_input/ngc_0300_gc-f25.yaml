@@ -39,11 +39,11 @@ metallicity_photometric:
   metallicity_photometric_em: 0.6
   metallicity_photometric_ep: 0.6
   ref_metallicity_photometric: Fielder2025ApJ...982L..41F
-velocity:
-  vlos_systemic: 190
-  vlos_systemic_em: 8
-  vlos_systemic_ep: 8
-  ref_vlos: Fielder2025ApJ...982L..41F
+stellar_kinematics:
+  vlos_stellar: 190
+  vlos_stellar_em: 8
+  vlos_stellar_ep: 8
+  ref_stellar_kinematics: Fielder2025ApJ...982L..41F
 age:
   age: 10
   ref_age: Fielder2025ApJ...982L..41F

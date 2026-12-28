@@ -24,11 +24,11 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_em: 0.25
   metallicity_spectroscopic_ep: 0.25
   ref_metallicity_spectroscopic: DaCosta1988ApJ...334..159D
-velocity:
-  vlos_systemic: -157
-  vlos_systemic_em: 30
-  vlos_systemic_ep: 30
-  ref_vlos: Sharina2006MNRAS.372.1259S
+stellar_kinematics:
+  vlos_stellar: -157
+  vlos_stellar_em: 30
+  vlos_stellar_ep: 30
+  ref_stellar_kinematics: Sharina2006MNRAS.372.1259S
 age:
   age: 9
   age_em: 2

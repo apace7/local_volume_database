@@ -30,11 +30,11 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_em: 0.20
   metallicity_spectroscopic_ep: 0.20
   ref_metallicity_spectroscopic: Olszewski1991AJ....101..515O
-velocity:
-  vlos_systemic: 278
-  vlos_systemic_em: 5
-  vlos_systemic_ep: 5
-  ref_vlos: Olszewski1991AJ....101..515O
+stellar_kinematics:
+  vlos_stellar: 278
+  vlos_stellar_em: 5
+  vlos_stellar_ep: 5
+  ref_stellar_kinematics: Olszewski1991AJ....101..515O
 age:
   age: 15.8
   ref_age: Mackey2003MNRAS.338...85M

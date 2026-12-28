@@ -79,11 +79,11 @@ structure_sersic:
   rad_sersic_em: 0.17
   rad_sersic_ep: 0.17
   ref_structure_sersic: Munoz2018ApJ...860...66M
-velocity:
-  ref_vlos: Walker2009AJ....137.3100W
+stellar_kinematics:
+  ref_stellar_kinematics: Walker2009AJ....137.3100W
   vlos_sigma: 7.9
   vlos_sigma_em: 1.3
   vlos_sigma_ep: 1.3
-  vlos_systemic: 224.3
-  vlos_systemic_em: 0.1
-  vlos_systemic_ep: 0.1
+  vlos_stellar: 224.3
+  vlos_stellar_em: 0.1
+  vlos_stellar_ep: 0.1

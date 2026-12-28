@@ -75,11 +75,11 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_sigma_em: 0.25
   metallicity_spectroscopic_sigma_ep: 0.29
   ref_metallicity_spectroscopic: Cerny2026arXiv261007182C
-velocity:
-  ref_vlos: Cerny2026arXiv261007182C
-  vlos_systemic: 129.9
-  vlos_systemic_em: 1.2
-  vlos_systemic_ep: 1.1
+stellar_kinematics:
+  ref_stellar_kinematics: Cerny2026arXiv261007182C
+  vlos_stellar: 129.9
+  vlos_stellar_em: 1.2
+  vlos_stellar_ep: 1.1
   vlos_sigma: 2.1
   vlos_sigma_em: 0.9
   vlos_sigma_ep: 1.5

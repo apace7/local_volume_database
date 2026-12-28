@@ -37,11 +37,6 @@ distance:
   distance_modulus_ep: 0.04
   ref_distance: Tully2009AJ....138..323T
   distance_measurement_method: trgb
-velocity:
-  vlos_systemic: 207
-  vlos_systemic_em: 2
-  vlos_systemic_ep: 2
-  ref_vlos: Haynes2011AJ....142..170H
 flux_HI:
   flux_HI: 0.98
   vlos_systemic_HI: 207

@@ -46,8 +46,8 @@ structure_sersic:
   ellipticity: 0.11
   position_angle: 3.6
   ref_structure_sersic: Chiboucas2013AJ....146..126C
-velocity:
-  vlos_systemic: -38.3
-  vlos_systemic_em: 9.8
-  vlos_systemic_ep: 9.8
-  ref_vlos: Toloba2016ApJ...830L..21T
+stellar_kinematics:
+  vlos_stellar: -38.3
+  vlos_stellar_em: 9.8
+  vlos_stellar_ep: 9.8
+  ref_stellar_kinematics: Toloba2016ApJ...830L..21T

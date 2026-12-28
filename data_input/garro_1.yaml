@@ -55,15 +55,15 @@ structure_king:
   rcore_em: 0.5
   rcore_ep: 0.7
   ref_structure_king: Pace2023MNRAS.526.1075P
-velocity:
-  ref_vlos: Pace2023MNRAS.526.1075P
+stellar_kinematics:
+  ref_stellar_kinematics: Pace2023MNRAS.526.1075P
   vlos_sigma: 0.4
   vlos_sigma_em: 0.3
   vlos_sigma_ep: 0.3
   vlos_sigma_ul: 0.8
-  vlos_systemic: 31.0
-  vlos_systemic_em: 0.1
-  vlos_systemic_ep: 0.1
+  vlos_stellar: 31.0
+  vlos_stellar_em: 0.1
+  vlos_stellar_ep: 0.1
 metallicity_isochrone:
   metallicity_isochrone: -0.7
   metallicity_isochrone_em: 0.2

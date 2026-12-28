@@ -140,7 +140,7 @@ def add_year(table, **kwargs):
                 print(exc)
     # return table['year']
 
-reference_column = ['ref_structure', 'ref_distance', 'ref_vlos', 'ref_proper_motion', 'ref_metallicity_spectroscopic', 'ref_structure_king', 'ref_age', 'ref_structure_sersic', 'ref_metallicity_isochrone', 'ref_flux_HI']
+reference_column = ['ref_structure', 'ref_distance', 'ref_stellar_kinematics', 'ref_proper_motion', 'ref_metallicity_spectroscopic', 'ref_structure_king', 'ref_age', 'ref_structure_sersic', 'ref_metallicity_isochrone', 'ref_flux_HI', 'ref_HI_kinematics']
 def get_citations(systems, style='individual', reference_column=reference_column):
     ## output references in citep{}
     if style=='individual':

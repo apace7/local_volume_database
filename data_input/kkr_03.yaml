@@ -19,6 +19,7 @@ name_discovery:
   type: dIrr
 notes:
 - Member of the Canes Venatici I cloud \citep{McConnachie2012AJ....144....4M}
+- The HI systemic velocity is from \citet{Begum2006MNRAS.365.1220B}, compiled by \citet{McConnachie2012AJ....144....4M}.
 distance:
   distance_modulus: 26.7
   distance_modulus_em: 0.12
@@ -40,13 +41,13 @@ structure:
   rhalf: 0.36
   rhalf_em: 0.04
   rhalf_ep: 0.04
-velocity:
-  ref_vlos: McConnachie2012AJ....144....4M
-  vlos_systemic: 63.3
-  vlos_systemic_em: 1.8
-  vlos_systemic_ep: 1.8
 metallicity_isochrone:
   metallicity_isochrone: -2.02
   metallicity_isochrone_em: 0.25
   metallicity_isochrone_ep: 0.25
   ref_metallicity_isochrone: McConnachie2006MNRAS.365.1263M
+flux_HI:
+  vlos_systemic_HI: 63.3
+  vlos_systemic_HI_em: 1.8
+  vlos_systemic_HI_ep: 1.8
+  ref_flux_HI: Begum2006MNRAS.365.1220B

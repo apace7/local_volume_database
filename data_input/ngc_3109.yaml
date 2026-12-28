@@ -20,6 +20,7 @@ name_discovery:
 notes:
 - Loose NGC 3109 subgroup. Interacting with Antlia? \citep{McConnachie2012AJ....144....4M}
 - 10 GC candidates in \citet{Demers1985AJ.....90.1967D}. However, there are no ra,dec coordinates provided.
+- The HI systemic velocity is from \citet{Koribalski2004AJ....128...16K}, compiled by \citet{McConnachie2012AJ....144....4M}.
 distance:
   distance_modulus: 25.57
   distance_modulus_em: 0.08
@@ -29,6 +30,9 @@ flux_HI:
   flux_HI: 1130.2
   flux_HI_em: 73.3
   flux_HI_ep: 73.3
+  vlos_systemic_HI: 403.0
+  vlos_systemic_HI_em: 2.0
+  vlos_systemic_HI_ep: 2.0
   ref_flux_HI: Putman2021ApJ...913...53P
 m_v:
   apparent_magnitude_v: 10.7
@@ -54,11 +58,6 @@ structure:
   rhalf: 4.3
   rhalf_em: 0.1
   rhalf_ep: 0.1
-velocity:
-  ref_vlos: McConnachie2012AJ....144....4M
-  vlos_systemic: 403.0
-  vlos_systemic_em: 2.0
-  vlos_systemic_ep: 2.0
 metallicity_isochrone:
   metallicity_isochrone: -1.84
   metallicity_isochrone_em: 0.2

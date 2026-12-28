@@ -64,12 +64,12 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_em: 0.12
   metallicity_spectroscopic_ep: 0.12
   ref_metallicity_spectroscopic: Cerny2026arXiv260217652C
-velocity:
-  vlos_systemic: -402.7
-  vlos_systemic_em: 0.6
-  vlos_systemic_ep: 0.6
+stellar_kinematics:
+  vlos_stellar: -402.7
+  vlos_stellar_em: 0.6
+  vlos_stellar_ep: 0.6
   vlos_sigma_ul: 3.2
-  ref_vlos: Simon2024ApJ...976..256S
+  ref_stellar_kinematics: Simon2024ApJ...976..256S
 metallicity_isochrone:
   metallicity_isochrone: -1.5
   ref_metallicity_isochrone: Mau2020ApJ...890..136M

@@ -44,14 +44,14 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_ep: 0.03
   metallicity_spectroscopic_sigma_ul: 0.22
   ref_metallicity_spectroscopic: Pace2023MNRAS.526.1075P
-velocity:
-  vlos_systemic: -9.8
-  vlos_systemic_em: 0.1
-  vlos_systemic_ep: 0.1
+stellar_kinematics:
+  vlos_stellar: -9.8
+  vlos_stellar_em: 0.1
+  vlos_stellar_ep: 0.1
   vlos_sigma: 0.6
   vlos_sigma_em: 0.1
   vlos_sigma_ep: 0.1
-  ref_vlos: Pace2023MNRAS.526.1075P
+  ref_stellar_kinematics: Pace2023MNRAS.526.1075P
 age:
   age: 3
   ref_age: Pace2023MNRAS.526.1075P

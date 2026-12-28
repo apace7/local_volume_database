@@ -51,11 +51,11 @@ structure_sersic:
   central_surface_brightness_em: 0.21
   central_surface_brightness_ep: 0.21
   ref_structure_sersic: Muller2017A&A...597A...7M
-velocity:
-  vlos_systemic: 656.3
-  vlos_systemic_em: 9.7
-  vlos_systemic_ep: 9.7
-  ref_vlos: Muller2021A&A...645A..92M
+stellar_kinematics:
+  vlos_stellar: 656.3
+  vlos_stellar_em: 9.7
+  vlos_stellar_ep: 9.7
+  ref_stellar_kinematics: Muller2021A&A...645A..92M
 age:
   age: 11.5
   age_em: 0.7

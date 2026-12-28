@@ -17,6 +17,8 @@ name_discovery:
   name_lvg: FS04
   ref_discovery:
   - Ferguson1990AJ....100....1F
+notes:
+- The systemic velocity is a catalog value from HyperLEDA \citep{Makarov2014A&A...570A..13M}; it is likely an HI velocity as the galaxy is detected in HI.
 m_v:
   apparent_magnitude_v: 15.15
   apparent_magnitude_v_em: 0.09
@@ -32,11 +34,9 @@ structure:
 distance:
   distance_fixed_host: true
   distance_measurement_method: host
-velocity:
-  vlos_systemic: 772
-  vlos_systemic_em: 1
-  vlos_systemic_ep: 1
-  ref_vlos: Makarov2014A&A...570A..13M
 flux_HI:
   flux_HI: 1.1
+  vlos_systemic_HI: 772
+  vlos_systemic_HI_em: 1
+  vlos_systemic_HI_ep: 1
   ref_flux_HI: Makarov2014A&A...570A..13M

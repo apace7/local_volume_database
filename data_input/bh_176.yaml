@@ -38,11 +38,11 @@ proper_motion:
 structure:
   ref_structure: Harris1996AJ....112.1487H
   rhalf: 0.9
-velocity:
-  ref_vlos: Vasquez2018A&A...619A..13V
-  vlos_systemic: 0.1
-  vlos_systemic_em: 0.7
-  vlos_systemic_ep: 0.7
+stellar_kinematics:
+  ref_stellar_kinematics: Vasquez2018A&A...619A..13V
+  vlos_stellar: 0.1
+  vlos_stellar_em: 0.7
+  vlos_stellar_ep: 0.7
 age:
   age: 7
   age_em: 0.5

@@ -35,15 +35,15 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_em: 0.02
   metallicity_spectroscopic_ep: 0.02
   ref_metallicity_spectroscopic: Geha2026arXiv260210202G
-velocity:
-  vlos_systemic: -20.9
-  vlos_systemic_em: 0.5
-  vlos_systemic_ep: 0.5
+stellar_kinematics:
+  vlos_stellar: -20.9
+  vlos_stellar_em: 0.5
+  vlos_stellar_ep: 0.5
   vlos_sigma: 4.69
   vlos_sigma_em: 0.38
   vlos_sigma_ep: 0.43
   vlos_sigma_ul: -999.0
-  ref_metallicity_spectroscopic: Geha2026ApJ...999..140G
+  ref_stellar_kinematics: Geha2026ApJ...999..140G
 proper_motion:
   pmra: 0.007
   pmra_em: 0.028
@@ -74,14 +74,3 @@ structure_sersic:
   rad_sersic_em: 0.01
   rad_sersic_ep: 0.01
   ref_structure_sersic: Munoz2018ApJ...860...66M
-velocity:
-  ref_vlos: Baumgardt2018MNRAS.478.1520B
-  vlos_systemic: -21.1
-  vlos_systemic_em: 0.31
-  vlos_systemic_ep: 0.31
-  vlos_sigma: 4.61
-  vlos_sigma_em: 0.53
-  vlos_sigma_ep: 0.53
-  vlos_sigma_central: 6.7
-  vlos_sigma_central_em: 0.72
-  vlos_sigma_central_ep: 0.87

@@ -26,12 +26,12 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_em: 0.011
   metallicity_spectroscopic_ep: 0.011
   ref_metallicity_spectroscopic: Larsen2022A&A...660A..88L
-velocity:
-  vlos_systemic: -37
-  vlos_systemic_em: 2
-  vlos_systemic_ep: 2
+stellar_kinematics:
+  vlos_stellar: -37
+  vlos_stellar_em: 2
+  vlos_stellar_ep: 2
   vlos_sigma: 9.2
-  ref_vlos: Veljanoski2015MNRAS.452..320V
+  ref_stellar_kinematics: Veljanoski2015MNRAS.452..320V
 metallicity_isochrone:
   metallicity_isochrone: -1.0
   metallicity_isochrone_em: 0.4

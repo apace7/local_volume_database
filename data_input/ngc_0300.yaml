@@ -12,6 +12,7 @@ name_discovery:
   type: Sc
 notes:
 - NGC 55 sub-group, forming "bridge" to Sculptor? \citep{McConnachie2012AJ....144....4M}
+- The HI systemic velocity is from \citet{Koribalski2004AJ....128...16K}, compiled by \citet{McConnachie2012AJ....144....4M}.
 distance:
   distance_modulus: 26.60
   distance_modulus_em: 0.06
@@ -22,6 +23,9 @@ flux_HI:
   flux_HI: 1720.0
   flux_HI_em: 181.0
   flux_HI_ep: 181.0
+  vlos_systemic_HI: 146.0
+  vlos_systemic_HI_em: 2.0
+  vlos_systemic_HI_ep: 2.0
   ref_flux_HI: Westmeier2011MNRAS.410.2217W
 location:
   dec: -37.68444444
@@ -41,8 +45,3 @@ structure:
   position_angle_ep: 2.0
   ref_structure: McConnachie2012AJ....144....4M
   rhalf: 5.0
-velocity:
-  ref_vlos: McConnachie2012AJ....144....4M
-  vlos_systemic: 146.0
-  vlos_systemic_em: 2.0
-  vlos_systemic_ep: 2.0

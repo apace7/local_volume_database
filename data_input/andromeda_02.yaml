@@ -56,14 +56,14 @@ structure_king:
   rking: 22.0
   rking_em: 1.0
   rking_ep: 1.0
-velocity:
-  ref_vlos: Ho2012ApJ...758..124H
+stellar_kinematics:
+  ref_stellar_kinematics: Ho2012ApJ...758..124H
   vlos_sigma: 7.8
   vlos_sigma_em: 1.1
   vlos_sigma_ep: 1.1
-  vlos_systemic: -192.4
-  vlos_systemic_em: 0.5
-  vlos_systemic_ep: 0.5
+  vlos_stellar: -192.4
+  vlos_stellar_em: 0.5
+  vlos_stellar_ep: 0.5
   vlos_rotation: 10.9
   vlos_rotation_em: 2.4
   vlos_rotation_ep: 2.4

@@ -33,9 +33,6 @@ distance:
   distance_modulus_ep: 0.08
   ref_distance: Karachentsev2018ApJ...858...62K
   distance_measurement_method: trgb
-velocity:
-  vlos_systemic: 557
-  ref_vlos: Eder2000ApJS..131...47E
 flux_HI:
   flux_HI: 2.27
   vlos_systemic_HI: 557

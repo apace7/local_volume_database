@@ -36,11 +36,6 @@ m_v:
   apparent_magnitude_v_em: 0.1
   apparent_magnitude_v_ep: 0.1
   ref_m_v: Carlsten2022ApJ...933...47C
-velocity:
-  vlos_systemic: 249.6
-  vlos_systemic_em: 5.0
-  vlos_systemic_ep: 5.0
-  ref_vlos: Westmeier2017MNRAS.472.4832W
 flux_HI:
   flux_HI: 1.40
   vlos_systemic_HI: 249.6

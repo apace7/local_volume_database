@@ -33,11 +33,11 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_em: 0.07
   metallicity_spectroscopic_ep: 0.07
   ref_metallicity_spectroscopic: Muller2021A&A...645A..92M
-velocity:
-  vlos_systemic: 752.6
-  vlos_systemic_em: 4.0
-  vlos_systemic_ep: 4.0
-  ref_vlos: Muller2021A&A...645A..92M
+stellar_kinematics:
+  vlos_stellar: 752.6
+  vlos_stellar_em: 4.0
+  vlos_stellar_ep: 4.0
+  ref_stellar_kinematics: Muller2021A&A...645A..92M
 age:
   age: 7.6
   age_em: 1.2

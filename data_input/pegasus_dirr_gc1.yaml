@@ -40,11 +40,11 @@ structure_king:
   rcore_ep: 0.015
   rking: 0.61
   ref_structure_king: Cole2017ApJ...837...54C
-velocity:
-  vlos_systemic: -176.5
-  vlos_systemic_em: 9.5
-  vlos_systemic_ep: 9.5
-  ref_vlos: Leaman2020MNRAS.492.5102L
+stellar_kinematics:
+  vlos_stellar: -176.5
+  vlos_stellar_em: 9.5
+  vlos_stellar_ep: 9.5
+  ref_stellar_kinematics: Leaman2020MNRAS.492.5102L
 age:
   age: 12.3
   age_em: 0.8

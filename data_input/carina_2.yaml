@@ -60,11 +60,11 @@ structure:
   rhalf: 8.69
   rhalf_em: 0.75
   rhalf_ep: 0.75
-velocity:
-  ref_vlos: Li2018ApJ...857..145L
+stellar_kinematics:
+  ref_stellar_kinematics: Li2018ApJ...857..145L
   vlos_sigma: 3.4
   vlos_sigma_em: 0.8
   vlos_sigma_ep: 1.2
-  vlos_systemic: 477.2
-  vlos_systemic_em: 1.2
-  vlos_systemic_ep: 1.2
+  vlos_stellar: 477.2
+  vlos_stellar_em: 1.2
+  vlos_stellar_ep: 1.2

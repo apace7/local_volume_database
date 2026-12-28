@@ -26,6 +26,9 @@ distance:
   ref_distance: McConnachie2012AJ....144....4M
 flux_HI:
   flux_HI: 9.74
+  vlos_systemic_HI: 213.9
+  vlos_systemic_HI_em: 2.5
+  vlos_systemic_HI_ep: 2.5
   ref_flux_HI: Young2003ApJ...592..111Y
 m_v:
   apparent_magnitude_v: 14.64
@@ -42,8 +45,3 @@ structure:
   ellipticity_em: 0.02
   ellipticity_ep: 0.02
   ref_structure: Carlsten2021ApJ...922..267C
-velocity:
-  ref_vlos: Young2003ApJ...592..111Y
-  vlos_systemic: 213.9
-  vlos_systemic_em: 2.5
-  vlos_systemic_ep: 2.5

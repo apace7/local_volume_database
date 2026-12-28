@@ -42,14 +42,14 @@ structure:
   rhalf: 0.8
   rhalf_em: 0.3
   rhalf_ep: 0.4
-velocity:
-  ref_vlos: Tollerud2012ApJ...752...45T
+stellar_kinematics:
+  ref_stellar_kinematics: Tollerud2012ApJ...752...45T
   vlos_sigma: 5.8
   vlos_sigma_em: 2.0
   vlos_sigma_ep: 2.0
-  vlos_systemic: -185.4
-  vlos_systemic_em: 2.4
-  vlos_systemic_ep: 2.4
+  vlos_stellar: -185.4
+  vlos_stellar_em: 2.4
+  vlos_stellar_ep: 2.4
 star_formation_history:
   tau_50: 10.5
   tau_50_em: 1.3

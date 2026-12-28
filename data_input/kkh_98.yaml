@@ -12,6 +12,8 @@ name_discovery:
   ref_discovery:
   - Karachentsev2001A&A...366..428K
   type: dIrr  
+notes:
+- The HI systemic velocity is from \citet{Huchtmeier2003A&A...401..483H}, compiled by \citet{McConnachie2012AJ....144....4M}.
 distance:
   distance_modulus: 27.01
   distance_modulus_em: 0.09
@@ -33,13 +35,13 @@ structure:
   rhalf: 0.64
   rhalf_em: 0.06
   rhalf_ep: 0.06
-velocity:
-  ref_vlos: McConnachie2012AJ....144....4M
-  vlos_systemic: -136.9
-  vlos_systemic_em: 1.0
-  vlos_systemic_ep: 1.0
 metallicity_isochrone:
   metallicity_isochrone: -1.94
   metallicity_isochrone_em: 0.25
   metallicity_isochrone_ep: 0.25
   ref_metallicity_isochrone: McConnachie2006MNRAS.365.1263M
+flux_HI:
+  vlos_systemic_HI: -136.9
+  vlos_systemic_HI_em: 1.0
+  vlos_systemic_HI_ep: 1.0
+  ref_flux_HI: Huchtmeier2003A&A...401..483H

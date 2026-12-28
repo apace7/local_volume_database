@@ -14,6 +14,8 @@ name_discovery:
   ref_discovery:
   - Nilson1973ugcg.book.....N
   - Dreyer1888MmRAS..49....1D
+notes:
+- The systemic velocity is a catalog value from the Updated Nearby Galaxy Catalog \citep{Karachentsev2013AJ....145..101K}; it is likely an HI velocity as the galaxy is detected in HI.
 distance:
   distance_modulus: 29.21
   distance_modulus_em: 0.06
@@ -21,6 +23,6 @@ distance:
   ref_distance: Tully2009AJ....138..323T
 m_v:
   apparent_magnitude_v: 7.23
-velocity:
-  vlos_systemic: 240
-  ref_vlos: Karachentsev2013AJ....145..101K
+flux_HI:
+  vlos_systemic_HI: 240
+  ref_flux_HI: Karachentsev2013AJ....145..101K

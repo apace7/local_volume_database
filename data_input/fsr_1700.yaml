@@ -51,11 +51,11 @@ metallicity_isochrone:
   metallicity_isochrone_em: 0.2
   metallicity_isochrone_ep: 0.2
   ref_metallicity_isochrone: Saroon2024A&A...689A.115S
-velocity:
-  vlos_systemic: 5.67
-  vlos_systemic_em: 0.63
-  vlos_systemic_ep: 0.64
+stellar_kinematics:
+  vlos_stellar: 5.67
+  vlos_stellar_em: 0.63
+  vlos_stellar_ep: 0.64
   vlos_sigma: 0.95
   vlos_sigma_em: 0.48
   vlos_sigma_ep: 0.48
-  ref_vlos: Petralia2026A&A...707A..83P
+  ref_stellar_kinematics: Petralia2026A&A...707A..83P

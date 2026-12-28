@@ -43,11 +43,11 @@ structure:
   ellipticity_ep: 0.02
   ref_structure: McConnachie2012AJ....144....4M
   rhalf: 2.65
-velocity:
-  ref_vlos: McConnachie2012AJ....144....4M
-  vlos_systemic: -348.0
-  vlos_systemic_em: 1.0
-  vlos_systemic_ep: 1.0
+stellar_kinematics:
+  ref_stellar_kinematics: McConnachie2012AJ....144....4M
+  vlos_stellar: -348.0
+  vlos_stellar_em: 1.0
+  vlos_stellar_ep: 1.0
 proper_motion:
   pmra: -0.002
   pmra_em: 0.008

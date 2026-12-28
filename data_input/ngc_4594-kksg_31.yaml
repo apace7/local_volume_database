@@ -31,11 +31,11 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_em: 0.3
   metallicity_spectroscopic_ep: 0.3
   ref_metallicity_spectroscopic: Crosby2025MNRAS.536.2072C
-velocity:
-  vlos_systemic: 1309
-  vlos_systemic_em: 22
-  vlos_systemic_ep: 22
-  ref_vlos: Crosby2025MNRAS.536.2072C
+stellar_kinematics:
+  vlos_stellar: 1309
+  vlos_stellar_em: 22
+  vlos_stellar_ep: 22
+  ref_stellar_kinematics: Crosby2025MNRAS.536.2072C
 age:
   age: 6.5
   age_em: 1.9

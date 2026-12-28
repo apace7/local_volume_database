@@ -24,11 +24,11 @@ distance:
 m_v:
   apparent_magnitude_v: 10.13
   ref_m_v: Makarov2014A&A...570A..13M
-velocity:
-  vlos_systemic: 696
-  vlos_systemic_em: 7
-  vlos_systemic_ep: 7
-  ref_vlos: Makarov2014A&A...570A..13M
+stellar_kinematics:
+  vlos_stellar: 696
+  vlos_stellar_em: 7
+  vlos_stellar_ep: 7
+  ref_stellar_kinematics: Makarov2014A&A...570A..13M
 flux_HI:
   flux_HI: 19.77
   ref_flux_HI: Makarov2014A&A...570A..13M

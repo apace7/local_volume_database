@@ -12,6 +12,8 @@ name_discovery:
   other_name:
   - HIPASS J1309-27
   - PGC045628
+notes:
+- The HI systemic velocity is from \citet{Doyle2005MNRAS.361...34D}; the HI flux is from \citet{Karachentsev2013AJ....145..101K}.
 structure:
   rhalf: 14.3
   spatial_units:  arcsec
@@ -24,11 +26,9 @@ distance:
 m_v:
   apparent_magnitude_v: 14.34
   ref_m_v: Muller2017A&A...597A...7M
-velocity:
-  vlos_systemic: 683.9
-  vlos_systemic_em: 18.0
-  vlos_systemic_ep: 18.0
-  ref_vlos: Doyle2005MNRAS.361...34D
 flux_HI:
   flux_HI:  6.61
+  vlos_systemic_HI: 683.9
+  vlos_systemic_HI_em: 18.0
+  vlos_systemic_HI_ep: 18.0
   ref_flux_HI: Karachentsev2013AJ....145..101K 

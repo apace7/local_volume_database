@@ -42,11 +42,11 @@ structure:
   ref_structure: Baumgardt2018MNRAS.478.1520B
   rhalf: 1.19
 table: gc_harris
-velocity:
-  ref_vlos: Baumgardt2018MNRAS.478.1520B
+stellar_kinematics:
+  ref_stellar_kinematics: Baumgardt2018MNRAS.478.1520B
   vlos_sigma: 4.3
   vlos_sigma_em: 0.4
-  vlos_systemic: -107.45
-  vlos_systemic_em: 0.29
-  vlos_systemic_ep: 0.29
+  vlos_stellar: -107.45
+  vlos_stellar_em: 0.29
+  vlos_stellar_ep: 0.29
   vlos_sigma_ep: 0.4

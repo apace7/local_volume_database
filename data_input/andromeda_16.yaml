@@ -42,14 +42,14 @@ structure:
   rhalf: 1.0
   rhalf_em: 0.1
   rhalf_ep: 0.1
-velocity:
-  ref_vlos: Tollerud2012ApJ...752...45T
+stellar_kinematics:
+  ref_stellar_kinematics: Tollerud2012ApJ...752...45T
   vlos_sigma: 3.8
   vlos_sigma_em: 2.9
   vlos_sigma_ep: 2.9
-  vlos_systemic: -367.3
-  vlos_systemic_em: 2.8
-  vlos_systemic_ep: 2.8
+  vlos_stellar: -367.3
+  vlos_stellar_em: 2.8
+  vlos_stellar_ep: 2.8
 metallicity_photometric:
   metallicity_photometric: -2.17
   metallicity_photometric_em: 0.05

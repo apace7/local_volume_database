@@ -14,6 +14,8 @@ name_discovery:
   name_lvg: UGC05944
   ref_discovery:
   - Nilson1973ugcg.book.....N
+notes:
+- The systemic velocity is a catalog value from the Updated Nearby Galaxy Catalog \citep{Karachentsev2013AJ....145..101K}; it is likely an HI velocity as the galaxy is detected in HI.
 structure:
   rhalf: 20.6
   rhalf_em: 1.0
@@ -32,11 +34,9 @@ m_v:
   apparent_magnitude_v_em: 0.09
   apparent_magnitude_v_ep: 0.09
   ref_m_v: Carlsten2022ApJ...933...47C
-velocity:
-  vlos_systemic: 1073
-  vlos_systemic_em: 27
-  vlos_systemic_ep: 27
-  ref_vlos: Karachentsev2013AJ....145..101K
 flux_HI:
   flux_HI: 0.11
+  vlos_systemic_HI: 1073
+  vlos_systemic_HI_em: 27
+  vlos_systemic_HI_ep: 27
   ref_flux_HI: Makarov2014A&A...570A..13M

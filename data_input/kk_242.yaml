@@ -31,11 +31,11 @@ distance:
 m_v:
   apparent_magnitude_v: 18.11
   ref_m_v: Koda2015ApJ...802L..24K
-velocity:
-  vlos_systemic: -66
-  vlos_systemic_em: 10
-  vlos_systemic_ep: 10
-  ref_vlos: Pustilnik2022MNRAS.516.6180P
+stellar_kinematics:
+  vlos_stellar: -66
+  vlos_stellar_em: 10
+  vlos_stellar_ep: 10
+  ref_stellar_kinematics: Pustilnik2022MNRAS.516.6180P
 flux_HI:
   flux_HI_ul: 0.1
   ref_flux_HI: Karachentsev2022AJ....163...51K 

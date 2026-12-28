@@ -16,8 +16,8 @@ name_discovery:
 distance:
   distance_fixed_host: true
   distance_measurement_method: host
-velocity:
-  vlos_systemic: 73.0
-  vlos_systemic_em: 17.0
-  vlos_systemic_ep: 17.0
-  ref_vlos: Nantais2010AJ....139.1178N
+stellar_kinematics:
+  vlos_stellar: 73.0
+  vlos_stellar_em: 17.0
+  vlos_stellar_ep: 17.0
+  ref_stellar_kinematics: Nantais2010AJ....139.1178N

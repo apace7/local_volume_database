@@ -25,8 +25,8 @@ m_v:
   apparent_magnitude_v: 17.98
   mean_ebv: 0.063
   ref_m_v: Huxor2014MNRAS.442.2165H
-velocity:
-  vlos_systemic: -468
-  vlos_systemic_em: 11
-  vlos_systemic_ep: 11
-  ref_vlos: Mackey2019MNRAS.484.1756M
+stellar_kinematics:
+  vlos_stellar: -468
+  vlos_stellar_em: 11
+  vlos_stellar_ep: 11
+  ref_stellar_kinematics: Mackey2019MNRAS.484.1756M

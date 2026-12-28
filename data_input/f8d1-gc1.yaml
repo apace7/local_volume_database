@@ -34,11 +34,11 @@ structure_king:
   rking: 0.084 # [arcmin]
   spatial_units: arcmin
   ref_structure_king: Caldwell1998AJ....115..535C
-velocity:
-  vlos_systemic: -108 # [km/s]
-  vlos_systemic_em: 23
-  vlos_systemic_ep: 23
-  ref_vlos: Forbes2024PASA...41...44F 
+stellar_kinematics:
+  vlos_stellar: -108 # [km/s]
+  vlos_stellar_em: 23
+  vlos_stellar_ep: 23
+  ref_stellar_kinematics: Forbes2024PASA...41...44F 
 age:
   age: 0.48 ## [Gyr]
   age_em: 0.2

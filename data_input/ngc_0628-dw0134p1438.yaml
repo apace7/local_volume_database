@@ -27,13 +27,11 @@ structure:
   ref_structure: Carlsten2022ApJ...933...47C
   spatial_units: arcsec
   spatial_model: sersic
-velocity:
-  vlos_systemic: 731
-  vlos_systemic_em: 16
-  vlos_systemic_ep: 16
-  ref_vlos: Haynes2011AJ....142..170H
 flux_HI:
   flux_HI: 1.05
   flux_HI_em: 0.04
   flux_HI_ep: 0.04
+  vlos_systemic_HI: 731
+  vlos_systemic_HI_em: 16
+  vlos_systemic_HI_ep: 16
   ref_flux_HI: Haynes2011AJ....142..170H
