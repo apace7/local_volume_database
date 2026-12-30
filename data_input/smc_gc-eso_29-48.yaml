@@ -3,6 +3,7 @@ table: gc_dwarf_hosted
 location:
   ra: 23.608333
   dec: -72.874444
+  ref_location: Lindsay1958MNRAS.118..172L
 name_discovery:
   discovery_year: 1958
   confirmed_star_cluster: 1

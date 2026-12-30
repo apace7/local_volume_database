@@ -1,8 +1,8 @@
 key: cena-mm-dw01
 table: dwarf_local_field_distant
 location:
-  ra: 202.5594167
-  dec: -41.89327778
+  ra: 202.559625
+  dec: -41.892994
   ref_location: Crnojevic2019ApJ...872...80C
 name_discovery:
   confirmed_dwarf: 1

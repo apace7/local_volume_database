@@ -3,6 +3,7 @@ table: gc_dwarf_hosted
 location:
   ra: 13.522875
   dec: -37.386456
+  ref_location: Olsen2004AJ....127.2674O
 name_discovery:
   confirmed_star_cluster: 1
   confirmed_real: 1

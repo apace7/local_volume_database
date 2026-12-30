@@ -3,6 +3,7 @@ table: gc_dwarf_hosted
 location:
   ra: 206.5033333
   dec: -36.32888889
+  ref_location: Fahrion2020A&A...634A..53F
 name_discovery:
   confirmed_star_cluster: 1
   confirmed_real: 1

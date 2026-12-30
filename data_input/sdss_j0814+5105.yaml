@@ -3,6 +3,7 @@ table: candidate
 location:
   ra: 123.42499999999998 # [deg]
   dec: 51.090833333333336 # [deg]
+  ref_location: Liu2008A&A...477..139L
 name_discovery:
   discovery_year: 2008
   false_positive: 1
@@ -12,6 +13,7 @@ name_discovery:
   - Liu2008A&A...477..139L
   ref_false_positive:
   - DrlicaWagner2020ApJ...893...47D
+  candidate_confidence: low
 notes:
   - Lack of detection in DES year 3/Pan-starrs DR1 search \citep{DrlicaWagner2020ApJ...893...47D}.
 structure:

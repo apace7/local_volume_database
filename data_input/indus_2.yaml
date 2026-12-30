@@ -3,6 +3,7 @@ table: candidate
 location:
   ra: 309.72
   dec: -46.16
+  ref_location: DrlicaWagner2015ApJ...813..109D
 name_discovery:
   discovery_year: 2015
   false_positive: 1

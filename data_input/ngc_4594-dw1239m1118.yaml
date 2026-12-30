@@ -3,6 +3,7 @@ table: candidate
 location:
   ra: 189.904167
   dec: -11.308889
+  ref_location: Crosby2024MNRAS.527.9118C
 name_discovery:
   confirmed_dwarf: 0
   confirmed_real: 0

@@ -3,6 +3,7 @@ table: dwarf_local_field_distant
 location:
   ra: 51.261667
   dec: -40.358889
+  ref_location: Byun2020ApJ...891...18B
 name_discovery:
   confirmed_dwarf: 0
   confirmed_real: 0

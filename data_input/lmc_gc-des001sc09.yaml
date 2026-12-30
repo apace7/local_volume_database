@@ -3,6 +3,7 @@ table: gc_dwarf_hosted
 location:
   ra: 82.95684
   dec: -63.32252
+  ref_location: Pieres2016MNRAS.461..519P
 name_discovery:
   confirmed_star_cluster: 0
   confirmed_real: 0

@@ -3,6 +3,7 @@ table: dwarf_local_field_distant
 location:
   ra: 170.83
   dec: 13.63
+  ref_location: Carlsten2022ApJ...933...47C
 name_discovery:
   discovery_year: 1910
   confirmed_dwarf: 1

@@ -3,6 +3,7 @@ table: gc_dwarf_hosted
 location:
   ra: 202.558373
   dec: -41.892037
+  ref_location: Dumont2022ApJ...929..147D
 name_discovery:
   confirmed_star_cluster: 1
   confirmed_real: 1

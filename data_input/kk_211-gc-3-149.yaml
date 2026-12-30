@@ -1,8 +1,9 @@
 key: kk_211-gc-3-149
 table: gc_dwarf_hosted
 location:
-  ra: 205.523  # [deg]
-  dec: -45.205 # [deg]
+  ra: 205.523333  # [deg]
+  dec: -45.205556 # [deg]
+  ref_location: Sharina2005A&A...442...85S
 name_discovery:
   confirmed_star_cluster: 1
   confirmed_real: 1

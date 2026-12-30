@@ -3,6 +3,7 @@ table: dwarf_local_field_distant
 location:
   ra: 202.725
   dec: -32.30583333333333
+  ref_location: Muller2015A&A...583A..79M
 name_discovery:
   confirmed_dwarf: 0
   confirmed_real: 0

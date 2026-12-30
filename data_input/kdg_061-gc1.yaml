@@ -1,8 +1,9 @@
 key: kdg_061-gc1
 table: gc_dwarf_hosted
 location:
-  ra: 149.26166666666663  # [deg]
-  dec: 68.59305555555555 # [deg]
+  ra: 149.261667  # [deg]
+  dec: 68.593056 # [deg]
+  ref_location: Sharina2005A&A...442...85S
 name_discovery:
   confirmed_star_cluster: 1
   confirmed_real: 1

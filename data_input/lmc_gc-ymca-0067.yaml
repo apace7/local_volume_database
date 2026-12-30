@@ -3,6 +3,7 @@ table: gc_dwarf_hosted
 location:
   ra: 97.0305
   dec: -67.2605
+  ref_location: Gatto2024A&A...690A.164G
 name_discovery:
   confirmed_star_cluster: 0
   confirmed_real: 0

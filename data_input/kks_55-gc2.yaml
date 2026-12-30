@@ -3,6 +3,7 @@ table: gc_dwarf_hosted
 location:
   ra: 200.5577875
   dec: -42.73473333
+  ref_location: Muller2021A&A...645A..92M
 name_discovery:
   confirmed_star_cluster: 1
   confirmed_real: 1

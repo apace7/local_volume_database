@@ -14,6 +14,7 @@ name_discovery:
   ref_false_positive:
   - Martin2008ApJ...684.1075M
   - DrlicaWagner2020ApJ...893...47D
+  candidate_confidence: low
 notes:
   - Detection/convergence parameters from \citep{Martin2008ApJ...684.1075M}.
   - Lack of detection in DES year 3/Pan-starrs DR1 search \citep{DrlicaWagner2020ApJ...893...47D}.

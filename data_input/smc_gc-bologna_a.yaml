@@ -3,6 +3,7 @@ table: gc_dwarf_hosted
 location:
   ra: 5.377083333333332
   dec: -71.93527777777778
+  ref_location: Bellazzini2005A&A...435..871B
 name_discovery:
   confirmed_star_cluster: 0
   confirmed_real: 1

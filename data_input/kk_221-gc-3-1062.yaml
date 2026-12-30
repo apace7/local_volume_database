@@ -3,6 +3,7 @@ table: gc_dwarf_hosted
 location:
   ra: 207.20083  # [deg]
   dec: -46.9961 # [deg]
+  ref_location: Sharina2005A&A...442...85S
 name_discovery:
   confirmed_star_cluster: 0
   confirmed_real: 0

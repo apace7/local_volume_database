@@ -3,6 +3,7 @@ table: gc_dwarf_hosted
 location:
   ra: 311.7158333
   dec: -12.84805556
+  ref_location: Greggio1993AJ....105..894G
 name_discovery:
   confirmed_star_cluster: 0
   confirmed_real: 0

@@ -35,8 +35,8 @@ structure:
   ellipticity: 0.6
   ref_structure: Karachentsev2013AJ....145..101K
   rhalf: 2.45
-stellar_kinematics:
-  ref_stellar_kinematics: Karachentsev2015AN....336..707K
-  vlos_stellar: 316.0
-  vlos_stellar_em: 7.0
-  vlos_stellar_ep: 7.0
+globular_cluster_kinematics:
+  ref_globular_cluster_kinematics: Karachentsev2015AN....336..707K
+  vlos_systemic_gc: 316.0
+  vlos_systemic_gc_em: 7.0
+  vlos_systemic_gc_ep: 7.0

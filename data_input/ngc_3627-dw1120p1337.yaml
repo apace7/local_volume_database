@@ -31,8 +31,8 @@ structure:
   ref_structure: Carlsten2022ApJ...933...47C
   spatial_units: arcsec
   spatial_model: sersic
-stellar_kinematics:
-  vlos_stellar: 815
-  vlos_stellar_em: 4
-  vlos_stellar_ep: 4
-  ref_stellar_kinematics: Jennings2015ApJ...812L..10J
+globular_cluster_kinematics:
+  vlos_systemic_gc: 815
+  vlos_systemic_gc_em: 4
+  vlos_systemic_gc_ep: 4
+  ref_globular_cluster_kinematics: Jennings2015ApJ...812L..10J

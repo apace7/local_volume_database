@@ -15,6 +15,8 @@ name_discovery:
   - M96-DF11
   - dw1046p1401
   name_lvg: KK93
+  ref_discovery:
+  - Karachentseva1998A&AS..127..409K
 m_v:
   apparent_magnitude_v: 16.45
   apparent_magnitude_v_em: 0.09

@@ -3,6 +3,7 @@ table: candidate
 location:
   ra: 161.708
   dec: 11.304
+  ref_location: Carlsten2022ApJ...933...47C
 name_discovery:
   confirmed_dwarf: 0
   confirmed_real: 0

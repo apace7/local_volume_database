@@ -3,6 +3,7 @@ table: candidate
 location:
   ra: 283.908333
   dec: -29.99
+  ref_location: Minniti2021A&A...647L...4M
 name_discovery:
   confirmed_star_cluster: 0
   confirmed_real: 0

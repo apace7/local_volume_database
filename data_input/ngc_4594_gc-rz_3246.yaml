@@ -3,6 +3,7 @@ table: gc_dwarf_hosted
 location:
   ra: 189.96421
   dec: -11.735100
+  ref_location: Dowell2014AJ....147..150D
 name_discovery:
   confirmed_star_cluster: 1
   confirmed_real: 1

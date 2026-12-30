@@ -3,6 +3,7 @@ table: dwarf_local_field_distant
 location:
   ra: 8.243
   dec: -23.279194
+  ref_location: MartinezDelgado2026A&A...705A..77M
 name_discovery:
   confirmed_dwarf: 0
   confirmed_real: 0

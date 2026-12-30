@@ -3,6 +3,7 @@ table: misc
 location:
   ra: 12
   dec: -64.8 
+  ref_location: Pieres2017MNRAS.468.1349P
 name_discovery:
   confirmed_dwarf: 0
   confirmed_real: 0

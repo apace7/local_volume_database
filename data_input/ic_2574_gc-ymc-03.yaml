@@ -3,6 +3,7 @@ table: candidate
 location:
   ra: 156.9375
   dec: 68.365497
+  ref_location: Karim2024MNRAS.530.4936K
 name_discovery:
   confirmed_star_cluster: 0
   confirmed_real: 1

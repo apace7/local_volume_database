@@ -3,6 +3,7 @@ table: gc_dwarf_hosted
 location:
   ra: 8.541666666666666 
   dec: 49.04416666666666
+  ref_location: Veljanoski2013MNRAS.435.3654V
 name_discovery:
   confirmed_star_cluster: 1
   confirmed_real: 1

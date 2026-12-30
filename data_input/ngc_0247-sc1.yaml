@@ -3,6 +3,7 @@ table: gc_dwarf_hosted
 location:
   ra: 11.71154
   dec: -20.65142
+  ref_location: Romanowsky2023MNRAS.518.3164R
 name_discovery:
   confirmed_star_cluster: 1
   confirmed_real: 1

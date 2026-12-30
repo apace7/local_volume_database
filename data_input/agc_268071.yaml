@@ -3,6 +3,7 @@ table: dwarf_local_field
 location:
   ra: 243.23167
   dec: 14.3459167
+  ref_location: Rhode2023AJ....166..113R
 name_discovery:
   confirmed_dwarf: 0
   confirmed_real: 0

@@ -3,6 +3,7 @@ table: gc_dwarf_hosted
 location:
   ra: 200.4991667
   dec: -42.53513889
+  ref_location: Georgiev2009MNRAS.392..879G
 name_discovery:
   confirmed_star_cluster: 1
   confirmed_real: 1

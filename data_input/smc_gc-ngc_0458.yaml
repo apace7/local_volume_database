@@ -3,6 +3,7 @@ table: gc_dwarf_hosted
 location:
   ra: 18.720583
   dec: -71.55
+  ref_location: Mackey2003MNRAS.338..120M
 name_discovery:
   discovery_year: 1888
   confirmed_star_cluster: 1

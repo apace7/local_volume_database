@@ -3,6 +3,7 @@ table: gc_dwarf_hosted
 location:
   ra: 82.63629166666666
   dec: -66.90344444444445
+  ref_location: Milone2023A&A...672A.161M
 name_discovery:
   confirmed_star_cluster: 1
   confirmed_real: 1

@@ -3,21 +3,23 @@ table: gc_dwarf_hosted
 location:
   ra: 207.1625   # [deg]
   dec: -46.99694 # [deg]
+  ref_location: Puzia2008ApJ...674..909P
 name_discovery:
-  confirmed_star_cluster: 0
+  confirmed_star_cluster: 1
   confirmed_real: 1
   host: kk_221
   name: KK 221-GC-27n
-structure:
-  rhalf: 0.259 
-  spatial_units: arcsec
-  ellipticity: 0.1
-  ref_structure: Sharina2005A&A...442...85S
+  ref_discovery:
+  - Puzia2008ApJ...674..909P
+  type: GC
+notes:
+- The V-band magnitude is derived from the B-band magnitude of \citet{Puzia2008ApJ...674..909P} assuming $B-V=1.06$, the mean color of the other four KK 221 globular clusters in \citet{Puzia2008ApJ...674..909P} (KK 221-2-608, 2-883, 2-966, 2-1090); no $B-V$ color is listed for this cluster.
 distance:
   distance_fixed_host: True 
 m_v:
-  apparent_magnitude_v: 22.25
-  ref_m_v: Sharina2005A&A...442...85S
+  apparent_magnitude_v: 21.20
+  apparent_magnitude_b: 22.26
+  ref_m_v: Puzia2008ApJ...674..909P
 stellar_kinematics:
   vlos_stellar: 466 # [km/s]
   vlos_stellar_em: 35

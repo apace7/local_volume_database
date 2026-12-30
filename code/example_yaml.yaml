@@ -33,6 +33,7 @@ name_discovery:
   - list
   abbreviation: ''
   type: dSph, dIrr, NSC=Nuclear star cluster, GC=Globular Cluster
+  candidate_confidence: low, medium, highest, high, medium-high
 notes:
   - list
 structure:

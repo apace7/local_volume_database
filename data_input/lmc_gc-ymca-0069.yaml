@@ -3,6 +3,7 @@ table: candidate
 location:
   ra: 97.4821
   dec: -70.4781
+  ref_location: Gatto2024A&A...690A.164G
 name_discovery:
   confirmed_star_cluster: 0
   confirmed_real: 0

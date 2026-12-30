@@ -1,8 +1,9 @@
 key: wlm_gc1
 table: gc_dwarf_hosted
 location:
-  ra: 0.4561666666666666
-  dec: -15.458527777777777
+  ra: 0.456167
+  dec: -15.458528
+  ref_location: Stephens2006AJ....131.1426S
 name_discovery:
   confirmed_star_cluster: 1
   confirmed_real: 1
@@ -22,6 +23,8 @@ structure:
   ellipticity: 0.172
   ellipticity_em: 0.039
   ellipticity_ep: 0.039
+  spatial_units: arcmin
+  spatial_model: king
   ref_structure: Hodge1999ApJ...521..577H
 distance:
   distance_modulus: 24.73

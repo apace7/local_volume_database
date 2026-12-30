@@ -3,6 +3,7 @@ table: dwarf_local_field_distant
 location:
   ra: 198.5340416666666
   dec: -42.06903055555556
+  ref_location: Taylor2018ApJ...867L..15T
 name_discovery:
   confirmed_dwarf: 0
   confirmed_real: 0

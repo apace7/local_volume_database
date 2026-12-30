@@ -3,6 +3,7 @@ table: dwarf_local_field
 location:
   ra: 177.7223
   dec: 38.8801
+  ref_location: Carlsten2021ApJ...922..267C
 name_discovery:
   confirmed_dwarf: 1
   confirmed_real: 1

@@ -3,6 +3,7 @@ table: gc_dwarf_hosted
 location:
   ra: 11.42881
   dec: 38.03162
+  ref_location: Caldwell2017PASA...34...39C
 name_discovery:
   confirmed_star_cluster: 1
   confirmed_real: 1
