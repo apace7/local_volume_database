@@ -13,8 +13,11 @@ name_discovery:
   other_name:
   - Patchick 125
   ref_discovery:
+  - Kronberger2006A&A...447..921K
   - Gran2022MNRAS.509.4962G
   type: GC
+notes:
+- Also found by the Deep Sky Hunters Collaboration, a group of amateur astronomers. The discovery reference includes the general DSH paper \citep{Kronberger2006A&A...447..921K}.
 distance:
   distance_modulus: 15.4
   ref_distance: Gran2022MNRAS.509.4962G

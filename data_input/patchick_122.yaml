@@ -11,8 +11,11 @@ name_discovery:
   host: mw
   name: Patchick 122
   type: GC
+  ref_discovery:
+  - Kronberger2006A&A...447..921K
 notes:
-- classify as globular cluster \citep{Garro2022A&A...659A.155G}
+- Classified as globular cluster \citep{Garro2022A&A...659A.155G}.
+- Found by the Deep Sky Hunters Collaboration, a group of amateur astronomers. The discovery reference lists the general DSH paper \citep{Kronberger2006A&A...447..921K}.
 distance:
   distance_modulus: 13.72
   distance_modulus_em: 0.05

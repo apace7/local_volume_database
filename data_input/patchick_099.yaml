@@ -13,8 +13,11 @@ name_discovery:
   other_name:
   - DSH J1815.7-2948
   ref_discovery:
+  - Kronberger2006A&A...447..921K
   - Bica2019AJ....157...12B
   type: GC
+notes:
+- Found by the Deep Sky Hunters Collaboration, a group of amateur astronomers. The discovery reference lists the general DSH paper \citep{Kronberger2006A&A...447..921K}.
 age:
   age: 10.0
   age_em: 2.0

@@ -9,8 +9,12 @@ name_discovery:
   confirmed_star_cluster: 1
   host: mw
   name: Ferrero 54
+  ref_discovery:
+  - Kronberger2006A&A...447..921K
+  - Garro2022A&A...659A.155G
 notes:
-- classify as globular cluster \citep{Garro2022A&A...659A.155G}
+- Classified as globular cluster \citep{Garro2022A&A...659A.155G}.
+- Found by the Deep Sky Hunters Collaboration, a group of amateur astronomers. The discovery references list the general DSH paper \citep{Kronberger2006A&A...447..921K} and the first paper to characterize this cluster \citep{Garro2022A&A...659A.155G}.
 proper_motion:
   pmdec: 1.31
   pmdec_em: 0.34
@@ -34,3 +38,6 @@ distance:
   distance_modulus_em: 0.03
   distance_modulus_ep: 0.03
   ref_distance: Garro2022A&A...659A.155G
+m_v:
+  apparent_magnitude_v: 10.17
+  ref_m_v: Garro2022A&A...659A.155G
