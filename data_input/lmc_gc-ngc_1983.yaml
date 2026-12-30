@@ -12,6 +12,11 @@ name_discovery:
   name: NGC 1983
   ref_discovery:
   - Dreyer1888MmRAS..49....1D
+  other_name:
+  - ESO 56-133
+  - SL 492
+  - BSDL 1834
+  - LH 61
 distance:
   ref_distance: Milone2023A&A...672A.161M
   distance_modulus: 18.56

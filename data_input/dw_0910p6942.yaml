@@ -1,0 +1,31 @@
+key: dw_0910p6942
+table: dwarf_local_field_distant
+location:
+  ra: 137.67542
+  dec: 69.70306
+name_discovery:
+  confirmed_dwarf: 0
+  confirmed_real: 0
+  false_positive: 0
+  discovery_year: 2022
+  host: ngc_2787
+  name: Dw 0910+6942
+  ref_discovery:
+  - Karachentsev2022AstBu..77..372K
+notes:
+- Assigned to the NGC 2787 group at 7.5 Mpc by \citet{Karachentsev2022AstBu..77..372K}; NGC 2787 distance is uncertain and the system lies in the M81 region on the sky.
+- diameter\_holmberg is the maximal visible angular diameter of the galaxy in minutes of arc, approximately corresponding to the Holmberg isophote \citep{Karachentsev2022AstBu..77..372K}.
+- Morphological type Sph-L \citep{Karachentsev2022AstBu..77..372K}.
+- The B-band magnitude (observed $B=19.1$) \citep{Karachentsev2022AstBu..77..372K} is corrected for Galactic extinction with $A_B=0.24$ from the LVG catalog \citep{Karachentsev2013AJ....145..101K}; the V-band magnitude is derived from it assuming $B-V=0.31$.
+structure:
+  diameter_holmberg: 0.37
+  spatial_units: arcmin
+  ellipticity: 0.18
+  ref_structure: Karachentsev2022AstBu..77..372K
+distance:
+  distance_fixed_host: true
+m_v:
+  apparent_magnitude_v: 18.55
+  apparent_magnitude_b: 18.86
+  mean_ebv: 0.056
+  ref_m_v: Karachentsev2022AstBu..77..372K

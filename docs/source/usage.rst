@@ -222,6 +222,8 @@ Most keys are single entries, and several keys are lists (especially other_name,
   
   * **name_sga** -- exact name in Siena Galaxy Atlas catalog. Not commonly used.
 
+  * **candidate_confidence** -- objective textual ranking for confidence of systems in the ``candidate`` table. **notes** can be added for an additional explanation about the candidate.
+
 * **notes** -- List of notes in LaTeX. The notes are added to the summary pdf. 
 
 * **structure** -- YAML collection
