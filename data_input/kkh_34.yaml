@@ -18,6 +18,7 @@ name_discovery:
 structure:
   spatial_units: arcmin
   diameter_holmberg: 0.93
+  ref_structure: Karachentsev2013AJ....145..101K
 distance:
   distance_modulus: 29.31
   distance_modulus_em: 0.11

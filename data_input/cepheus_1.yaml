@@ -18,6 +18,7 @@ name_discovery:
 structure:
   diameter_holmberg: 3.02
   spatial_units: arcmin
+  ref_structure: Karachentsev2013AJ....145..101K
 distance:
   distance_fixed_host: true
   distance_measurement_method: host

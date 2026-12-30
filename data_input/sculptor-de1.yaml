@@ -16,6 +16,8 @@ name_discovery:
   ref_discovery:
   - Cote1997AJ....114.1313C
   type: dE
+notes:
+- V-band magnitude estimated from the total $B$ magnitude ($B_T = 17.73 \pm 0.18$) of \citet{Jerjen2000AJ....119..593J} with $V = B - 0.31$. \citet{DaCosta2009AJ....137.4361D} quote $M_V \approx -11.5$ ($V \approx 16.67$ at their distance modulus), which is $\sim0.7$ mag brighter than the photometry of \citet{Jerjen2000AJ....119..593J}.
 structure:
   rhalf: 20.5
   rhalf_em: 1.9
@@ -29,7 +31,10 @@ distance:
   distance_modulus_ep: 0.12
   ref_distance: DaCosta2009AJ....137.4361D
 m_v:
-  apparent_magnitude_v: 16.67
+  apparent_magnitude_v: 17.42
+  apparent_magnitude_v_em: 0.18
+  apparent_magnitude_v_ep: 0.18
+  ref_m_v: Jerjen2000AJ....119..593J
 flux_HI:
   flux_HI_ul: 0.0225
   ref_flux_HI: Bouchard2005AJ....130.2058B

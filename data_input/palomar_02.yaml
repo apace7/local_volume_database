@@ -3,6 +3,7 @@ table: gc_harris
 location:
   ra: 71.52462
   dec: 31.3815
+  ref_location: Harris1996AJ....112.1487H
 name_discovery:
   confirmed_real: 1
   confirmed_star_cluster: 1

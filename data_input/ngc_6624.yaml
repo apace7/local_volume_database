@@ -3,6 +3,7 @@ table: gc_harris
 location:
   ra: 275.918793
   dec: -30.361029
+  ref_location: Harris1996AJ....112.1487H
 name_discovery:
   discovery_year: 1888
   confirmed_real: 1

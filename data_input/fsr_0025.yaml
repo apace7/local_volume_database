@@ -3,6 +3,7 @@ table: gc_mw_new
 location:
   dec: -19.571
   ra: 265.43
+  ref_location: Obasi2021A&A...654A..39O
 name_discovery:
   confirmed_real: 0
   confirmed_star_cluster: 0

@@ -1,8 +1,9 @@
 key: fsr_0009
 table: gc_mw_new
 location:
-  ra: 277.128
-  dec: -31.907
+  ra: 277.127500
+  dec: -31.906667
+  ref_location: Garro2022A&A...658A.120G
 name_discovery:
   confirmed_star_cluster: 0
   confirmed_real: 0

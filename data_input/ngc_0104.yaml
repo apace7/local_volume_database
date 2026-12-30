@@ -3,6 +3,7 @@ table: gc_harris
 location:
   ra: 6.023792
   dec: -72.081306
+  ref_location: Harris1996AJ....112.1487H
 age:
   age: 12.52
   age_em: 0.49

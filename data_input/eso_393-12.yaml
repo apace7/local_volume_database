@@ -1,8 +1,9 @@
 key: eso_393-12
 table: gc_mw_new
 location:
-  ra: 264.657
-  dec: -35.651
+  ra: 264.656667
+  dec: -35.650556
+  ref_location: Garro2022A&A...658A.120G
 name_discovery:
   confirmed_star_cluster: 1
   confirmed_real: 1

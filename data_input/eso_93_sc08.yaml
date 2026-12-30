@@ -3,6 +3,7 @@ table: gc_mw_new
 location:
   ra: 169.925
   dec: -65.22
+  ref_location: Vasiliev2021MNRAS.505.5978V
 name_discovery:
   confirmed_real: 1
   confirmed_star_cluster: 1
@@ -24,6 +25,7 @@ proper_motion:
   ref_proper_motion: Vasiliev2021MNRAS.505.5978V
 distance:
   distance_modulus: 15.7
+  ref_distance: Vasiliev2021MNRAS.505.5978V
 stellar_kinematics:
   vlos_stellar: 86
   vlos_stellar_em: 10

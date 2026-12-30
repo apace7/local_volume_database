@@ -18,6 +18,7 @@ name_discovery:
   type: SC
 notes:
 - Very Likely Star Cluster \citep{Cerny2026arXiv260217652C}.
+- PS1 1 was first identified by amateur astronomer T. Prestgard prior to its rediscovery in data from Gaia.
 distance:
   distance_modulus: 17.4
   ref_distance: Torrealba2019MNRAS.484.2181T

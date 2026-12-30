@@ -3,6 +3,7 @@ table: gc_harris
 location:
   ra: 229.351659
   dec: -21.010122
+  ref_location: Vasiliev2021MNRAS.505.5978V
 name_discovery:
   discovery_year: 1888
   confirmed_real: 1

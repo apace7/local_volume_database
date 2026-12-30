@@ -3,6 +3,7 @@ table: gc_harris
 location:
   ra: 249.854167
   dec: -28.399167
+  ref_location: Vasiliev2021MNRAS.505.5978V
 name_discovery:
   confirmed_real: 1
   confirmed_star_cluster: 1

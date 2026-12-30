@@ -7,6 +7,7 @@ key: ngc_6356
 location:
   dec: -17.813027
   ra: 260.895804
+  ref_location: Vasiliev2021MNRAS.505.5978V
 m_v:
   apparent_magnitude_v: 7.46
   apparent_magnitude_v_em: 0.07

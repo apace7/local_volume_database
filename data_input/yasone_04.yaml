@@ -14,6 +14,8 @@ name_discovery:
   name: Yasone 4
   ref_discovery:
   - Untzaga2025arXiv250915345U
+  ref_false_positive:
+  - Untzaga2025arXiv250915345U
 notes:
 - moved to confirmed false postive after paper withdrawn.
 structure:

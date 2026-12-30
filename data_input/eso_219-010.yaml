@@ -14,6 +14,7 @@ name_discovery:
   name_lvg: ESO219-010
 structure:
   diameter_holmberg: 0.68
+  ref_structure: Karachentsev2013AJ....145..101K
 distance:
   distance_modulus: 28.40
   distance_modulus_em: 0.18

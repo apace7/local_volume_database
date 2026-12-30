@@ -25,6 +25,7 @@ distance:
   ref_distance: Tully2009AJ....138..323T
 m_v:
   apparent_magnitude_v: 7.74
+  ref_m_v: Karachentsev2013AJ....145..101K
 flux_HI:
   vlos_systemic_HI: 125
   ref_flux_HI: Karachentsev2013AJ....145..101K

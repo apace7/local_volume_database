@@ -1,15 +1,9 @@
-age:
-  age: 10.0
-  age_em: 1.0
-  age_ep: 1.0
-  ref_age: Dias2022A&A...657A..67D
-distance:
-  distance_modulus: 14.3
-  ref_distance: Dias2022A&A...657A..67D
 key: fsr_1776
+table: gc_mw_new
 location:
+  ra: 268.56
   dec: -36.1524
-  ra: 268.5595
+  ref_location: Dias2022A&A...657A..67D
 metallicity_spectroscopic:
   metallicity_spectroscopic: 0.02
   metallicity_spectroscopic_em: 0.01
@@ -35,9 +29,14 @@ proper_motion:
   pmra_em: 1.1
   pmra_ep: 1.1
   ref_proper_motion: Dias2022A&A...657A..67D
-structure:
-  ref_structure: Minniti2017RNAAS...1...16M
-table: gc_mw_new
+age:
+  age: 10.0
+  age_em: 1.0
+  age_ep: 1.0
+  ref_age: Dias2022A&A...657A..67D
+distance:
+  distance_modulus: 14.3
+  ref_distance: Dias2022A&A...657A..67D
 stellar_kinematics:
   ref_stellar_kinematics: Dias2022A&A...657A..67D
   vlos_stellar: -103.7

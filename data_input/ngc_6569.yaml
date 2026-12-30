@@ -3,6 +3,7 @@ table: gc_harris
 location:
   dec: -31.826889
   ra: 273.411667
+  ref_location: Harris1996AJ....112.1487H
 distance:
   distance_modulus: 15.113
   distance_modulus_em: 0.053

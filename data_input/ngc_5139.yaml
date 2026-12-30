@@ -12,6 +12,7 @@ key: ngc_5139
 location:
   dec: -47.479473
   ra: 201.696991
+  ref_location: Vasiliev2021MNRAS.505.5978V
 m_v:
   apparent_magnitude_v: 3.13
   apparent_magnitude_v_em: 0.04

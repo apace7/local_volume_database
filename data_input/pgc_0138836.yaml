@@ -15,8 +15,9 @@ name_discovery:
 notes:
 - The systemic velocity is a catalog value from HyperLEDA \citep{Makarov2014A&A...570A..13M}; it is likely an HI velocity as the galaxy is detected in HI.
 structure:
+  diameter_holmberg: 0.72
   spatial_units: arcmin
-  diameter_holmberg: 3.8
+  ref_structure: Karachentsev2013AJ....145..101K
 distance:
   distance_modulus: 28.70
   distance_modulus_em: 0.70

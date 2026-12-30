@@ -12,6 +12,7 @@ key: ngc_6171
 location:
   dec: -13.053778
   ra: 248.132752
+  ref_location: Harris1996AJ....112.1487H
 m_v:
   apparent_magnitude_v: 7.26
   apparent_magnitude_v_em: 0.04

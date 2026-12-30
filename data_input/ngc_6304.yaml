@@ -12,6 +12,7 @@ distance:
 location:
   dec: -29.462028
   ra: 258.634399
+  ref_location: Harris1996AJ....112.1487H
 m_v:
   apparent_magnitude_v: 6.52
   apparent_magnitude_v_em: 0.07

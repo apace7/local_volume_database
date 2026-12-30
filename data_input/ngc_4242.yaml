@@ -22,6 +22,7 @@ notes:
 structure:
   spatial_units: arcmin
   diameter_holmberg: 5.50
+  ref_structure: Karachentsev2013AJ....145..101K
 distance:
   distance_modulus: 29.41
   ref_distance: Anand2021AJ....162...80A
